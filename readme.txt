@@ -140,6 +140,12 @@ When redistributing this package, keep the GPLv2 license notice, preserve the or
 * [Development repository](https://github.com/at-shift/at-shift-cfs)
 * [Original Custom Field Suite source](https://github.com/mgibbs189/custom-field-suite)
 
+== Screenshots ==
+
+1. Field Group editor with the field type selector and added field types.
+2. Field Group editor structure view with Tabs, Loops, Horizontal Groups, Accordion Groups, and Conditional Groups.
+3. Post edit screen with CFS fields, Tabs, and native Save / Publish controls.
+
 == Changelog ==
 
 = 3.0.0 =
