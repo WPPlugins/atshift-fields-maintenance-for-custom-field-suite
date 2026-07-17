@@ -1,0 +1,873 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: at-shift CFS\n"
+"Report-Msgid-Bugs-To: http://wordpress.org/tag/custom-field-suite\n"
+"POT-Creation-Date: 2015-10-20 22:30-0400\n"
+"PO-Revision-Date: 2015-10-20 22:30-0400\n"
+"Last-Translator: Matt Gibbs <hello@facetwp.com>\n"
+"Language-Team: \n"
+"Language: ja_JP\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-Basepath: .\n"
+"X-Generator: Poedit 1.8.5\n"
+"X-Poedit-KeywordsList: __;_e;esc_html__;esc_html_e;esc_attr__;esc_attr_e\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-SearchPath-0: ..\n"
+
+#: ../includes/fields/conditional.php:7
+msgid "Conditional Group"
+msgstr "条件分岐グループ"
+
+#: ../includes/fields/conditional.php:107
+msgid "Display Type"
+msgstr "表示形式"
+
+#: ../includes/fields/conditional.php:120
+msgid "Dropdown"
+msgstr "ドロップダウン"
+
+#: ../includes/fields/conditional.php:147
+msgid "Used for radio buttons. The first choice is used when left blank."
+msgstr "ラジオボタンで使用します。空欄の場合は最初の選択肢が使用されます。"
+
+#: ../templates/field_html.php:94
+msgid "Display for choice"
+msgstr "条件分岐の表示指定"
+
+#: ../templates/field_html.php:95
+msgid "Choose the parent Conditional Group value that displays this field."
+msgstr "このフィールドを表示する親の条件分岐の値を選択します。"
+
+#: ../templates/admin_head.php:50
+msgid "Tabs and conditional groups cannot be placed inside a Conditional Group."
+msgstr "条件分岐の中には、タブと条件分岐グループを配置できません。"
+
+#: ../includes/field.php:16 ../includes/fields/text.php:8
+msgid "Text"
+msgstr "単一行テキスト"
+
+#: ../includes/field.php:42 ../includes/fields/file.php:64
+#: ../includes/fields/select.php:117 ../includes/fields/text.php:30
+#: ../includes/fields/textarea.php:58 ../includes/fields/true_false.php:45
+#: ../includes/fields/wysiwyg.php:54
+msgid "Validation"
+msgstr "入力チェック"
+
+#: ../includes/field.php:51 ../includes/fields/file.php:73
+#: ../includes/fields/select.php:126 ../includes/fields/text.php:39
+#: ../includes/fields/textarea.php:67 ../includes/fields/true_false.php:54
+#: ../includes/fields/wysiwyg.php:63
+msgid "This is a required field"
+msgstr "入力必須フィールド"
+
+#: ../includes/form.php:266 ../includes/fields/group.php:147
+msgid "Required"
+msgstr "必須"
+
+#: ../includes/field_group.php:112
+msgid "Imported"
+msgstr "インポート完了しました"
+
+#: ../includes/field_group.php:115
+msgid "Skipped"
+msgstr "スキップしました"
+
+#: ../includes/field_group.php:120
+msgid "Nothing to import"
+msgstr "インポートできるデータがありません"
+
+#: ../includes/fields/color/color.php:8
+msgid "Color"
+msgstr "カラーピッカー"
+
+#: ../includes/fields/date/date.php:8
+msgid "Date"
+msgstr "日付フォーマット"
+
+#: ../includes/fields/file.php:8
+msgid "File Upload"
+msgstr "ファイルのアップロード"
+
+#: ../includes/fields/file.php:32
+msgid "Add File"
+msgstr "ファイルを追加"
+
+#: ../includes/fields/file.php:33
+msgid "Remove"
+msgstr "削除"
+
+#: ../includes/fields/file.php:43
+msgid "Return Value"
+msgstr "返り値"
+
+#: ../includes/fields/file.php:52
+msgid "File URL"
+msgstr "ファイルURL"
+
+#: ../includes/fields/file.php:53
+msgid "Attachment ID"
+msgstr "添付ファイルID"
+
+#: ../includes/fields/hyperlink.php:9
+msgid "Hyperlink"
+msgstr "ハイパーリンク"
+
+#: ../includes/fields/hyperlink.php:23
+msgid "URL"
+msgstr "URL"
+
+#: ../includes/fields/hyperlink.php:27
+msgid "Link Text"
+msgstr "リンクテキスト"
+
+#: ../includes/fields/hyperlink.php:31
+msgid "Link Target"
+msgstr "リンク先"
+
+#: ../includes/fields/hyperlink.php:48
+msgid "Output format"
+msgstr "出力フォーマット"
+
+#: ../includes/fields/hyperlink.php:57
+msgid "HTML"
+msgstr "ＨＴＭＬ"
+
+#: ../includes/fields/hyperlink.php:58
+msgid "PHP Array"
+msgstr "PHP の配列"
+
+#: ../includes/fields/loop.php:8
+msgid "Loop"
+msgstr "ループ（複製フィールド）"
+
+#: ../includes/fields/loop.php:36
+msgid "Row Display"
+msgstr "行表示"
+
+#: ../includes/fields/loop.php:45
+msgid "Show the values by default"
+msgstr "デフォルト値を表示"
+
+#: ../includes/fields/loop.php:52
+msgid "Row Label"
+msgstr "行ラベル"
+
+#: ../includes/fields/loop.php:59 ../includes/fields/loop.php:113
+#: ../includes/fields/loop.php:194
+msgid "Loop Row"
+msgstr "ループ行"
+
+#: ../includes/fields/loop.php:66
+msgid "Button Label"
+msgstr "ボタンラベル"
+
+#: ../includes/fields/loop.php:73 ../includes/fields/loop.php:138
+#: ../includes/fields/loop.php:195
+msgid "Add Row"
+msgstr "追加"
+
+#: ../includes/fields/loop.php:81 ../includes/fields/relationship.php:104
+#: ../includes/fields/user.php:56
+msgid "Limits"
+msgstr "指値"
+
+#: ../includes/fields/relationship.php:8
+msgid "Relationship"
+msgstr "関連ポスト選択"
+
+#: ../includes/fields/relationship.php:60
+msgid "Search posts"
+msgstr "検索投稿…"
+
+#: ../includes/fields/relationship.php:88 ../includes/init.php:282
+#: ../templates/meta_box_rules.php:136
+msgid "Post Types"
+msgstr "投稿タイプ"
+
+#: ../includes/fields/relationship.php:89
+msgid "Limit posts to the following types"
+msgstr "表示される投稿タイプを限定"
+
+#: ../includes/fields/select.php:8
+msgid "Select"
+msgstr "セレクト（ドロップダウンリスト）"
+
+#: ../includes/fields/select.php:43
+msgid "Please select..."
+msgstr "選択してください..."
+
+#: ../includes/fields/code_view.php:210
+msgid "Please select a language..."
+msgstr "言語を選択してください..."
+
+#: ../includes/fields/select.php:86
+msgid "Choices"
+msgstr "選択肢"
+
+#: ../includes/fields/select.php:87
+msgid "Enter one choice per line"
+msgstr "選択肢を1行ずつ入力"
+
+#: ../includes/fields/select.php:101
+msgid "Multi-select?"
+msgstr "複数選択"
+
+#: ../includes/fields/select.php:110
+msgid "This is a multi-select field"
+msgstr "複数選択を可能にする"
+
+#: ../includes/fields/tab.php:8
+msgid "Tab"
+msgstr "タブ"
+
+#: ../includes/fields/text.php:16 ../includes/fields/textarea.php:23
+msgid "Default Value"
+msgstr "デフォルト値"
+
+msgid "Placeholder"
+msgstr "プレースホルダー"
+
+msgid "The value specified from the beginning."
+msgstr "最初から指定しておく値"
+
+msgid "An input example or other helpful hint."
+msgstr "入力の例など"
+
+msgid "at-shift CFS"
+msgstr "at-shift CFS"
+
+msgctxt "date picker"
+msgid "Clear"
+msgstr "消去"
+
+#: ../includes/fields/textarea.php:8
+msgid "Textarea"
+msgstr "テキストエリア"
+
+#: ../includes/fields/textarea.php:37 ../includes/fields/wysiwyg.php:33
+msgid "Formatting"
+msgstr "フォーマット"
+
+#: ../includes/fields/textarea.php:46
+msgid "None"
+msgstr "改行変換なし"
+
+#: ../includes/fields/textarea.php:47
+msgid "Convert newlines to <br />"
+msgstr "改行を<br />に変換"
+
+#: ../includes/fields/true_false.php:8
+msgid "True / False"
+msgstr "真/偽（簡易チェックボックス）"
+
+#: ../includes/fields/true_false.php:30
+msgid "Message"
+msgstr "メッセージ"
+
+#: ../includes/fields/true_false.php:31
+msgid "The text beside the checkbox"
+msgstr "チェックボックスに表示するテキスト"
+
+#: ../includes/fields/user.php:8
+msgid "User"
+msgstr "ユーザー"
+
+#: ../includes/fields/user.php:31
+msgid "Search users"
+msgstr "ユーザーを検索する…"
+
+#: ../includes/fields/wysiwyg.php:8
+msgid "Wysiwyg Editor"
+msgstr "リッチエディタ"
+
+#: ../includes/fields/wysiwyg.php:42
+msgid "Default"
+msgstr "デフォルト"
+
+#: ../includes/fields/wysiwyg.php:43
+msgid "None (bypass filters)"
+msgstr "フィルターなし"
+
+#: ../includes/form.php:194
+msgid "Submit"
+msgstr "送信"
+
+#: ../includes/init.php:58
+msgid "Field Groups"
+msgstr "フィールドグループ"
+
+#: ../includes/init.php:59
+msgid "Field Group"
+msgstr "フィールドグループ"
+
+#: ../includes/init.php:60
+msgid "All Field Groups"
+msgstr "フィールドのすべてのグループ"
+
+#: ../includes/init.php:61
+msgid "Add New Field Group"
+msgstr "フィールドグループを追加"
+
+#: ../includes/init.php:62
+msgid "Edit Field Group"
+msgstr "フィールドグループの編集"
+
+#: ../includes/init.php:63
+msgid "New Field Group"
+msgstr "新しいフィールドグループ"
+
+#: ../includes/init.php:64
+msgid "View Field Group"
+msgstr "フィールドグループを見る"
+
+#: ../includes/init.php:65
+msgid "Search Field Groups"
+msgstr "フィールドグループを検索"
+
+#: ../includes/init.php:66
+msgid "No Field Groups found"
+msgstr "フィールドグループは見つかりませんでした"
+
+#: ../includes/init.php:67
+msgid "No Field Groups found in Trash"
+msgstr "ゴミ箱にフィールドグループは見つかりませんでした"
+
+#: ../includes/init.php:140 ../templates/page_tools.php:73
+msgid "Tools"
+msgstr "ツール"
+
+#: ../includes/init.php:153
+msgid "Fields"
+msgstr "フィールド"
+
+#: ../includes/init.php:154
+msgid "Placement Rules"
+msgstr "配置ルール"
+
+#: ../includes/init.php:155
+msgid "Extras"
+msgstr "エクストラ"
+
+#: ../includes/init.php:268
+msgid "Title"
+msgstr "タイトル"
+
+#: ../includes/init.php:269
+msgid "Placement"
+msgstr "配置"
+
+#: ../includes/init.php:283 ../templates/meta_box_rules.php:202
+msgid "User Roles"
+msgstr "ユーザー権限グループ"
+
+#: ../includes/init.php:284 ../templates/meta_box_rules.php:234
+msgid "Posts"
+msgstr "投稿"
+
+#: ../includes/init.php:285
+msgid "Term IDs"
+msgstr "分類ID"
+
+#: ../includes/init.php:286 ../templates/meta_box_rules.php:290
+msgid "Page Templates"
+msgstr "固定ページテンプレート"
+
+#: ../includes/init.php:287 ../templates/meta_box_rules.php:169
+msgid "Post Formats"
+msgstr "記事のフォーマット"
+
+#: ../includes/revision.php:26
+msgid "Post Meta"
+msgstr "ポストメタ"
+
+#: ../templates/admin_head.php:24
+msgid "New Field"
+msgstr "新規フィールド"
+
+#: ../templates/field_html.php:30
+msgid "Label"
+msgstr "ラベル"
+
+#: ../templates/field_html.php:32
+msgid "The field label that editors will see."
+msgstr "投稿編集画面で表示されるラベル"
+
+#: ../templates/field_html.php:39
+msgid "Name"
+msgstr "名前"
+
+#: ../templates/field_html.php:42
+msgid "The field name is passed into get() to retrieve values. Use only lowercase letters, numbers, and underscores."
+msgstr "get() メソッドでの引数に使用されるので、半角英数字・アンダースコアのみで記述"
+
+#: ../templates/field_html.php:49
+msgid "Field Type"
+msgstr "フィールドタイプ"
+
+#: ../templates/field_html.php:67
+msgid "Notes"
+msgstr "概要"
+
+#: ../templates/field_html.php:69
+msgid "Notes for editors during data entry"
+msgstr "データ入力時の説明や覚え書きなどを記述"
+
+#: ../templates/field_html.php:82
+msgid "Close"
+msgstr "閉じる"
+
+#: ../templates/field_html.php:83
+msgid "or"
+msgstr "または"
+
+#: ../templates/field_html.php:83
+msgid "delete"
+msgstr "削除"
+
+#: ../templates/meta_box_extras.php:33
+msgid "Order"
+msgstr "順序"
+
+#: ../templates/meta_box_extras.php:35
+msgid "The field group with the lowest order will appear first."
+msgstr "最も低い順序のフィールド グループが最初に表示されます。"
+
+#: ../templates/meta_box_extras.php:45
+msgid "Position"
+msgstr "位置"
+
+#: ../templates/meta_box_extras.php:48
+msgid "Normal"
+msgstr "通常"
+
+#: ../templates/meta_box_extras.php:49
+msgid "Side"
+msgstr "サイド"
+
+#: ../templates/meta_box_extras.php:54
+msgid "Display Settings"
+msgstr "表示設定"
+
+#: ../templates/meta_box_extras.php:64
+msgid "Hide the content editor (does not apply to the Gutenberg / block editor content area)"
+msgstr "コンテンツエディタを隠す (Gutenberg / ブロックエディタの本文入力エリアには対応していません)"
+
+#: ../templates/meta_box_fields.php:60
+msgid "Add New Field"
+msgstr "新規フィールドを追加"
+
+#: ../templates/meta_box_rules.php:5
+msgid "equals"
+msgstr "等しい"
+
+#: ../templates/meta_box_rules.php:6
+msgid "is not"
+msgstr "等しくない"
+
+#: ../templates/meta_box_rules.php:98 ../templates/meta_box_rules.php:103
+msgid "Leave blank to skip this rule"
+msgstr "このルールをスキップするには空白のままにしておいてください"
+
+#: ../templates/meta_box_rules.php:258
+msgid "Taxonomy Terms"
+msgstr "分類"
+
+#: ../templates/page_tools.php:76 ../templates/page_tools.php:97
+msgid "Export"
+msgstr "エクスポート"
+
+#: ../templates/page_tools.php:96
+msgid "Select the field groups you want to export, press the button, then save the displayed code. You can select multiple items."
+msgstr "書き出したいフィールドグループを選択してボタンを押して表示されるコードを保存してください。項目は複数選択もできます。"
+
+#: ../templates/page_tools.php:112
+msgid "Export Code"
+msgstr "エクスポートコード"
+
+#: ../templates/page_tools.php:77 ../templates/page_tools.php:115
+msgid "Import"
+msgstr "インポート"
+
+#: ../templates/page_tools.php:122
+msgid "Paste the exported field group code into the input field below, then press the button."
+msgstr "書き出していたフィールドグループのコードを以下の入力欄にペーストしてボタンを押してください。"
+
+#: ../templates/page_tools.php:125
+msgid "Import Code"
+msgstr "インポートコード"
+
+#: ../templates/page_tools.php:120
+msgid "Paste the import code here"
+msgstr "インポートコードをここに貼り付けてください"
+
+#: ../templates/page_tools.php:78
+msgid "Reset"
+msgstr "リセット"
+
+#: ../templates/page_tools.php:122
+msgid "Reset and deactivate."
+msgstr "リセット＆プラグイン無効化"
+
+#: ../templates/page_tools.php:123
+msgid "This will delete all at-shift CFS data and deactivate the plugin."
+msgstr "at-shift CFSのデータを完全に削除しプラグインを無効化・初期化します。"
+
+#: ../templates/page_tools.php:24
+msgid "This will delete all at-shift CFS data. Are you sure?"
+msgstr "at-shift CFSのデータを完全に削除します。よろしいですか？"
+
+#: ../templates/page_tools.php:124
+msgid "Delete everything"
+msgstr "全てを削除"
+
+#: ../includes/fields/checkbox.php:8
+msgid "Checkbox"
+msgstr "チェックボックス"
+
+#: ../includes/fields/file.php:44
+msgid "File Type"
+msgstr "ファイルタイプ"
+
+#: ../includes/fields/file.php:53
+msgid "Any"
+msgstr "すべて"
+
+#: ../includes/fields/file.php:54
+msgid "Image"
+msgstr "画像"
+
+#: ../includes/fields/file.php:55
+msgid "Audio"
+msgstr "音声"
+
+#: ../includes/fields/file.php:56
+msgid "Video"
+msgstr "動画"
+
+#: ../includes/fields/radio.php:8
+msgid "Radio Button"
+msgstr "ラジオボタン"
+
+#: ../includes/fields/select.php:133
+msgid "Select2"
+msgstr "Select2"
+
+#: ../includes/fields/select.php:142
+msgid "Render this field with Select2"
+msgstr "このフィールドを Select2 で表示"
+
+#: ../includes/fields/term.php:8
+msgid "Term"
+msgstr "ターム"
+
+#: ../includes/fields/term.php:69
+msgid "Search terms"
+msgstr "タームを検索"
+
+#: ../includes/fields/term.php:97
+msgid "Taxonomies"
+msgstr "タクソノミー"
+
+#: ../includes/fields/term.php:98
+msgid "Limit terms to the following taxonomies"
+msgstr "以下のタクソノミーにタームを限定"
+
+#: ../includes/form.php:247
+msgid "One (or more) of your fields had validation errors. More information is available below."
+msgstr "1つ以上のフィールドで入力エラーが発生しました。詳細は以下を確認してください。"
+
+#: ../includes/form.php:444
+msgid "Toggle row visibility"
+msgstr "行の表示を切り替え"
+
+#: ../includes/fields/loop.php:444
+msgid "Remove this row?"
+msgstr "この行を削除しますか？"
+
+#: ../includes/init.php:60
+msgid "Custom Field Suite"
+msgstr "Custom Field Suite"
+
+#: ../includes/init.php:154
+msgid "at-shift CFS Tools"
+msgstr "at-shift CFS ツール"
+
+#: ../includes/fields/phone.php:8
+msgid "Phone"
+msgstr "電話番号"
+
+#: ../includes/fields/email.php:8
+msgid "Email Address"
+msgstr "メールアドレス"
+
+#: ../includes/fields/number.php:8
+msgid "Number"
+msgstr "数字"
+
+#: ../includes/fields/number.php:40
+msgid "Number Settings"
+msgstr "数字設定"
+
+#: ../includes/fields/time.php:8
+msgid "Time"
+msgstr "時間"
+
+#: ../includes/fields/time.php:54
+msgid "Minute Interval"
+msgstr "分の刻み幅"
+
+#: ../includes/fields/time.php:64
+msgid "1 minute"
+msgstr "1分"
+
+#: ../includes/fields/time.php:65
+msgid "5 minutes"
+msgstr "5分"
+
+#: ../includes/fields/time.php:66
+msgid "10 minutes"
+msgstr "10分"
+
+#: ../includes/fields/time.php:67
+msgid "15 minutes"
+msgstr "15分"
+
+#: ../includes/fields/time.php:68
+msgid "30 minutes"
+msgstr "30分"
+
+#: ../includes/fields/group.php:8
+msgid "Horizontal Group"
+msgstr "横並びグループ"
+
+#: ../includes/fields/group.php:68
+msgid "Columns"
+msgstr "カラム数"
+
+#: ../includes/fields/group.php:77
+msgid "Auto"
+msgstr "自動"
+
+#: ../includes/fields/group.php:78
+msgid "2 columns"
+msgstr "2カラム"
+
+#: ../includes/fields/group.php:79
+msgid "3 columns"
+msgstr "3カラム"
+
+#: ../includes/fields/group.php:80
+msgid "4 columns"
+msgstr "4カラム"
+
+#: ../includes/fields/group.php:92
+msgid "Alignment"
+msgstr "配置"
+
+#: ../includes/fields/group.php:101
+msgid "Evenly distributed"
+msgstr "均等配置"
+
+#: ../includes/fields/group.php:102
+msgid "Left aligned"
+msgstr "左寄せ"
+
+#: ../templates/field_html.php:84
+msgid "Add new field below"
+msgstr "この下に新規フィールドを追加"
+
+msgid "Add field inside"
+msgstr "この中に新規フィールドを追加"
+
+msgid "CFS Field Groups"
+msgstr "CFSフィールドグループ"
+
+msgid "CFS Field Group: %s"
+msgstr "CFSフィールドグループ: %s"
+
+msgid "Displays a CFS field group."
+msgstr "CFSフィールドグループを表示します。"
+
+msgid "No fields in this group."
+msgstr "このグループにフィールドはありません。"
+
+msgid "Post Categories"
+msgstr "投稿カテゴリー（標準）"
+
+msgid "Post Tags"
+msgstr "投稿タグ（標準）"
+
+msgid "Featured Image"
+msgstr "アイキャッチ画像（標準）"
+
+msgid "No categories found"
+msgstr "カテゴリーが見つかりません"
+
+msgid "Uncategorized"
+msgstr "未分類"
+
+msgid "Separate tags with commas"
+msgstr "タグはカンマ区切りで入力してください"
+
+msgid "Select Image"
+msgstr "画像を選択"
+
+msgid "Remove Image"
+msgstr "画像を削除"
+
+msgid "Search categories"
+msgstr "カテゴリーを検索"
+
+msgid "Show selected only"
+msgstr "選択済みだけ表示"
+
+msgid "Category Selection"
+msgstr "カテゴリー選択"
+
+msgid "Selecting a parent also selects all child categories"
+msgstr "親を選択したとき子カテゴリーもすべて選択する"
+
+msgid "Selecting a child also selects its parent categories"
+msgstr "子を選択したとき親カテゴリーも選択する"
+
+msgid "CFS placement warning:"
+msgstr "CFS配置の警告:"
+
+msgid "This field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "このフィールドグループには配置ルールがありません。編集可能なすべての投稿画面に表示されるため、意図していない場合は投稿タイプなどの配置ルールを設定してください。"
+
+msgid "Saved, but this field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "保存しましたが、このフィールドグループには配置ルールがありません。編集可能なすべての投稿画面に表示されるため、意図していない場合は投稿タイプなどの配置ルールを設定してください。"
+
+msgid "No placement rules"
+msgstr "配置ルールなし"
+
+msgid "This field group will appear on all editable post screens."
+msgstr "このフィールドグループは編集可能なすべての投稿画面に表示されます。"
+
+msgid "A newer version %s is available on GitHub."
+msgstr "GitHub上に最新版 %s が出ています。"
+
+msgid "Add two or more fields to this horizontal group."
+msgstr "横並びグループには複数のフィールドを登録してください。"
+
+msgid "Tabs, loops, and horizontal groups cannot be placed inside a horizontal group."
+msgstr "タブ、ループ、横並びグループは、横並びグループの中には配置できません。"
+
+msgid "Code View"
+msgstr "コード"
+
+msgid "Plain text"
+msgstr "プレーンテキスト"
+
+msgid "Copy Button"
+msgstr "コピーボタン"
+
+msgid "Show copy button"
+msgstr "コピーボタンを表示"
+
+msgid "Copy"
+msgstr "コピー"
+
+msgid "Copied"
+msgstr "コピーしました"
+
+msgid "Language"
+msgstr "言語"
+msgid "This plugin is a maintenance build of Custom Field Suite that lets you visually add custom fields to your WordPress edit pages."
+msgstr "このプラグインは、WordPressの編集画面にカスタムフィールドを視覚的に追加できる Custom Field Suite のメンテナンスビルド版です。"
+
+msgid "Accordion Group"
+msgstr "アコーディオン (開閉グループ)"
+
+msgid "Initial State"
+msgstr "初期状態"
+
+msgid "Open by default"
+msgstr "デフォルトで開く"
+
+msgid "Tabs, loops, accordions, conditional groups, and horizontal groups cannot be placed inside a horizontal group."
+msgstr "タブ、ループ、アコーディオン、条件分岐、横並びグループは、横並びグループの中には配置できません。"
+
+msgid "Tabs cannot be placed inside an accordion."
+msgstr "タブは、アコーディオンの中には配置できません。"
+
+msgid "Please enter a value"
+msgstr "入力してください"
+
+msgid "Please enter a valid date (YYYY-MM-DD HH:MM)"
+msgstr "正しい日付を入力してください (YYYY-MM-DD HH:MM)"
+
+msgid "Please enter a valid color HEX (#ff0000)"
+msgstr "正しいカラーコードを入力してください (#ff0000)"
+
+msgid "Please enter a phone number"
+msgstr "電話番号を入力してください"
+
+msgid "Please enter a valid phone number"
+msgstr "正しい電話番号を入力してください"
+
+msgid "Please enter an email address"
+msgstr "メールアドレスを入力してください"
+
+msgid "Please enter a valid email address"
+msgstr "正しいメールアドレスを入力してください"
+
+msgid "Please enter a number"
+msgstr "数値を入力してください"
+
+msgid "Please enter a valid number"
+msgstr "正しい数値を入力してください"
+
+msgid "Please enter a URL"
+msgstr "URLを入力してください"
+
+msgid "Please enter a valid URL"
+msgstr "正しいURLを入力してください"
+
+msgid "Please select a time"
+msgstr "時刻を選択してください"
+
+msgid "Please select a valid time"
+msgstr "正しい時刻を選択してください"
+
+msgid "Please select a language and enter code"
+msgstr "言語を選択してコードを入力してください"
+
+msgid "Please select %s item(s)"
+msgstr "%s件を選択してください"
+
+msgid "Please select between %1$s and %2$s items"
+msgstr "%1$s件から%2$s件の範囲で選択してください"
+
+msgid "TAB"
+msgstr "タブ"
+
+msgid "LOOP"
+msgstr "複製"
+
+msgid "GROUP"
+msgstr "横並び"
+
+msgid "ACCORDION"
+msgstr "開閉"
+
+msgid "CONDITION"
+msgstr "条件分岐"
+
+msgid "This field name is duplicated. Use a unique field name."
+msgstr "このフィールド名は重複しています。一意のフィールド名にしてください。"
+
+msgid "Duplicate field names found: %s. Field names must be unique before saving."
+msgstr "重複しているフィールド名があります: %s。保存前にフィールド名を一意にしてください。"
+
+msgid "Move here"
+msgstr "ここへ移動"
+
+msgid "Move here: inside %s"
+msgstr "ここへ移動: %sグループ内"
+
+msgid "Move here: inside the current Tab"
+msgstr "ここへ移動: タブ内"

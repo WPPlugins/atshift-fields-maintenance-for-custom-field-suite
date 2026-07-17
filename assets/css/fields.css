@@ -1,0 +1,647 @@
+/*---------------------------------------------------------------------------------------------
+    generic
+---------------------------------------------------------------------------------------------*/
+
+.cfs_tooltip {
+    display: inline-block;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    cursor: pointer;
+    line-height: 1;
+    width: 13px;
+    height: 13px;
+    font-size: 11px;
+    text-align: center;
+    margin-left: 4px;
+}
+
+.tooltip_inner {
+    display: none;
+}
+
+/*---------------------------------------------------------------------------------------------
+    #cfs_fields (container)
+---------------------------------------------------------------------------------------------*/
+
+#cfs_fields .inside {
+    margin: 0;
+    padding: 0;
+}
+
+#cfs_fields .table_footer {
+    padding: 10px 12px;
+    text-align: right;
+}
+
+#cfs_fields .field_meta.even td {
+    background-color: #fcfcfc;
+}
+
+#cfs_fields .fields {
+    margin: 0;
+    background: #0073aa;
+}
+
+#cfs_fields .fields a.cfs_edit_field {
+    font-weight: normal;
+    cursor: pointer;
+}
+
+#cfs_fields .fields .button-secondary.cfs_edit_field {
+    vertical-align: baseline;
+}
+
+#cfs_fields .fields li {
+    margin: 0;
+}
+
+#cfs_fields .fields li li {
+    margin: 0 0 0 10px;
+}
+
+#cfs_fields .cfs-structure-badge {
+    display: inline-block;
+    min-width: 64px;
+    margin-right: 8px;
+    padding: 2px 7px;
+    border: 1px solid #fff;
+    border-radius: 3px;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    text-align: center;
+    vertical-align: 1px;
+}
+
+#cfs_fields .cfs-structure-badge-tab {
+    background: #2271b1;
+}
+
+#cfs_fields .cfs-structure-badge-loop {
+    background: #7e57c2;
+}
+
+#cfs_fields .cfs-structure-badge-group {
+    background: #238636;
+}
+
+#cfs_fields .cfs-structure-badge-accordion {
+    background: #d97706;
+}
+
+#cfs_fields .cfs-structure-badge-conditional {
+    background: #0f766e;
+}
+
+#cfs_fields li.cfs-structure-loop > ul,
+#cfs_fields li.cfs-structure-group > ul,
+#cfs_fields li.cfs-structure-accordion > ul {
+    margin-left: 10px;
+    min-height: 44px;
+    padding: 8px 8px 14px;
+    border-width: 0 2px 2px;
+    border-style: solid;
+}
+
+#cfs_fields li.cfs-structure-loop > ul {
+    border-color: #7e57c2;
+    background: #f2eef9;
+}
+
+#cfs_fields li.cfs-structure-group > ul {
+    border-color: #238636;
+    background: #edf7ef;
+}
+
+#cfs_fields li.cfs-structure-accordion > ul {
+    border-color: #d97706;
+    background: #fff3e3;
+}
+
+#cfs_fields li.cfs-structure-conditional > ul {
+    margin-left: 10px;
+    min-height: 44px;
+    padding: 8px 8px 14px;
+    border-width: 0 2px 2px;
+    border-style: solid;
+    border-color: #0f766e;
+    background: #e0f2f1;
+}
+
+#cfs_fields .field_conditional_value,
+#cfs_fields .field_conditional_separator {
+    display: none;
+}
+
+#cfs_fields .field_conditional_separator td {
+    padding: 0 12px;
+}
+
+#cfs_fields .field_conditional_separator hr {
+    margin: 0;
+    border: 0;
+    border-top: 1px solid #dcdcde;
+}
+
+#cfs_fields li.cfs-tab-range > ul {
+    box-sizing: border-box;
+    margin-right: 10px;
+}
+
+#cfs_fields li.cfs-tab-range {
+    margin-left: 5px;
+    border-left: 2px solid #2271b1;
+    background: #edf5fb;
+}
+
+#cfs_fields li.cfs-tab-range.cfs-structure-loop > .field > .field_meta table,
+#cfs_fields li.cfs-tab-range.cfs-structure-group > .field > .field_meta table,
+#cfs_fields li.cfs-tab-range.cfs-structure-accordion > .field > .field_meta table,
+#cfs_fields li.cfs-tab-range.cfs-structure-conditional > .field > .field_meta table {
+    width: calc(100% - 5px);
+}
+
+#cfs_fields li.cfs-tab-range.cfs-structure-loop > .field > .field_meta td.field_type,
+#cfs_fields li.cfs-tab-range.cfs-structure-group > .field > .field_meta td.field_type,
+#cfs_fields li.cfs-tab-range.cfs-structure-accordion > .field > .field_meta td.field_type,
+#cfs_fields li.cfs-tab-range.cfs-structure-conditional > .field > .field_meta td.field_type {
+    width: 95px;
+}
+
+#cfs_fields li.cfs-structure-tab[data-outside-tabs="1"] {
+    margin-top: 0;
+    border-top: 10px solid #fff;
+}
+
+#cfs_fields .fields li.loop > ul {
+    min-height: 44px;
+}
+
+#cfs_fields .fields.cfs-drop-target,
+#cfs_fields .fields li.loop > ul.cfs-drop-target {
+    outline: 2px dashed rgba(34, 113, 177, 0.45);
+    outline-offset: -5px;
+}
+
+#cfs_fields > .inside > ul.fields.cfs-drop-target {
+    padding-bottom: 56px;
+}
+
+#cfs_fields .fields.cfs-drop-target-active,
+#cfs_fields .fields li.loop > ul.cfs-drop-target-active {
+    outline-color: #2271b1;
+    background-image: linear-gradient(rgba(34, 113, 177, 0.08), rgba(34, 113, 177, 0.08));
+}
+
+#cfs_fields .fields li.loop > ul.cfs-outdent-target:before,
+#cfs_fields li.cfs-outdent-tab-target:after {
+    content: attr(data-cfs-drop-label);
+    display: block;
+    box-sizing: border-box;
+    min-height: 34px;
+    margin: 2px 0 8px;
+    padding: 8px 12px;
+    border: 1px dashed #72aee6;
+    background: #f0f6fc;
+    color: #1d2327;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+}
+
+#cfs_fields .fields li.loop > ul.cfs-outdent-target {
+    padding-top: 14px;
+    padding-bottom: 18px;
+}
+
+#cfs_fields li.cfs-outdent-tab-target:after {
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+#cfs_fields .field.form_open {
+    border-bottom: 1px solid #DFDFDF;
+}
+
+#cfs_fields .field.form_open .field_meta td {
+    background-color: #0073aa;
+    color: #fff;
+}
+
+#cfs_fields .field.form_open .field_meta td a {
+    color: #fff;
+}
+
+#cfs_fields .field.cfs-duplicate-field-name .field_meta td {
+    background: #fff1f1;
+}
+
+#cfs_fields .field.cfs-duplicate-field-name .field_meta td.field_name {
+    color: #b32d2e;
+    font-weight: 700;
+}
+
+#cfs_fields .field.cfs-duplicate-field-name.form_open .field_meta td {
+    background: #b32d2e;
+    color: #fff;
+}
+
+#cfs_fields .field.cfs-duplicate-field-name.form_open .field_meta td a,
+#cfs_fields .field.cfs-duplicate-field-name.form_open .field_meta td.field_name {
+    color: #fff;
+}
+
+#cfs_fields .field_form input.cfs-duplicate-field-name-input {
+    border-color: #d63638;
+    box-shadow: 0 0 0 1px #d63638;
+}
+
+#cfs_fields .field_form .cfs-duplicate-field-name-warning {
+    margin: 6px 0 0 0 !important;
+    color: #b32d2e;
+    font-weight: 600;
+}
+
+#cfs_fields .field_meta tr.field_warning td {
+    background: #fff8e5;
+    color: #1d2327;
+    border-bottom: 1px solid #dfdfdf;
+}
+
+#cfs_fields .field_meta tr.field_warning td:nth-child(2) {
+    border-left: 4px solid #d63638;
+    padding-left: 8px;
+}
+
+/*---------------------------------------------------------------------------------------------
+    #cfs_rules (container)
+---------------------------------------------------------------------------------------------*/
+
+#cfs_rules .select2 {
+    width: 99.95%;
+}
+
+.cfs-placement-warning {
+    border-left: 4px solid #d63638;
+    color: #1d2327;
+    padding-left: 8px;
+}
+
+/*---------------------------------------------------------------------------------------------
+    field_meta
+---------------------------------------------------------------------------------------------*/
+
+.field_meta table {
+    border: 0;
+    border-radius: 0;
+    border-spacing: 0;
+    table-layout: fixed;
+    width: 100%;
+}
+
+.field_meta td {
+    border: 0;
+    border-bottom: 1px solid #dfdfdf;
+    padding: 8px 0;
+}
+
+.field_meta td.field_order {
+    width: 48px;
+    cursor: move;
+    position: relative;
+}
+
+.field_meta td.field_label {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.field_meta td.field_order:after {
+    content: '\f333';
+}
+
+.form_open .field_meta td.field_order:after {
+    color: #fff;
+}
+
+.field_meta td.field_name {
+    width: 136px;
+    box-sizing: border-box;
+    padding-right: 12px;
+    overflow: hidden;
+    text-align: right;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.field_meta td.field_type {
+    width: 100px;
+    overflow: hidden;
+    padding-left: 8px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+#cfs_fields .fields li li .field_meta td.field_type {
+    width: 80px;
+}
+
+#cfs_fields .fields li li li .field_meta td.field_type {
+    width: 60px;
+}
+
+#cfs_fields .fields li li li li .field_meta td.field_type {
+    width: 48px;
+}
+
+/*---------------------------------------------------------------------------------------------
+    field_form
+---------------------------------------------------------------------------------------------*/
+
+.field_form {
+    display: none;
+}
+
+.field_form table {
+    width: 100%;
+    border: none;
+    border-radius: 0;
+    border-spacing: 0;
+}
+
+.field_form td {
+    padding: 10px 12px;
+}
+
+.field_form td.label {
+    width: 24%;
+    vertical-align: top;
+}
+
+.field_form td.label label {
+    color: #333;
+}
+
+.field_form td.label p.description {
+    color: #666;
+    font-style: normal;
+    margin: 6px 0 0 0 !important;
+}
+
+.field_form span.required {
+    margin-right: 5px;
+    color: red;
+}
+
+.field_form tr.field_basics table {
+    padding: 10px 12px;
+    border-bottom: 1px solid #dfdfdf;
+    border-spacing: 0;
+}
+
+.field_form tr.field_basics td {
+    padding: 0 20px 0 0;
+    border: none;
+}
+
+.field_form tr.field_basics td:last-child {
+    padding: 0;
+}
+
+.field_form tr.field_label td {
+    border-top: 0;
+}
+
+.field_form tr.field_actions td {
+    background: #fff;
+}
+
+.field_form select,
+.field_form textarea,
+.field_form input[type="text"],
+.field_form input[type="email"],
+.field_form input[type="number"],
+.field_form input[type="url"] {
+    width: 99.95%;
+    margin-top: 10px;
+}
+
+.field_form select.multiple {
+    height: 100px;
+}
+
+.ui-sortable-placeholder {
+    box-sizing: border-box;
+    min-height: 42px;
+    margin: 4px 0;
+    border: 1px dashed #72aee6;
+    background: #f0f6fc;
+    visibility: visible !important;
+}
+
+.ui-sortable-placeholder:before {
+    content: attr(data-cfs-drop-label);
+    display: block;
+    padding: 11px 12px;
+    color: #1d2327;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+}
+
+/*---------------------------------------------------------------------------------------------
+    Buttons, links
+---------------------------------------------------------------------------------------------*/
+
+span.cfs_delete_field {
+    text-decoration: underline;
+    cursor: pointer;
+    color: red;
+}
+
+span.cfs_delete_field:hover {
+    text-decoration: none;
+    background: red;
+    color: #fff;
+}
+
+#cfs_fields .fields .button-primary.cfs_add_field_below {
+    vertical-align: baseline;
+}
+
+/*---------------------------------------------------------------------------------------------
+    Options
+---------------------------------------------------------------------------------------------*/
+
+#cfs_rules .inside,
+#cfs_extras .inside {
+    margin: 0;
+    padding: 0;
+}
+
+#cfs_rules table,
+#cfs_extras table {
+    width: 100%;
+    border-spacing: 0;
+}
+
+#cfs_rules table td,
+#cfs_extras table td {
+    padding: 10px 12px;
+    border-top: 1px solid #fff;
+    border-bottom: 1px solid #dfdfdf;
+}
+
+#cfs_rules table tr:last-child td,
+#cfs_extras table tr:last-child td {
+    border-bottom: none;
+}
+
+#cfs_rules table td.label,
+#cfs_extras table td.label {
+    width: 120px;
+    background: #fff;
+    vertical-align: top;
+}
+
+#cfs_rules table {
+    table-layout: fixed;
+}
+
+#cfs_rules table td {
+    box-sizing: border-box;
+}
+
+#cfs_rules table td.cfs-rule-label {
+    width: 120px;
+}
+
+#cfs_rules table td.cfs-rule-operator {
+    width: 120px;
+    vertical-align: top;
+}
+
+#cfs_rules table td.cfs-rule-value {
+    min-width: 0;
+}
+
+#cfs_rules table td.label label,
+#cfs_extras table td.label label {
+    color: #333;
+    line-height: 1.5em;
+}
+
+#cfs_rules table td.label p.description,
+#cfs_extras table td.label p.description {
+    color: #666;
+    font-style: normal;
+    margin: 6px 0 0 0 !important;
+}
+
+#cfs_rules table select,
+#cfs_extras table select,
+#cfs_rules table textarea,
+#cfs_extras table textarea,
+#cfs_rules table input[type="text"],
+#cfs_extras table input[type="text"] {
+    width: 99.95%;
+    height: auto;
+    padding: 5px;
+    outline: none;
+}
+
+#wpcontent #cfs_extras table select.multiple {
+    height: 60px;
+}
+
+#cfs_rules table td.cfs-rule-operator select,
+#cfs_rules table td.cfs-rule-value select,
+#cfs_rules table td.cfs-rule-value input.select2-ajax,
+#cfs_rules table td.cfs-rule-value .select2-container {
+    box-sizing: border-box;
+    max-width: 100%;
+    width: 100% !important;
+}
+
+#cfs_rules table td.cfs-rule-operator select {
+    min-width: 100px;
+    padding-right: 28px;
+}
+
+#cfs_rules table td.cfs-rule-value .select2-container {
+    display: block;
+}
+
+@media screen and (max-width: 782px) {
+    #cfs_rules table,
+    #cfs_rules table tbody,
+    #cfs_rules table tr,
+    #cfs_rules table td {
+        display: block;
+        width: 100% !important;
+    }
+
+    #cfs_rules table td.cfs-rule-operator,
+    #cfs_rules table td.cfs-rule-value {
+        border-top: 0;
+        padding-top: 0;
+    }
+}
+
+/*---------------------------------------------------------------------------------------------
+    Checkboxes
+---------------------------------------------------------------------------------------------*/
+
+span.checkbox {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    display: inline-block;
+    background: url(../images/checkbox-off.png) no-repeat;
+    vertical-align: bottom;
+    margin-right: 3px;
+}
+
+span.checkbox.active {
+    background: url(../images/checkbox-on.png) no-repeat;
+}
+
+/*---------------------------------------------------------------------------------------------
+    Hide some submit buttons
+---------------------------------------------------------------------------------------------*/
+
+#submitdiv #minor-publishing-actions,
+#submitdiv #misc-publishing-actions {
+    display: none;
+}
+
+#submitdiv #major-publishing-actions {
+    border-top: none;
+}
+
+
+/*---------------------------------------------------------------------------------------------
+    Icons
+---------------------------------------------------------------------------------------------*/
+
+.field_meta td.field_order:after {
+    display: block;
+    color: #aaa;
+
+    /* dashicons */
+    font-size: 20px;
+    font-family: dashicons;
+    width: 100%;
+    height: 20px;
+    line-height: 1;
+    font-weight: 400;
+    text-decoration: inherit;
+    vertical-align: top;
+    text-align: center;
+    -webkit-font-smoothing: antialiased;
+    -mos-osx-font-smoothing: grayscale;
+}
