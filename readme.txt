@@ -59,6 +59,7 @@ For setup instructions, field value output examples, migration notes, and implem
 * Photo Gallery
 * Color
 * Post Title (native WordPress title)
+* Post Content (native WordPress content)
 * Save / Publish (native WordPress save and publish controls)
 * Post Categories (Standard / Global)
 * Post Tags (Native)
@@ -75,7 +76,7 @@ For setup instructions, field value output examples, migration notes, and implem
 * Phone Number, Email Address, Number, URL, and Time fields with format validation.
 * Time field with hour and minute select menus.
 * Photo Gallery field with sortable media selection and gallery-friendly output data.
-* Native WordPress Post Title, Save / Publish, Standard and Shared Taxonomy Post Categories, Post Tags, and Featured Image fields inside CFS field groups.
+* Native WordPress Post Title, Post Content, Save / Publish, Standard and Shared Taxonomy Post Categories, Post Tags, and Featured Image fields inside CFS field groups.
 * Horizontal Group field for arranging multiple fields side by side, with evenly distributed and left-aligned layout options.
 * Accordion Group field for organizing child fields into collapsible sections on post edit screens.
 * Field Group editor buttons to add a new field directly below an existing field or inside a Loop, Horizontal Group, or Accordion Group.
@@ -114,7 +115,7 @@ Tabs cannot be placed inside an Accordion Group.
 
 = WordPress native field notes =
 
-Post Title, Save / Publish, Post Categories, Post Tags, and Featured Image edit the native WordPress objects directly. They are not CFS-only post meta fields.
+Post Title, Post Content, Save / Publish, Post Categories, Post Tags, and Featured Image edit the native WordPress objects directly. They are not CFS-only post meta fields.
 
 For Post Categories, child category selection can also select parent categories, and removing a parent selection removes its child selections. If all categories are removed, WordPress' default category is restored.
 
