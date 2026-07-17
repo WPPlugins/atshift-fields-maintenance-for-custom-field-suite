@@ -53,6 +53,8 @@ For setup instructions, field value output examples, migration notes, and implem
 * File Upload
 * Photo Gallery
 * Color
+* Post Title (native WordPress title)
+* Save / Publish (native WordPress save and publish controls)
 * Post Categories (Standard / Global)
 * Post Tags (native WordPress tags)
 * Featured Image (native WordPress featured image)
@@ -72,7 +74,7 @@ For setup instructions, field value output examples, migration notes, and implem
 * Phone, Email Address, Number, URL, and Time fields with format validation.
 * Time field with hour and minute select menus.
 * Photo Gallery field with sortable media selection and gallery-friendly output data.
-* Standard and Shared Taxonomy Post Categories, Post Tags, and Featured Image fields inside CFS field groups.
+* Native WordPress Post Title, Save / Publish, Standard and Shared Taxonomy Post Categories, Post Tags, and Featured Image fields inside CFS field groups.
 * Horizontal Group field for arranging multiple fields side by side, with evenly distributed and left-aligned layout options.
 * Accordion Group field for organizing child fields into collapsible sections on post edit screens.
 * Field Group editor buttons to add a new field directly below an existing field or inside a Loop, Horizontal Group, or Accordion Group.
@@ -111,7 +113,7 @@ Tabs cannot be placed inside an Accordion Group.
 
 = WordPress native field notes =
 
-Post Categories, Post Tags, and Featured Image edit the native WordPress objects directly. They are not CFS-only post meta fields.
+Post Title, Save / Publish, Post Categories, Post Tags, and Featured Image edit the native WordPress objects directly. They are not CFS-only post meta fields.
 
 For Post Categories, child category selection can also select parent categories, and removing a parent selection removes its child selections. If all categories are removed, WordPress' default category is restored.
 
@@ -121,7 +123,7 @@ This package includes local security and compatibility hardening on top of the u
 
 The maintenance work addresses known vulnerability classes around Loop field code execution, Term field SQL injection, CFS form title / content stored XSS, and existing post updates through CFS forms without normal edit capability checks.
 
-The changes were verified locally against the built-in CFS field types, added field types, and an upgrade path from the original 2.6.7 codebase. These checks are local verification only and are not a third-party security audit.
+The changes were verified locally against the built-in CFS field types, added field types, and an upgrade path from the original 2.6.7 codebase. This package has also been adjusted for the WordPress.org plugin directory and published through the official WordPress.org SVN release flow. WordPress.org publication is not a substitute for an independent third-party security audit.
 
 = Redistribution and license =
 
