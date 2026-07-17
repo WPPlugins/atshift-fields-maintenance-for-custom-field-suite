@@ -6,7 +6,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /*
 Plugin Name: atshift Fields (Maintenance for Custom Field Suite)
 Description: This plugin is a maintenance build of Custom Field Suite that lets you visually add custom fields to your WordPress edit pages.
-Version: 2.6.7.43
+Version: 2.6.7.44
 Author: Matt Gibbs / Maintenance: @shift Yoshiya Tsuchisaka
 Author URI: https://at-shift.net
 Text Domain: atshift-fields-maintenance-for-custom-field-suite
@@ -123,7 +123,7 @@ class Atshift_Fields_Maintenance_For_Custom_Field_Suite
         self::$instance = $this;
 
         // setup variables
-        define( 'ATSHIFT_CFS_VERSION', '2.6.7.43' );
+        define( 'ATSHIFT_CFS_VERSION', '2.6.7.44' );
         define( 'ATSHIFT_CFS_DIR', dirname( __FILE__ ) );
         define( 'ATSHIFT_CFS_URL', plugins_url( '', __FILE__ ) );
         define( 'ATSHIFT_CFS_FIELD_GROUP_POST_TYPE', 'atshift_cfs' );
@@ -134,6 +134,16 @@ class Atshift_Fields_Maintenance_For_Custom_Field_Suite
         define( 'ATSHIFT_CFS_LEGACY_NEXT_FIELD_ID_OPTION', 'cfs_next_field_id' );
         define( 'ATSHIFT_CFS_BLOCK_CATEGORY', 'atshift-cfs' );
         define( 'ATSHIFT_CFS_BLOCK_NAMESPACE', 'atshift-cfs' );
+
+        if ( ! defined( 'CFS_VERSION' ) ) {
+            define( 'CFS_VERSION', ATSHIFT_CFS_VERSION );
+        }
+        if ( ! defined( 'CFS_DIR' ) ) {
+            define( 'CFS_DIR', ATSHIFT_CFS_DIR );
+        }
+        if ( ! defined( 'CFS_URL' ) ) {
+            define( 'CFS_URL', ATSHIFT_CFS_URL );
+        }
 
         add_action( 'init', [ $this, 'load_textdomain' ], 0 );
 
@@ -247,6 +257,27 @@ function atshift_cfs_capture_output( $callback ) {
         ob_end_clean();
         throw $e;
     }
+}
+
+
+function atshift_cfs_apply_filters_compat( $legacy_hook, $current_hook, $value ) {
+    $args = func_get_args();
+    $args = array_slice( $args, 3 );
+
+    $legacy_args = array_merge( [ $value ], $args );
+    $value = apply_filters_ref_array( $legacy_hook, $legacy_args );
+
+    $current_args = array_merge( [ $value ], $args );
+    return apply_filters_ref_array( $current_hook, $current_args );
+}
+
+
+function atshift_cfs_do_action_compat( $legacy_hook, $current_hook ) {
+    $args = func_get_args();
+    $args = array_slice( $args, 2 );
+
+    do_action_ref_array( $legacy_hook, $args );
+    do_action_ref_array( $current_hook, $args );
 }
 
 
