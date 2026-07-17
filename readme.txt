@@ -39,7 +39,12 @@ For setup instructions, field value output examples, migration notes, and implem
 * Text
 * Textarea
 * WYSIWYG
-* Phone
+* Tab Group
+* Loop (repeatable fields)
+* Horizontal Group
+* Accordion Group (collapsible group)
+* Conditional Group
+* Phone Number
 * Email Address
 * Hyperlink
 * URL
@@ -56,22 +61,18 @@ For setup instructions, field value output examples, migration notes, and implem
 * Post Title (native WordPress title)
 * Save / Publish (native WordPress save and publish controls)
 * Post Categories (Standard / Global)
-* Post Tags (native WordPress tags)
-* Featured Image (native WordPress featured image)
+* Post Tags (Native)
+* Featured Image (Native)
 * Term
 * Relationship
 * User
-* Loop (repeatable fields)
-* Tab
-* Horizontal Group
-* Accordion Group (collapsible group)
 
 = Added features in this maintenance build =
 
 * Security hardening for known CFS 2.6.7 vulnerability classes.
 * PHP 8.2+ and WordPress admin compatibility fixes.
 * Checkbox and Radio Button fields.
-* Phone, Email Address, Number, URL, and Time fields with format validation.
+* Phone Number, Email Address, Number, URL, and Time fields with format validation.
 * Time field with hour and minute select menus.
 * Photo Gallery field with sortable media selection and gallery-friendly output data.
 * Native WordPress Post Title, Save / Publish, Standard and Shared Taxonomy Post Categories, Post Tags, and Featured Image fields inside CFS field groups.
@@ -84,7 +85,7 @@ For setup instructions, field value output examples, migration notes, and implem
 * Field type list ordering grouped by common editing workflows.
 * Field Group parent / child synchronization to reduce cases where nested fields disappear from the post edit screen.
 * Placement rule warnings for field groups that have no placement rules.
-* Configurable placeholders for Text, Phone, Email Address, Hyperlink, and URL fields.
+* Configurable placeholders for Text, Phone Number, Email Address, Hyperlink, and URL fields.
 
 = Usage =
 
@@ -139,12 +140,6 @@ When redistributing this package, keep the GPLv2 license notice, preserve the or
 * [Implementation examples](https://cfs.at-shift.net/en/examples/)
 * [Development repository](https://github.com/at-shift/at-shift-cfs)
 * [Original Custom Field Suite source](https://github.com/mgibbs189/custom-field-suite)
-
-== Screenshots ==
-
-1. Field Group editor with the field type selector and added field types.
-2. Field Group editor structure view with Tabs, Loops, Horizontal Groups, Accordion Groups, and Conditional Groups.
-3. Post edit screen with CFS fields, Tabs, and native Save / Publish controls.
 
 == Changelog ==
 
