@@ -19,6 +19,15 @@ msgstr ""
 msgid "Conditional Group"
 msgstr ""
 
+#: ../templates/admin_head.php:63
+msgid "Unnamed condition"
+msgstr ""
+
+#: ../templates/admin_head.php:65
+#, php-format
+msgid "Condition \"%s\""
+msgstr ""
+
 #: ../includes/fields/conditional.php:107
 msgid "Display Type"
 msgstr ""
@@ -440,20 +449,28 @@ msgstr ""
 msgid "The field group with the lowest order will appear first."
 msgstr ""
 
-#: ../templates/meta_box_extras.php:45
-msgid "Position"
+#: ../templates/meta_box_extras.php:281
+msgid "Field Group Position"
 msgstr ""
 
-#: ../templates/meta_box_extras.php:48
+#: ../templates/meta_box_extras.php:284
 msgid "Normal"
 msgstr ""
 
-#: ../templates/meta_box_extras.php:49
+#: ../templates/meta_box_extras.php:285
 msgid "Side"
 msgstr ""
 
-#: ../templates/meta_box_extras.php:54
-msgid "Display Settings"
+#: ../templates/meta_box_extras.php:287
+msgid "Controls where this field group appears on the edit screen."
+msgstr ""
+
+#: ../templates/meta_box_extras.php:293
+msgid "Native Editor Display Settings"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:298
+msgid "These settings hide native WordPress editor sections for matching posts, regardless of where this field group is displayed."
 msgstr ""
 
 #: ../templates/meta_box_extras.php:64
@@ -462,6 +479,104 @@ msgstr ""
 
 #: ../templates/meta_box_extras.php:78
 msgid "Hide page attributes"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:92
+msgid "Force the post edit screen layout to 1 column"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:309
+msgid "Third-party side meta boxes are not hidden; in the 1-column layout, they appear below the main editor area."
+msgstr ""
+
+#: ../templates/meta_box_extras.php:93
+msgid "All roles"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:94
+msgid "All roles except Administrators / Web administrators"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:95
+msgid "Selected roles only"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:96
+msgid "Select roles when using selected roles only"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:157
+msgid "Already controlled by a native field in this field group."
+msgstr ""
+
+#: ../templates/meta_box_extras.php:163
+#, php-format
+msgid "Already controlled by \"%s\"."
+msgstr ""
+
+#: ../templates/meta_box_extras.php:97
+msgid "Screen Layout"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:98
+msgid "Side Sections"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:99
+msgid "Hide categories"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:100
+msgid "Hide tags"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:101
+msgid "Hide featured image"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:313
+#: ../templates/meta_box_extras.php:329
+msgid "Hiding behavior"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:103
+msgid "Main Sections"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:105
+msgid "Hide format"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:106
+msgid "Hide comments"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:107
+msgid "Hide discussion"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:108
+msgid "Hide excerpt"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:109
+msgid "Hide trackbacks"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:110
+msgid "Hide permalink"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:110
+msgid "Hide slug"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:111
+msgid "Hide author"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:112
+msgid "Hide custom fields"
 msgstr ""
 
 #: ../templates/meta_box_fields.php:60
@@ -476,8 +591,60 @@ msgstr ""
 msgid "is not"
 msgstr ""
 
+#: ../templates/meta_box_rules.php:57
+msgid "Standard"
+msgstr ""
+
+#: ../templates/meta_box_rules.php:70
+msgid "Administrator"
+msgstr ""
+
+#: ../templates/meta_box_rules.php:70
+msgid "Editor"
+msgstr ""
+
+#: ../templates/meta_box_rules.php:70
+msgid "Author"
+msgstr ""
+
+#: ../templates/meta_box_rules.php:70
+msgid "Contributor"
+msgstr ""
+
+#: ../templates/meta_box_rules.php:70
+msgid "Subscriber"
+msgstr ""
+
 #: ../templates/meta_box_rules.php:98 ../templates/meta_box_rules.php:103
 msgid "Leave blank to skip this rule"
+msgstr ""
+
+#: ../templates/meta_box_rules.php:248
+msgid "The results could not be loaded."
+msgstr ""
+
+#: ../templates/meta_box_rules.php:253
+msgid "Please enter 1 more character"
+msgstr ""
+
+#: ../templates/meta_box_rules.php:256
+msgid "Please enter %s or more characters"
+msgstr ""
+
+#: ../templates/meta_box_rules.php:259
+msgid "Loading more results..."
+msgstr ""
+
+#: ../templates/meta_box_rules.php:262
+msgid "No results found"
+msgstr ""
+
+#: ../templates/meta_box_rules.php:265
+msgid "Searching..."
+msgstr ""
+
+#: ../templates/meta_box_rules.php:282
+msgid "%s allowed"
 msgstr ""
 
 #: ../templates/meta_box_rules.php:258
@@ -604,7 +771,7 @@ msgid "Custom Field Suite"
 msgstr ""
 
 #: ../includes/init.php:154
-msgid "at-shift CFS Tools"
+msgid "atshift Fields Tool"
 msgstr ""
 
 #: ../includes/fields/phone.php:8
@@ -790,13 +957,37 @@ msgstr ""
 msgid "A newer version %s is available on GitHub."
 msgstr ""
 
+msgid "Add at least one field to this tab group."
+msgstr ""
+
 msgid "Add two or more fields to this horizontal group."
+msgstr ""
+
+msgid "Add at least one field to this loop group."
+msgstr ""
+
+msgid "Add at least one field to this accordion group."
+msgstr ""
+
+msgid "Set conditions and add fields to each condition."
+msgstr ""
+
+msgid "Add fields to each condition."
+msgstr ""
+
+msgid "Create two or more conditions, then add fields to each condition."
+msgstr ""
+
+msgid "Add fields to each empty condition."
 msgstr ""
 
 msgid "Tabs, loops, and horizontal groups cannot be placed inside a horizontal group."
 msgstr ""
 
 msgid "Code View"
+msgstr ""
+
+msgid "Shortcode"
 msgstr ""
 
 msgid "Plain text"
@@ -1214,4 +1405,28 @@ msgstr ""
 
 #: includes/fields/post_content.php
 msgid "You do not have permission to change the native content."
+msgstr ""
+
+#: includes/fields/wp_category.php
+msgid "Category Display"
+msgstr ""
+
+#: includes/fields/wp_category.php
+msgid "Arrange parent categories horizontally"
+msgstr ""
+
+#: includes/fields/wp_category.php
+msgid "Arrange child and grandchild categories horizontally"
+msgstr ""
+
+#: includes/fields/wp_category.php
+msgid "Leave both unchecked to use the traditional category tree."
+msgstr ""
+
+#: includes/fields/wp_tag.php:35
+msgid "Choose from the most used tags"
+msgstr ""
+
+#: includes/fields/wp_tag.php:45
+msgid "No frequently used tags are available yet."
 msgstr ""

@@ -3,7 +3,7 @@ Contributors: mgibbs189, atshift
 Tags: custom fields, postmeta, relationship, repeater, fields
 Requires at least: 5.0
 Tested up to: 7.0
-Stable tag: 3.0.0
+Stable tag: 3.0.1
 License: GPLv2
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -11,11 +11,13 @@ Add custom fields to posts, pages, and custom post types.
 
 == Description ==
 
-atshift Fields has received a major update to v3. This version is an extended edition based on Custom Field Suite. This major update also brings more flexibility for creating post editing screens for companies and organizations.
+atshift Fields is a maintenance build of Custom Field Suite for WordPress sites that rely on structured fields and need clearer, safer editing screens. It helps organize complex editing screens with Tab Groups, Horizontal Groups, Accordion Groups, Conditional Groups, and Loops.
 
-Custom Field Suite (CFS) is a lightweight WordPress plugin for adding custom fields to posts, pages, and custom post types.
+Version 3 and later focus on practical field management for content-heavy sites. The Field Group editor has been redesigned for nested groups, drag-and-drop editing, responsive layouts, and multilingual admin labels. Conditional Groups can provide condition-specific areas for relevant child fields, while Tab Groups help split large field sets into manageable sections. It also adds native WordPress fields, including post title, content, save and publish controls, categories, tags, featured image, and post editing screen display controls.
 
-This package is a maintenance build based on the upstream Custom Field Suite 2.6.7 release. It keeps the basic CFS data structure and API compatibility while adding security hardening, admin compatibility fixes, and practical field types for existing CFS sites.
+v3 also adds Code View, Shortcode output through `CFS()->get()`, and role-aware controls for editing sensitive fields or hiding unnecessary native editor sections.
+
+The plugin keeps compatibility with the original Custom Field Suite API and saved data while adding security hardening, admin compatibility fixes, and practical field types for existing CFS sites.
 
 For setup instructions, field value output examples, migration notes, and implementation examples, see the [atshift Fields documentation site](https://cfs.at-shift.net/en/).
 
@@ -52,6 +54,8 @@ For setup instructions, field value output examples, migration notes, and implem
 * File Upload
 * Photo Gallery
 * Color
+* Code View
+* Shortcode
 * Post Title (native WordPress title)
 * Post Content (native WordPress content)
 * Save / Publish (native WordPress save and publish controls)
@@ -95,6 +99,12 @@ Example:
 
 For rich text fields, use an appropriate HTML sanitizer such as `wp_kses_post()`.
 
+= Tab Group notes =
+
+Tab Group is a layout field for splitting fields on the post edit screen into tabbed sections.
+
+Place a Tab Group before the fields that should appear in that tab. Another Tab Group starts another tab section.
+
 = Horizontal Group notes =
 
 Horizontal Group is a layout field for placing multiple child fields side by side on the post edit screen. On narrow screens, the fields stack vertically.
@@ -106,6 +116,12 @@ Horizontal Groups are intended to contain multiple normal fields. Tabs, Loops, A
 Accordion Group is a layout field for placing child fields inside a collapsible section on the post edit screen. It can be configured to open by default.
 
 Tabs cannot be placed inside an Accordion Group.
+
+= Conditional Group notes =
+
+Conditional Group is a layout field for displaying different child fields depending on a selected radio button or dropdown choice on the post edit screen.
+
+Child fields can be assigned to condition-specific areas in the Field Group editor. Tabs and other Conditional Groups cannot be placed inside a Conditional Group.
 
 = WordPress native field notes =
 
@@ -138,30 +154,35 @@ When redistributing this package, keep the GPLv2 license notice, preserve the or
 
 == Screenshots ==
 
-1. Field Group editor with the field type selector and added native/layout field types.
-2. Field Group editor showing nested Tabs, Accordion Groups, Conditional Groups, Loops, and Horizontal Groups.
-3. Post edit screen with CFS fields, Tabs, and native Save / Publish controls.
-4. Placement Rules and Extras settings for controlling where field groups appear and how editor areas behave.
+1. Field Group editor with the field type selector and native WordPress field types.
+2. Nested field groups using tabs, accordions, conditional groups, loops, and horizontal groups.
+3. Dedicated field group inputs displayed on the WordPress page editing screen.
+4. Placement rules for post types, post formats, user roles, posts, taxonomy terms, and page templates.
+5. Extra display settings for edit-screen layout, native section visibility, and role-based hiding behavior.
 
 == Changelog ==
 
+= 3.0.1 =
+
+* Added a Shortcode field that returns rendered shortcode output through `CFS()->get()`.
+* Added role-based shortcode editing controls. Users without permission do not see the field, and existing shortcode values are preserved when they save other fields.
+* Added an Extra Display Setting to force the classic post edit Screen Options layout to 1 column.
+* Added Side / Main Extra Display Settings for hiding unnecessary native editor sections with section-level role targeting.
+
 = 3.0.0 =
-* Added Post Content (Native) for editing native WordPress content from Field Groups.
 
-= 2.6.7.45.2 =
-* Improved automatic field names for group and native WordPress fields.
-* Added required validation to Post Categories and role-controlled Move to Trash support to Save / Publish.
-
-= 2.6.7.45.1 =
-* Refined Save / Publish field status behavior and labels.
-* Fixed the Field Group editor update button state after duplicate field name validation.
-
-= 2.6.7.45 =
-* Added native WordPress Post Title and Save / Publish fields.
-* Improved Gutenberg / Block Editor and classic meta box compatibility.
-* Improved validation error visibility across Tabs, Loops, and grouped fields.
-
-= 2.6.7.44.0.1 =
-* Added an after-input helper text setting for supported fields.
-* Improved field setting labels, tooltips, placeholders, and multilingual translations.
-* Removed default value settings from Email Address, Phone Number, and URL fields.
+* Redesigned the Field Group editor UI, including group hierarchy, spacing, drag-and-drop behavior, and responsive layouts.
+* Clarified nested structures for Tab, Accordion, Loop, Horizontal, and Conditional groups.
+* Added condition-specific drop areas for Conditional Groups so dragged fields can be assigned to each condition more easily.
+* Added automatic field-name handling for group fields and native WordPress fields to reduce unnecessary manual input.
+* Improved native WordPress field support for Post Title, Post Content, Save / Publish, Post Categories, Post Tags, and Featured Image.
+* Refined Save / Publish status, visibility, publish date, draft, publish, and update behavior.
+* Improved display and selection behavior for Post Categories (Standard / Global) and Post Tags.
+* Improved admin previews and handling for Photo Gallery, File Upload, and image fields.
+* Updated the atshift Fields Tool UI with clearer Export / Import / Reset guidance and translations.
+* Improved placement rules, extras, tooltips, Select2/Selectize displays, and admin UI details.
+* Refined required-field and group-structure warnings so issues are easier to understand.
+* Improved metabox compatibility and display stability in both Block Editor and Classic Editor environments.
+* Cleaned up internal PHP/CSS/JavaScript while preserving compatibility with the original Custom Field Suite API and saved data.
+* Strengthened admin save and AJAX handling, including nonce and capability checks.
+* Updated multilingual translations for new fields, settings, warnings, and tool screens.
