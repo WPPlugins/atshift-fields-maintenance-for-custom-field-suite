@@ -3,7 +3,7 @@ Contributors: mgibbs189, atshift
 Tags: custom fields, postmeta, relationship, repeater, fields
 Requires at least: 5.0
 Tested up to: 7.0
-Stable tag: 3.0.1
+Stable tag: 3.0.1.1
 License: GPLv2
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -152,6 +152,17 @@ When redistributing this package, keep the GPLv2 license notice, preserve the or
 * [Development repository](https://github.com/at-shift/at-shift-cfs)
 * [Original Custom Field Suite source](https://github.com/mgibbs189/custom-field-suite)
 
+== Installation ==
+
+1. Back up your files and database before replacing an existing Custom Field Suite installation.
+2. Deactivate the original Custom Field Suite plugin before activating this maintenance build.
+3. Install and activate atshift Fields from the WordPress plugin directory, or upload the plugin folder to `/wp-content/plugins/`.
+4. Open the atshift Fields / Field Groups admin screen.
+5. Create a Field Group, add fields, and set Placement Rules for the edit screens where it should appear.
+6. Use `CFS()->get()` in your theme templates to display saved field values.
+
+For detailed guides and examples, see the [documentation site](https://cfs.at-shift.net/en/).
+
 == Screenshots ==
 
 1. Field Group editor with the field type selector and native WordPress field types.
@@ -160,7 +171,33 @@ When redistributing this package, keep the GPLv2 license notice, preserve the or
 4. Placement rules for post types, post formats, user roles, posts, taxonomy terms, and page templates.
 5. Extra display settings for edit-screen layout, native section visibility, and role-based hiding behavior.
 
+== Frequently Asked Questions ==
+
+= Is this the official successor to Custom Field Suite? =
+
+No. atshift Fields is an independent, unofficial compatible maintenance and extension build distributed under GPLv2.
+
+= Can I replace the original Custom Field Suite with atshift Fields? =
+
+In many cases, yes. The plugin preserves the main data structures and API compatibility, but always back up your site and test on staging before replacement.
+
+= Does atshift Fields preserve the original Custom Field Suite API? =
+
+Yes. It preserves the main APIs used by existing themes, including `CFS()->get()`, `get_field_info()`, `get_reverse_related()`, `save()`, `find_fields()`, and `form()`.
+
+= Which translations are bundled? =
+
+The release package includes bundled translation files for ca, de_DE, es_ES, fa_IR, fr_FR, hu_HU, it_IT, ja, nl_NL, pl_PL, pt_BR, ru_RU, tr_TR, and zh_CN.
+
+= Where can I find documentation? =
+
+See the [atshift Fields documentation site](https://cfs.at-shift.net/en/) for setup guides, output examples, API notes, and implementation examples.
+
 == Changelog ==
+
+= 3.0.1.1 =
+
+* Bundled translation files in the WordPress.org release package.
 
 = 3.0.1 =
 
