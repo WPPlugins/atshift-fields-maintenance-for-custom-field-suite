@@ -796,8 +796,8 @@ msgstr "Gekopieerd"
 
 msgid "Language"
 msgstr "Taal"
-msgid "This plugin is a maintenance build of Custom Field Suite that lets you visually add custom fields to your WordPress edit pages."
-msgstr "Deze plugin is een onderhoudsversie van Custom Field Suite waarmee je visueel aangepaste velden aan de WordPress-bewerkingsschermen kunt toevoegen."
+msgid "This plugin is a maintained and extended version of Custom Field Suite that adds more effective and flexible input fields to WordPress edit screens."
+msgstr "Deze plugin is een onderhouds- en uitbreidingsversie van Custom Field Suite waarmee je effectievere en flexibelere invoervelden aan WordPress-bewerkingsschermen kunt toevoegen."
 msgctxt "date picker"
 msgid "Clear"
 msgstr "Wissen"
@@ -1185,3 +1185,18 @@ msgstr "Geen resultaten gevonden"
 
 msgid "Searching..."
 msgstr "Zoeken..."
+
+msgid "Require a condition selection"
+msgstr "Maak conditiekeuze verplicht"
+
+msgid "Contains required fields"
+msgstr "Bevat verplichte velden"
+
+msgid "Please select a condition"
+msgstr "Selecteer een conditie"
+
+msgid "Hide the category search box"
+msgstr "Categoriezoekveld verbergen"
+
+msgid "Hide the selected-only filter"
+msgstr "Filter alleen geselecteerd verbergen"

@@ -798,8 +798,8 @@ msgstr "Copiat"
 
 msgid "Language"
 msgstr "Idioma"
-msgid "This plugin is a maintenance build of Custom Field Suite that lets you visually add custom fields to your WordPress edit pages."
-msgstr "Aquest connector és una versió de manteniment de Custom Field Suite que permet afegir visualment camps personalitzats a les pantalles d'edició de WordPress."
+msgid "This plugin is a maintained and extended version of Custom Field Suite that adds more effective and flexible input fields to WordPress edit screens."
+msgstr "Aquest connector és una versió de manteniment i ampliada de Custom Field Suite que afegeix camps d'entrada més efectius i flexibles a les pantalles d'edició de WordPress."
 msgctxt "date picker"
 msgid "Clear"
 msgstr "Neteja"
@@ -1187,3 +1187,18 @@ msgstr "No s'han trobat resultats"
 
 msgid "Searching..."
 msgstr "S'esta cercant..."
+
+msgid "Require a condition selection"
+msgstr "Requereix una seleccio de condicio"
+
+msgid "Contains required fields"
+msgstr "Conte camps obligatoris"
+
+msgid "Please select a condition"
+msgstr "Seleccioneu una condicio"
+
+msgid "Hide the category search box"
+msgstr "Amaga el quadre de cerca de categories"
+
+msgid "Hide the selected-only filter"
+msgstr "Amaga el filtre de nomes seleccionats"

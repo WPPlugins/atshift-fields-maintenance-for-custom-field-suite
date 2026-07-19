@@ -42,6 +42,10 @@ msgstr "ドロップダウン"
 msgid "Used for radio buttons. The first choice is used when left blank."
 msgstr "ラジオボタンで使用します。空欄の場合は最初の選択肢が使用されます。"
 
+#: ../includes/fields/conditional.php:174
+msgid "Require a condition selection"
+msgstr "条件の選択を必須にする"
+
 #: ../templates/field_html.php:94
 msgid "Display for choice"
 msgstr "条件分岐の表示指定"
@@ -974,6 +978,9 @@ msgstr "ループグループには1つ以上のフィールドを登録して�
 msgid "Add at least one field to this accordion group."
 msgstr "アコーディオングループには1つ以上のフィールドを登録してください。"
 
+msgid "Contains required fields"
+msgstr "内部に必須項目があります"
+
 msgid "Set conditions and add fields to each condition."
 msgstr "条件を設定してそれぞれの条件にフィールドを追加してください"
 
@@ -1085,8 +1092,8 @@ msgstr "コピーしました"
 
 msgid "Language"
 msgstr "言語"
-msgid "This plugin is a maintenance build of Custom Field Suite that lets you visually add custom fields to your WordPress edit pages."
-msgstr "このプラグインは、WordPressの編集画面にカスタムフィールドを視覚的に追加できる Custom Field Suite のメンテナンスビルド版です。"
+msgid "This plugin is a maintained and extended version of Custom Field Suite that adds more effective and flexible input fields to WordPress edit screens."
+msgstr "このプラグインは、より効果的で柔軟な入力フィールドをWordPressの編集画面に追加できる Custom Field Suite のメンテナンス&拡張版です。"
 
 msgid "Accordion Group"
 msgstr "アコーディオン (開閉グループ)"
@@ -1135,6 +1142,9 @@ msgstr "URLを入力してください"
 
 msgid "Please enter a valid URL"
 msgstr "正しいURLを入力してください"
+
+msgid "Please select a condition"
+msgstr "条件を選択してください"
 
 msgid "Please select a time"
 msgstr "時刻を選択してください"
@@ -1500,6 +1510,14 @@ msgstr "子・孫カテゴリーを横に並べる"
 #: includes/fields/wp_category.php
 msgid "Leave both unchecked to use the traditional category tree."
 msgstr "どちらも未選択の場合は従来通りのカテゴリー階層で表示します。"
+
+#: includes/fields/wp_category.php
+msgid "Hide the category search box"
+msgstr "カテゴリー検索欄を非表示にする"
+
+#: includes/fields/wp_category.php
+msgid "Hide the selected-only filter"
+msgstr "選択済みだけ表示フィルターを非表示にする"
 
 #: includes/fields/wp_tag.php:35
 msgid "Choose from the most used tags"

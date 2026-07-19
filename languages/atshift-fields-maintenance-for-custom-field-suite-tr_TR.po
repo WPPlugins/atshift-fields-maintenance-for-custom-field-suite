@@ -809,8 +809,8 @@ msgstr "Kopyalandi"
 
 msgid "Language"
 msgstr "Dil"
-msgid "This plugin is a maintenance build of Custom Field Suite that lets you visually add custom fields to your WordPress edit pages."
-msgstr "Bu eklenti, WordPress düzenleme ekranlarına görsel olarak özel alanlar eklemenizi sağlayan Custom Field Suite bakım sürümüdür."
+msgid "This plugin is a maintained and extended version of Custom Field Suite that adds more effective and flexible input fields to WordPress edit screens."
+msgstr "Bu eklenti, WordPress düzenleme ekranlarına daha etkili ve esnek giriş alanları ekleyen Custom Field Suite'in bakım ve genişletilmiş sürümüdür."
 msgctxt "date picker"
 msgid "Clear"
 msgstr "Temizle"
@@ -1202,3 +1202,18 @@ msgstr "Sonuc bulunamadi"
 
 msgid "Searching..."
 msgstr "Araniyor..."
+
+msgid "Require a condition selection"
+msgstr "Kosul secimini zorunlu yap"
+
+msgid "Contains required fields"
+msgstr "Zorunlu alanlar icerir"
+
+msgid "Please select a condition"
+msgstr "Lutfen bir kosul secin"
+
+msgid "Hide the category search box"
+msgstr "Kategori arama kutusunu gizle"
+
+msgid "Hide the selected-only filter"
+msgstr "Yalnizca secilenler filtresini gizle"
