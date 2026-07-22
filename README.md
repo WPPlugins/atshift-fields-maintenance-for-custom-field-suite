@@ -143,7 +143,7 @@ Custom Field Suite (CFS) は、作者による開発が 2024年8月以降停止�
 
 ## Installation (インストール方法)
 
-Current maintenance version: 3.0.2.3 (現在のメンテナンスバージョン: 3.0.2.3)
+Current maintenance version: 3.0.2.6 (現在のメンテナンスバージョン: 3.0.2.6)
 
 Install the public release from WordPress.org when possible:
 
@@ -274,15 +274,51 @@ add_action( 'init', function() {
 
 ## Maintenance Release Notes (メンテナンスリリース履歴)
 
-### 3.0.2.3
+### 3.0.2.6
 
 #### English
 
-- Improved native title settings, frontend visual editor fonts, Extras display settings, and Tab Group editing UI.
+- Improved field heading styling so labels stand out more clearly while following the user's admin color scheme.
+- Improved Loop row spacing, color-scheme-aware row styling, and safer row action controls.
+- Improved Loop row heading behavior and added guidance for dynamic row labels.
+- Improved required-field error feedback so users can more easily find and resolve validation errors.
+- Added an Extra display setting for hiding Global Categories.
+- Removed the default value setting from the Shortcode field.
+- Fixed a WYSIWYG initialization warning that could interrupt later field scripts.
 
 #### 日本語
 
-- 投稿タイトル設定、フロントエンドのビジュアルエディタフォント、Extras の表示設定、タブグループの編集画面UIを改善しました。
+- フィールド見出しのスタイルを調整し、ユーザーの管理画面カラースキームに合わせながら見出しとして識別しやすくしました。
+- ループ行の余白、カラースキームに合わせた行スタイル、行操作UIを調整しました。
+- ループ行の見出し表示を改善し、動的な行ラベル指定の説明を追加しました。
+- 必須フィールドの入力エラー時に、エラー箇所を見つけて修正しやすくなるよう案内表示を改善しました。
+- エクストラの表示設定に、グローバルカテゴリーを隠す設定を追加しました。
+- ショートコードフィールドからデフォルト値設定を削除しました。
+- WYSIWYG 初期化時の警告によって後続のフィールドスクリプトが止まることがある問題を修正しました。
+
+### 3.0.2.5
+
+#### English
+
+- Improved field placement when dragging fields into lower Tab Groups.
+- Improved where the bottom "Add New Field" button places fields when Tab Groups are present.
+- Fixed field addition issues when multiple Loop fields exist on the same field group.
+- Improved mobile spacing for nested category items.
+- Added a warning for empty Tab Group labels.
+- Adjusted several edit-screen colors to follow the user's admin color scheme.
+- Improved Textarea height adjustment for saved long content.
+- Added missing translations.
+
+#### 日本語
+
+- 下部のタブフィールドへフィールドをドラッグする際の配置を改善しました。
+- タブフィールドがある場合、最下部の「新規フィールドを追加」ボタンで追加される場所を改善しました。
+- 複数のループ（複製フィールド）が存在するとき、フィールドを追加できないことがある問題を改善しました。
+- モバイル表示で、カテゴリーに縦方向の余白ができることがある問題を改善しました。
+- タブグループのラベルが未入力の場合に警告を表示するようにしました。
+- ユーザーの管理画面カラースキームに合わせて、編集画面内の一部のカラーが追随するようにしました。
+- テキストエリアの入力内容に応じて、保存後のテキストエリアの高さが追随するようにしました。
+- 一部の翻訳を追加しました。
 
 For full release history, see [GitHub Releases](https://github.com/at-shift/at-shift-cfs/releases).
 
@@ -290,11 +326,10 @@ For full release history, see [GitHub Releases](https://github.com/at-shift/at-s
 
 ## Attribution (帰属表示)
 
-- Original plugin (元プラグイン): Custom Field Suite (CFS)
-- Original author (元作者): Matt Gibbs
+- Original (元): Custom Field Suite (CFS) / Matt Gibbs
 - Original project (元プロジェクト): https://wordpress.org/plugins/custom-field-suite/
 - Original source (元ソースコード): https://github.com/mgibbs189/custom-field-suite
-- Maintenance build (メンテナンスビルド版): @shift Yoshiya Tsuchisaka
+- Extension and maintenance (拡張・更新): @shift
 - GitHub account (GitHub アカウント): https://github.com/at-shift
 
 The original author attribution and GPLv2 license are preserved. This repository
