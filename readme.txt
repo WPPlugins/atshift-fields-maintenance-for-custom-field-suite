@@ -3,7 +3,7 @@ Contributors: mgibbs189, atshift
 Tags: custom fields, postmeta, relationship, repeater, fields
 Requires at least: 5.0
 Tested up to: 7.1
-Stable tag: 3.0.5.1
+Stable tag: 3.0.5.2
 License: GPLv2
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -162,11 +162,6 @@ When redistributing this package, keep the GPLv2 license notice, preserve the or
 * [Development repository](https://github.com/at-shift/at-shift-cfs)
 * [Original Custom Field Suite source](https://github.com/mgibbs189/custom-field-suite)
 
-= Related Projects =
-
-* [atshift User Profile Fields](https://wordpress.org/plugins/atshift-user-profile-fields/) - organize WordPress user profile fields with a similar field-building experience.
-* [atshift Freeform Login](https://wordpress.org/plugins/atshift-freeform-login/) - design the WordPress login screen and place a matching login form on site pages.
-
 == Installation ==
 
 1. Back up your files and database before replacing an existing Custom Field Suite installation.
@@ -208,7 +203,17 @@ The release package includes bundled translation files for ca, de_DE, en_GB, es_
 
 See the [atshift Fields documentation site](https://cfs.at-shift.net/en/) for setup guides, output examples, API notes, and implementation examples.
 
+== Related Projects ==
+
+* [atshift User Profile Fields](https://wordpress.org/plugins/atshift-user-profile-fields/) - organize WordPress user profile fields with a similar field-building experience.
+* [atshift Freeform Login](https://wordpress.org/plugins/atshift-freeform-login/) - design the WordPress login screen and place a matching login form on site pages.
+* [atshift Feed Builder](https://wordpress.org/plugins/atshift-feed-builder/) - create purpose-specific RSS 2.0 and JSON Feed 1.1 feeds from structured WordPress content, including atshift Fields values.
+
 == Changelog ==
+
+= 3.0.5.2 =
+
+* Standardized the plugin metadata links shown on the Plugins screen.
 
 = 3.0.5.1 =
 
