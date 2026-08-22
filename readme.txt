@@ -3,7 +3,7 @@ Contributors: mgibbs189, atshift
 Tags: custom fields, postmeta, relationship, repeater, fields
 Requires at least: 5.0
 Tested up to: 7.1
-Stable tag: 3.0.5.2
+Stable tag: 3.0.5.3
 License: GPLv2
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -195,21 +195,16 @@ In many cases, yes. The plugin preserves the main data structures and API compat
 
 Yes. It preserves the main APIs used by existing themes, including `CFS()->get()`, `get_field_info()`, `get_reverse_related()`, `save()`, `find_fields()`, and `form()`.
 
-= Which translations are bundled? =
-
-The release package includes bundled translation files for ca, de_DE, en_GB, es_ES, fa_IR, fr_FR, hu_HU, it_IT, ja, ko_KR, nl_NL, pl_PL, pt_BR, ru_RU, tr_TR, zh_CN, and zh_TW.
-
 = Where can I find documentation? =
 
 See the [atshift Fields documentation site](https://cfs.at-shift.net/en/) for setup guides, output examples, API notes, and implementation examples.
 
-== Related Projects ==
-
-* [atshift User Profile Fields](https://wordpress.org/plugins/atshift-user-profile-fields/) - organize WordPress user profile fields with a similar field-building experience.
-* [atshift Freeform Login](https://wordpress.org/plugins/atshift-freeform-login/) - design the WordPress login screen and place a matching login form on site pages.
-* [atshift Feed Builder](https://wordpress.org/plugins/atshift-feed-builder/) - create purpose-specific RSS 2.0 and JSON Feed 1.1 feeds from structured WordPress content, including atshift Fields values.
-
 == Changelog ==
+
+= 3.0.5.3 =
+
+* Reviewed standalone operation and integrations between atshift projects with Codex Security Check, fixing potential defects and security issues and applying additional hardening.
+* Made other minor fixes.
 
 = 3.0.5.2 =
 

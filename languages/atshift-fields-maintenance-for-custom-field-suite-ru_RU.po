@@ -1,0 +1,1880 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: at-shift CFS\n"
+"POT-Creation-Date: 2015-10-20 22:30-0400\n"
+"PO-Revision-Date: 2015-10-20 22:30-0400\n"
+"Last-Translator: Matt Gibbs <hello@facetwp.com>\n"
+"Language-Team: Glebcha <glebcha@gmail.com>\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 1.8.5\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SearchPath-0: ..\n"
+
+#: ../includes/fields/conditional.php:7
+#, fuzzy
+msgid "Conditional Group"
+msgstr "Горизонтальная группа"
+
+#: ../templates/admin_head.php:63
+msgid "Unnamed condition"
+msgstr ""
+
+#: ../templates/admin_head.php:65
+#, php-format
+msgid "Condition \"%s\""
+msgstr ""
+
+#: ../includes/fields/conditional.php:107
+#, fuzzy
+msgid "Display Type"
+msgstr "Тип файла"
+
+#: ../includes/fields/conditional.php:120
+msgid "Dropdown"
+msgstr ""
+
+#: ../includes/fields/conditional.php:147
+msgid "Used for radio buttons. The first choice is used when left blank."
+msgstr ""
+
+#: ../includes/fields/conditional.php:174
+msgid "Require a condition selection"
+msgstr "Сделать выбор условия обязательным"
+
+#: ../templates/field_html.php:94
+msgid "Display for choice"
+msgstr ""
+
+#: ../templates/field_html.php:95
+msgid "Choose the parent Conditional Group value that displays this field."
+msgstr ""
+
+#: ../templates/admin_head.php:50
+#, fuzzy
+msgid ""
+"Tabs and conditional groups cannot be placed inside a Conditional Group."
+msgstr ""
+"Вкладки, циклы и горизонтальные группы нельзя помещать внутрь горизонтальной "
+"группы."
+
+#: ../includes/field.php:16 ../includes/fields/text.php:8
+msgid "Text"
+msgstr "Текст"
+
+#: ../includes/field.php:42 ../includes/fields/file.php:64
+#: ../includes/fields/select.php:117 ../includes/fields/text.php:30
+#: ../includes/fields/textarea.php:58 ../includes/fields/true_false.php:45
+#: ../includes/fields/wysiwyg.php:54
+msgid "Validation"
+msgstr "Валидация"
+
+#: ../includes/field.php:51 ../includes/fields/file.php:73
+#: ../includes/fields/select.php:126 ../includes/fields/text.php:39
+#: ../includes/fields/textarea.php:67 ../includes/fields/true_false.php:54
+#: ../includes/fields/wysiwyg.php:63
+msgid "This is a required field"
+msgstr "Обязательное поле"
+
+#: ../includes/form.php:266 ../includes/fields/group.php:147
+msgid "Required"
+msgstr "Обязательно"
+
+#: ../includes/field_group.php:112
+msgid "Imported"
+msgstr "Импорт"
+
+#: ../includes/field_group.php:115
+msgid "Skipped"
+msgstr "Пропущено"
+
+#: ../includes/field_group.php:120
+msgid "Nothing to import"
+msgstr "Нет объектов для импорта"
+
+#: ../includes/fields/color/color.php:8
+msgid "Color"
+msgstr "Цвет"
+
+#: ../includes/fields/date/date.php:8
+msgid "Date"
+msgstr "Дата"
+
+#: ../includes/fields/file.php:8
+msgid "File Upload"
+msgstr "Загрузить файл"
+
+#: ../includes/fields/file.php:32
+msgid "Add File"
+msgstr "Добавить файл"
+
+#: ../includes/fields/file.php:33
+msgid "Remove"
+msgstr "Удалить"
+
+#: ../includes/fields/file.php:43
+msgid "Return Value"
+msgstr "Возвращаемое значение"
+
+#: ../includes/fields/file.php:52
+msgid "File URL"
+msgstr "Путь к файлу"
+
+#: ../includes/fields/file.php:53
+msgid "Attachment ID"
+msgstr "Идентификатор вложения"
+
+#: ../includes/fields/hyperlink.php:9
+msgid "Hyperlink"
+msgstr "Гиперссылка"
+
+#: ../includes/fields/hyperlink.php:23
+msgid "URL"
+msgstr "URL"
+
+#: ../includes/fields/hyperlink.php:27
+msgid "Link Text"
+msgstr "Текст ссылки"
+
+#: ../includes/fields/hyperlink.php:31
+msgid "Link Target"
+msgstr "Цель ссылки"
+
+#: ../includes/fields/hyperlink.php:48
+msgid "Output format"
+msgstr "Выходной формат"
+
+#: ../includes/fields/hyperlink.php:57
+msgid "HTML"
+msgstr "HTML"
+
+#: ../includes/fields/hyperlink.php:58
+msgid "PHP Array"
+msgstr "Массив PHP"
+
+#: ../includes/fields/loop.php:8
+msgid "Loop"
+msgstr "Цикл"
+
+#: ../includes/fields/loop.php:36
+msgid "Row Display"
+msgstr "Отображение блока"
+
+#: ../includes/fields/loop.php:45
+msgid "Show the values by default"
+msgstr "Значения по-умолчанию"
+
+#: ../includes/fields/loop.php:52
+msgid "Row Label"
+msgstr "Название блока"
+
+#: ../includes/fields/loop.php:59 ../includes/fields/loop.php:113
+#: ../includes/fields/loop.php:194
+msgid "Loop Row"
+msgstr "Цикл блока"
+
+#: ../includes/fields/loop.php:66
+msgid "Button Label"
+msgstr "Название кнопки"
+
+#: ../includes/fields/loop.php:73 ../includes/fields/loop.php:138
+#: ../includes/fields/loop.php:195
+msgid "Add Row"
+msgstr "Добавить блок"
+
+#: ../includes/fields/loop.php:81 ../includes/fields/relationship.php:104
+#: ../includes/fields/user.php:56
+msgid "Limits"
+msgstr "Ограничения"
+
+msgid ""
+"Minimum sets the fewest terms that can be selected. Maximum sets the most "
+"terms that can be selected."
+msgstr ""
+"Минимум задаёт наименьшее количество терминов, которое можно выбрать. "
+"Максимум задаёт наибольшее количество терминов, которое можно выбрать."
+
+#: ../includes/fields/relationship.php:8
+msgid "Relationship"
+msgstr "Связь"
+
+#: ../includes/fields/relationship.php:60
+msgid "Search posts"
+msgstr "Поиск сообщений…"
+
+#: ../includes/fields/relationship.php:88 ../includes/init.php:282
+#: ../templates/meta_box_rules.php:136
+msgid "Post Types"
+msgstr "Типы записей"
+
+#: ../includes/fields/relationship.php:89
+msgid "Limit posts to the following types"
+msgstr "Ограничить записи следующим типом"
+
+#: ../includes/fields/select.php:8
+msgid "Select"
+msgstr "Выбрать"
+
+#: ../includes/fields/select.php:43
+msgid "Please select..."
+msgstr "Пожалуйста, выберите..."
+
+#: ../includes/fields/code_view.php:210
+msgid "Please select a language..."
+msgstr "Выберите язык..."
+
+#: ../includes/fields/select.php:86
+msgid "Choices"
+msgstr "Предпочтения"
+
+#: ../includes/fields/select.php:87
+msgid "Enter one choice per line"
+msgstr "Одно предпочтение в строке"
+
+#: ../includes/fields/select.php:101
+msgid "Multi-select?"
+msgstr "Множественный выбор?"
+
+#: ../includes/fields/select.php:110
+msgid "This is a multi-select field"
+msgstr "Поле множественного выбора"
+
+#: ../includes/fields/tab.php:12
+msgid "Tab Group"
+msgstr "Группа вкладок"
+
+#: ../includes/fields/tab.php:8
+msgid "Tab"
+msgstr "Вкладка"
+
+#: ../includes/fields/text.php:16 ../includes/fields/textarea.php:23
+msgid "Default Value"
+msgstr "Значение по-умолчанию"
+
+#, fuzzy
+msgid "Placeholder"
+msgstr "Расположение"
+
+msgid "The value specified from the beginning."
+msgstr ""
+
+msgid "An input example or other helpful hint."
+msgstr ""
+
+msgid "at-shift CFS"
+msgstr ""
+
+msgctxt "date picker"
+msgid "Clear"
+msgstr "Очистить"
+
+#: ../includes/fields/textarea.php:8
+msgid "Textarea"
+msgstr "Текстовое поле"
+
+#: ../includes/fields/textarea.php:37 ../includes/fields/wysiwyg.php:33
+msgid "Formatting"
+msgstr "Форматирование"
+
+#: ../includes/fields/textarea.php:46
+msgid "None"
+msgstr "Нет"
+
+#: ../includes/fields/textarea.php:47
+msgid "Convert newlines to <br />"
+msgstr "Преобразовать разрыв строки в <br />"
+
+#: ../includes/fields/true_false.php:8
+msgid "True / False"
+msgstr "True / False"
+
+#: ../includes/fields/true_false.php:30
+msgid "Message"
+msgstr "Сообщение"
+
+#: ../includes/fields/true_false.php:31
+msgid "The text beside the checkbox"
+msgstr "Текст рядом с чекбоксом"
+
+#: ../includes/fields/user.php:8
+msgid "User"
+msgstr "Пользователь"
+
+#: ../includes/fields/user.php:31
+msgid "Search users"
+msgstr "Поиск пользователей…"
+
+#: ../includes/fields/wysiwyg.php:8
+msgid "Wysiwyg Editor"
+msgstr "Визуальный редактор"
+
+#: ../includes/fields/wysiwyg.php:42
+msgid "Default"
+msgstr "По-умолчанию"
+
+#: ../includes/fields/wysiwyg.php:43
+msgid "None (bypass filters)"
+msgstr "Нет (игнорировать фильтры)"
+
+#: ../includes/form.php:194
+msgid "Submit"
+msgstr "Отправить"
+
+#: ../includes/init.php:58
+msgid "Field Groups"
+msgstr "Группа полей"
+
+#: ../includes/init.php:59
+msgid "Field Group"
+msgstr "Группа полей"
+
+#: ../includes/init.php:60
+msgid "All Field Groups"
+msgstr "Группы полей"
+
+#: ../includes/init.php:61
+msgid "Add New Field Group"
+msgstr "Добавить группу полей"
+
+#: ../includes/init.php:62
+msgid "Edit Field Group"
+msgstr "Редактировать группу полей"
+
+#: ../includes/init.php:63
+msgid "New Field Group"
+msgstr "Новая"
+
+#: ../includes/init.php:64
+msgid "View Field Group"
+msgstr "Показать"
+
+#: ../includes/init.php:65
+msgid "Search Field Groups"
+msgstr "Поиск"
+
+#: ../includes/init.php:66
+msgid "No Field Groups found"
+msgstr "Ничего не найдено"
+
+#: ../includes/init.php:67
+msgid "No Field Groups found in Trash"
+msgstr "В корзине ничего не найдено"
+
+#: ../includes/init.php:140 ../templates/page_tools.php:73
+msgid "Tools"
+msgstr "Инструменты"
+
+#: ../includes/init.php:153
+msgid "Fields"
+msgstr "Поля"
+
+#: ../includes/init.php:154
+msgid "Placement Rules"
+msgstr "Правила размещения"
+
+#: ../includes/init.php:155
+msgid "Extras"
+msgstr "Дополнительно"
+
+#: ../includes/init.php:268
+msgid "Title"
+msgstr "Заголовок"
+
+#: ../includes/init.php:269
+msgid "Placement"
+msgstr "Расположение"
+
+#: ../includes/init.php:283 ../templates/meta_box_rules.php:202
+msgid "User Roles"
+msgstr "Роли пользователей"
+
+#: ../includes/init.php:284 ../templates/meta_box_rules.php:234
+msgid "Posts"
+msgstr "Записи"
+
+#: ../includes/init.php:285
+msgid "Term IDs"
+msgstr "Термин идентификаторы"
+
+#: ../includes/init.php:286 ../templates/meta_box_rules.php:290
+msgid "Page Templates"
+msgstr "Шаблоны страниц"
+
+#: ../includes/init.php:287 ../templates/meta_box_rules.php:169
+msgid "Post Formats"
+msgstr "Форматы записей"
+
+#: ../includes/revision.php:26
+msgid "Post Meta"
+msgstr "Публикация мета"
+
+#: ../templates/admin_head.php:24
+msgid "New Field"
+msgstr "Новое поле"
+
+#: ../templates/field_html.php:30
+msgid "Label"
+msgstr "Название"
+
+#: ../templates/field_html.php:32
+msgid "The field label that editors will see."
+msgstr "Название поля, отображаемое редактору"
+
+#: ../templates/field_html.php:39
+msgid "Name"
+msgstr "Имя"
+
+#: ../templates/field_html.php:42
+msgid ""
+"The field name is passed into get() to retrieve values. Use only lowercase "
+"letters, numbers, and underscores."
+msgstr ""
+"Название поля передается в функцию get() для получения значения. Используйте "
+"только буквы, числа и нижнее подчеркивание."
+
+#: ../templates/field_html.php:49
+msgid "Field Type"
+msgstr "Тип поля"
+
+#: ../templates/field_html.php:67
+msgid "Notes"
+msgstr "Примечание"
+
+#: ../templates/field_html.php:69
+msgid "Notes for editors during data entry"
+msgstr "Примечание для редактора во время ввода данных"
+
+#: ../templates/field_html.php:82
+msgid "Close"
+msgstr "Закрыть"
+
+#: ../templates/field_html.php:83
+msgid "or"
+msgstr "или"
+
+#: ../templates/field_html.php:83
+msgid "delete"
+msgstr "удалить"
+
+#: ../templates/meta_box_extras.php:33
+msgid "Order"
+msgstr "Порядок"
+
+#: ../templates/meta_box_extras.php:35
+msgid "The field group with the lowest order will appear first."
+msgstr "Группа полей с низшим порядковым номером отобразится первой."
+
+#: ../templates/meta_box_extras.php:281
+#, fuzzy
+msgid "Field Group Position"
+msgstr "Группа полей"
+
+#: ../templates/meta_box_extras.php:284
+msgid "Normal"
+msgstr "Обычно"
+
+#: ../templates/meta_box_extras.php:285
+msgid "Side"
+msgstr "Сбоку"
+
+#: ../templates/meta_box_extras.php:287
+#, fuzzy
+msgid "Controls where this field group appears on the edit screen."
+msgstr ""
+"Эта группа полей может отображаться на любом экране редактирования записей."
+
+#: ../templates/meta_box_extras.php:293
+#, fuzzy
+msgid "Native Editor Display Settings"
+msgstr "Настройки отображения"
+
+#: ../templates/meta_box_extras.php:298
+msgid ""
+"These settings hide native WordPress editor sections for matching posts, "
+"regardless of where this field group is displayed."
+msgstr ""
+
+#  msgid "Use This File"
+#  msgstr "Использовать файл"
+#  msgid "Add New"
+#  msgstr "Добавить"
+#  msgid "Add-ons"
+#  msgstr "Дополнения"
+#  msgid "Post IDs"
+#  msgstr "Идентификаторы записей"
+#  msgid "Gravity Forms"
+#  msgstr "Gravity Forms"
+#  msgid "Your Gravity Form and CFS field labels must match exactly"
+#  msgstr "Ваши формы тяжести и CFS меток полей
+#  должны точно совпадать"
+#  msgid "Learn more"
+#  msgstr "Узнать больше"
+#  msgid "Which field groups would you like to export?"
+#  msgstr "Какие группы полей импортировать?"
+#  msgid "Paste the import code below."
+#  msgstr "Вставьте код импорта"
+#  msgid "Debug"
+#  msgstr "Отладка"
+#  msgid "Debug information"
+#  msgstr "Отладочная информация"
+#  msgid "Custom Field Suite"
+#  msgstr "Кастомные поля"
+#  msgid "Homepage"
+#  msgstr "Домашняя страница"
+#  msgid "Attach file"
+#  msgstr "Прикрепить файл"
+#  msgid "Post Title"
+#  msgstr "Заголовок записи"
+#  msgid "Documentation"
+#  msgstr "Документация"
+#  msgid "Forums"
+#  msgstr "Фоурм"
+#  msgid "Write a review"
+#  msgstr "Написать отзыв"
+#: ../templates/meta_box_extras.php:64
+msgid ""
+"Hide the content editor (also hides the Gutenberg / block editor for "
+"matching posts)"
+msgstr ""
+"Скрыть редактор содержимого (также скрывает Gutenberg / редактор блоков для "
+"совпадающих записей)"
+
+#: ../templates/meta_box_extras.php:78
+msgid "Hide page attributes"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:92
+msgid "Force the post edit screen layout to 1 column"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:309
+msgid ""
+"Third-party side meta boxes are not hidden; in the 1-column layout, they "
+"appear below the main editor area."
+msgstr ""
+
+#: ../templates/meta_box_extras.php:93
+#, fuzzy
+msgid "All roles"
+msgstr "Роли, которым разрешена корзина"
+
+#: ../templates/meta_box_extras.php:94
+msgid "All roles except Administrators / Web administrators"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:95
+#, fuzzy
+msgid "Selected roles only"
+msgstr "Показывать только выбранные"
+
+#: ../templates/meta_box_extras.php:96
+msgid "Select roles when using selected roles only"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:157
+msgid "Already controlled by a native field in this field group."
+msgstr ""
+
+#: ../templates/meta_box_extras.php:163
+#, php-format
+msgid "Already controlled by \"%s\"."
+msgstr ""
+
+#: ../templates/meta_box_extras.php:97
+msgid "Screen Layout"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:98
+#, fuzzy
+msgid "Side Sections"
+msgstr "Действия"
+
+#: ../templates/meta_box_extras.php:99
+#, fuzzy
+msgid "Hide categories"
+msgstr "Искать рубрики"
+
+#: ../templates/meta_box_extras.php:100
+msgid "Hide tags"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:101
+#, fuzzy
+msgid "Hide featured image"
+msgstr "Изображение записи"
+
+#: ../templates/meta_box_extras.php:313 ../templates/meta_box_extras.php:329
+msgid "Hiding behavior"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:103
+#, fuzzy
+msgid "Main Sections"
+msgstr "Действия"
+
+#: ../templates/meta_box_extras.php:105
+msgid "Hide format"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:106
+msgid "Hide comments"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:107
+msgid "Hide discussion"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:108
+msgid "Hide excerpt"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:109
+msgid "Hide trackbacks"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:110
+#, fuzzy
+msgid "Hide permalink"
+msgstr "Гиперссылка"
+
+#: ../templates/meta_box_extras.php:110
+msgid "Hide slug"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:111
+msgid "Hide author"
+msgstr ""
+
+#: ../templates/meta_box_extras.php:112
+msgid "Hide custom fields"
+msgstr ""
+
+#: ../templates/meta_box_fields.php:60
+msgid "Add New Field"
+msgstr "Добавить поле"
+
+#: ../templates/meta_box_rules.php:5
+msgid "equals"
+msgstr "равно"
+
+#: ../templates/meta_box_rules.php:6
+msgid "is not"
+msgstr "не является"
+
+#: ../templates/meta_box_rules.php:57
+msgid "Standard"
+msgstr "Стандартный"
+
+#: ../templates/meta_box_rules.php:70
+msgid "Administrator"
+msgstr "Администратор"
+
+#: ../templates/meta_box_rules.php:70
+msgid "Editor"
+msgstr "Редактор"
+
+#: ../templates/meta_box_rules.php:70
+msgid "Author"
+msgstr "Автор"
+
+#: ../templates/meta_box_rules.php:70
+msgid "Contributor"
+msgstr "Участник"
+
+#: ../templates/meta_box_rules.php:70
+msgid "Subscriber"
+msgstr "Подписчик"
+
+#: ../templates/meta_box_rules.php:98 ../templates/meta_box_rules.php:103
+msgid "Leave blank to skip this rule"
+msgstr "Оставьте пустым, чтобы пропустить условие"
+
+#: ../templates/meta_box_rules.php:248
+msgid "The results could not be loaded."
+msgstr "Не удалось загрузить результаты."
+
+#: ../templates/meta_box_rules.php:253
+msgid "Please enter 1 more character"
+msgstr "Введите ещё 1 символ"
+
+#: ../templates/meta_box_rules.php:256
+msgid "Please enter %s or more characters"
+msgstr "Введите %s или более символов"
+
+#: ../templates/meta_box_rules.php:259
+msgid "Loading more results..."
+msgstr "Загрузка дополнительных результатов..."
+
+#: ../templates/meta_box_rules.php:262
+msgid "No results found"
+msgstr "Результаты не найдены"
+
+#: ../templates/meta_box_rules.php:265
+msgid "Searching..."
+msgstr "Поиск..."
+
+#: ../templates/meta_box_rules.php:282
+msgid "%s allowed"
+msgstr "Разрешено: %s"
+
+#: ../templates/meta_box_rules.php:258
+msgid "Taxonomy Terms"
+msgstr "Правила таксономии"
+
+#: ../templates/page_tools.php:76 ../templates/page_tools.php:97
+msgid "Export"
+msgstr "Экспорт"
+
+#: ../templates/page_tools.php:96
+msgid ""
+"Select the field groups you want to export, press the button, then save the "
+"displayed code. You can select multiple items."
+msgstr ""
+"Выберите группы полей для экспорта, нажмите кнопку и сохраните отображаемый "
+"код. Можно выбрать несколько элементов."
+
+#: ../templates/page_tools.php:112
+msgid "Export Code"
+msgstr "Код экспорта"
+
+#: ../templates/page_tools.php:77 ../templates/page_tools.php:115
+msgid "Import"
+msgstr "Импорт"
+
+#: ../templates/page_tools.php:122
+msgid ""
+"Paste the exported field group code into the input field below, then press "
+"the button."
+msgstr ""
+"Вставьте код экспортированной группы полей в поле ввода ниже и нажмите "
+"кнопку."
+
+#: ../templates/page_tools.php:125
+msgid "Import Code"
+msgstr "Код импорта"
+
+#: ../templates/page_tools.php:120
+msgid "Paste the import code here"
+msgstr "Вставьте код импорта здесь"
+
+#: ../templates/page_tools.php:78
+msgid "Reset"
+msgstr "Сбросить"
+
+#: ../templates/page_tools.php:122
+msgid "Reset and deactivate."
+msgstr "Сбросить и деактивировать."
+
+#: ../templates/page_tools.php:123
+msgid "This will delete all at-shift CFS data and deactivate the plugin."
+msgstr ""
+"Это полностью удалит все данные at-shift CFS, отключит и сбросит плагин."
+
+#: ../templates/page_tools.php:24
+msgid "This will delete all at-shift CFS data. Are you sure?"
+msgstr "Это полностью удалит все данные at-shift CFS. Вы уверены?"
+
+#: ../templates/page_tools.php:124
+msgid "Delete everything"
+msgstr "Удалить все"
+
+#: ../includes/fields/checkbox.php:8
+msgid "Checkbox"
+msgstr "Флажок"
+
+#: ../includes/fields/file.php:44
+msgid "File Type"
+msgstr "Тип файла"
+
+#: ../includes/fields/file.php:53
+msgid "Any"
+msgstr "Любой"
+
+#: ../includes/fields/file.php:54
+msgid "Image"
+msgstr "Изображение"
+
+#: ../includes/fields/file.php:55
+msgid "Audio"
+msgstr "Аудио"
+
+#: ../includes/fields/file.php:56
+msgid "Video"
+msgstr "Видео"
+
+#: ../includes/fields/radio.php:8
+msgid "Radio Button"
+msgstr "Переключатель"
+
+#: ../includes/fields/select.php:133
+msgid "Select2"
+msgstr "Select2"
+
+msgid ""
+"Displays the select field with Select2. This makes long choice lists easier "
+"to search and select on edit screens."
+msgstr ""
+"Отображает поле выбора с помощью Select2. Это упрощает поиск и выбор в "
+"длинных списках вариантов на экранах редактирования."
+
+#: ../includes/fields/select.php:142
+msgid "Render this field with Select2"
+msgstr "Отображать это поле с помощью Select2"
+
+#: ../includes/fields/term.php:8
+msgid "Term"
+msgstr "Термин"
+
+#: ../includes/fields/term.php:69
+msgid "Search terms"
+msgstr "Искать термины"
+
+#: ../includes/fields/term.php:97
+msgid "Taxonomies"
+msgstr "Таксономии"
+
+#: ../includes/fields/term.php:98
+msgid "Limit terms to the following taxonomies"
+msgstr "Ограничить термины следующими таксономиями"
+
+#: ../includes/form.php:247
+msgid ""
+"One (or more) of your fields had validation errors. More information is "
+"available below."
+msgstr ""
+"Одно или несколько полей содержат ошибки проверки. Дополнительная информация "
+"доступна ниже."
+
+#: ../includes/form.php:444
+msgid "Toggle row visibility"
+msgstr "Переключить видимость строки"
+
+#: ../includes/fields/loop.php:444
+msgid "Remove this row?"
+msgstr ""
+
+#: ../includes/init.php:60
+msgid "Custom Field Suite"
+msgstr "Custom Field Suite"
+
+#: ../includes/init.php:154
+msgid "atshift Fields Tool"
+msgstr "Инструмент atshift Fields"
+
+#: ../includes/fields/phone.php:8
+msgid "Phone"
+msgstr "Phone"
+
+#: ../includes/fields/email.php:8
+msgid "Email Address"
+msgstr "Email Address"
+
+#: ../includes/fields/number.php:8
+msgid "Number"
+msgstr "Number"
+
+#: ../includes/fields/number.php:40
+msgid "Number Settings"
+msgstr "Number Settings"
+
+msgid ""
+"Minimum sets the lowest allowed value. Maximum sets the highest allowed "
+"value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
+msgstr ""
+"Минимум задаёт наименьшее допустимое значение. Максимум задаёт наибольшее "
+"допустимое значение. Шаг задаёт допустимый интервал между значениями, "
+"например 1, 0.1 или 5."
+
+msgid "Minimum"
+msgstr "Минимум"
+
+msgid "Maximum"
+msgstr "Максимум"
+
+msgid "Step"
+msgstr "Шаг"
+
+#: ../includes/fields/time.php:8
+msgid "Time"
+msgstr "Время"
+
+#: ../includes/fields/time.php:54
+msgid "Minute Interval"
+msgstr "Интервал в минутах"
+
+#: ../includes/fields/time.php:64
+msgid "1 minute"
+msgstr "1 минута"
+
+#: ../includes/fields/time.php:65
+msgid "5 minutes"
+msgstr "5 минут"
+
+#: ../includes/fields/time.php:66
+msgid "10 minutes"
+msgstr "10 минут"
+
+#: ../includes/fields/time.php:67
+msgid "15 minutes"
+msgstr "15 минут"
+
+#: ../includes/fields/time.php:68
+msgid "30 minutes"
+msgstr "30 минут"
+
+#: ../includes/fields/group.php:8
+msgid "Horizontal Group"
+msgstr "Горизонтальная группа"
+
+#: ../includes/fields/group.php:68
+msgid "Columns"
+msgstr "Колонки"
+
+msgid "Columns (default: 3)"
+msgstr "Колонки (по умолчанию: 3)"
+
+#: ../includes/fields/group.php:77
+msgid "Auto"
+msgstr "Авто"
+
+#: ../includes/fields/group.php:78
+msgid "2 columns"
+msgstr "2 колонки"
+
+#: ../includes/fields/group.php:79
+msgid "3 columns"
+msgstr "3 колонки"
+
+#: ../includes/fields/group.php:80
+msgid "4 columns"
+msgstr "4 колонки"
+
+#: ../includes/fields/group.php:92
+msgid "Alignment"
+msgstr "Выравнивание"
+
+#: ../includes/fields/group.php:101
+msgid "Evenly distributed"
+msgstr "Равномерно распределено"
+
+#: ../includes/fields/group.php:102
+msgid "Left aligned"
+msgstr "По левому краю"
+
+#: ../templates/field_html.php:84
+msgid "Add new field below"
+msgstr "Добавить новое поле ниже"
+
+msgid "Add field inside"
+msgstr "Добавить поле внутрь"
+
+msgid "CFS Field Groups"
+msgstr "Группы полей CFS"
+
+msgid "CFS Field Group: %s"
+msgstr "Группа полей CFS: %s"
+
+msgid "Displays a CFS field group."
+msgstr "Отображает группу полей CFS."
+
+msgid "No fields in this group."
+msgstr "В этой группе нет полей."
+
+msgid "Post Title (Native)"
+msgstr "Заголовок записи (нативный)"
+
+msgid "You do not have permission to change the native title."
+msgstr "У вас нет прав для изменения нативного заголовка."
+
+msgid "Allowed User Role Groups"
+msgstr "Разрешенные группы ролей пользователей"
+
+msgid ""
+"Select the roles that can change the native title. Leave blank to allow any "
+"user role that can edit the post."
+msgstr ""
+"Выберите роли, которым разрешено изменять нативный заголовок. Оставьте "
+"пустым, чтобы разрешить любой роли пользователя, которая может редактировать "
+"запись."
+
+msgid "Leave blank to allow any role that can edit this post"
+msgstr ""
+"Оставьте пустым, чтобы разрешить любой роли, которая может редактировать эту "
+"запись"
+
+msgid "Post Categories"
+msgstr "Рубрики записи"
+
+msgid "Post Tags"
+msgstr "Метки записи"
+
+msgid "Featured Image"
+msgstr "Изображение записи"
+
+msgid "No categories found"
+msgstr "Рубрики не найдены"
+
+msgid "Separate tags with commas"
+msgstr "Разделяйте метки запятыми"
+
+msgid "Select Image"
+msgstr "Выбрать изображение"
+
+msgid "Remove Image"
+msgstr "Удалить изображение"
+
+msgid "Search categories"
+msgstr "Искать рубрики"
+
+msgid "Show selected only"
+msgstr "Показывать только выбранные"
+
+msgid "Category Selection"
+msgstr "Выбор рубрик"
+
+msgid "Selecting a parent also selects all child categories"
+msgstr "При выборе родительской рубрики также выбираются все дочерние рубрики"
+
+msgid "Selecting a child also selects its parent categories"
+msgstr "При выборе дочерней рубрики также выбираются ее родительские рубрики"
+
+msgid "CFS placement warning:"
+msgstr "Предупреждение о размещении CFS:"
+
+msgid ""
+"This field group has no placement rules. It will appear on all editable post "
+"screens, so set a Post Type or another placement rule unless that is "
+"intentional."
+msgstr ""
+"У этой группы полей нет правил размещения. Она может отображаться на любом "
+"экране редактирования записей, поэтому задайте тип записи или другое правило "
+"размещения, если это не было задумано."
+
+msgid ""
+"Saved, but this field group has no placement rules. It will appear on all "
+"editable post screens, so set a Post Type or another placement rule unless "
+"that is intentional."
+msgstr ""
+"Сохранено, но у этой группы полей нет правил размещения. Она может "
+"отображаться на любом экране редактирования записей, поэтому задайте тип "
+"записи или другое правило размещения, если это не было задумано."
+
+msgid "No placement rules"
+msgstr "Нет правил размещения"
+
+msgid "This field group will appear on all editable post screens."
+msgstr ""
+"Эта группа полей может отображаться на любом экране редактирования записей."
+
+msgid "A newer version %s is available on GitHub."
+msgstr "Более новая версия %s доступна на GitHub."
+
+#, fuzzy
+msgid "Add at least one field to this tab group."
+msgstr "Добавьте два или более поля в эту горизонтальную группу."
+
+msgid "Add two or more fields to this horizontal group."
+msgstr "Добавьте два или более поля в эту горизонтальную группу."
+
+#, fuzzy
+msgid "Add at least one field to this loop group."
+msgstr "Добавьте два или более поля в эту горизонтальную группу."
+
+#, fuzzy
+msgid "Add at least one field to this accordion group."
+msgstr "Добавьте два или более поля в эту горизонтальную группу."
+
+msgid "Contains required fields"
+msgstr "Содержит обязательные поля"
+
+msgid "Set conditions and add fields to each condition."
+msgstr ""
+
+msgid "Add fields to each condition."
+msgstr ""
+
+msgid "Create two or more conditions, then add fields to each condition."
+msgstr ""
+
+msgid "Add fields to each empty condition."
+msgstr ""
+
+msgid ""
+"Tabs, loops, and horizontal groups cannot be placed inside a horizontal "
+"group."
+msgstr ""
+"Вкладки, циклы и горизонтальные группы нельзя помещать внутрь горизонтальной "
+"группы."
+
+msgid "Code View"
+msgstr "Просмотр кода"
+
+msgid "Shortcode"
+msgstr "Шорткод"
+
+msgid ""
+"A meta box is a settings or input box added to the WordPress post edit "
+"screen by a third-party plugin. This field is only for repositioning and "
+"moving a third-party meta box into an atshift Fields field group."
+msgstr ""
+"Метабокс — это блок настроек или ввода, добавляемый на экран редактирования "
+"записи WordPress сторонним плагином. Это поле предназначено только для "
+"повторного размещения и перемещения стороннего метабокса внутрь группы полей "
+"atshift Fields."
+
+msgid "Classic Meta Box Placement"
+msgstr "Размещение классического метабокса"
+
+msgid "Meta box ID is not set."
+msgstr "ID метабокса не задан."
+
+msgid "The selected meta box was not found on this edit screen."
+msgstr "Выбранный метабокс не найден на этом экране редактирования."
+
+msgid "This meta box is not recommended to move."
+msgstr "Этот метабокс не рекомендуется перемещать."
+
+msgid "This meta box is already placed in another slot."
+msgstr "Этот метабокс уже размещен в другом слоте."
+
+msgid "Meta Box ID"
+msgstr "ID метабокса"
+
+msgid ""
+"Detect a classic third-party meta box from the post types selected in "
+"Placement Rules, or enter its HTML source id manually. The original plugin "
+"keeps handling saving."
+msgstr ""
+"Обнаружьте классический метабокс стороннего плагина для типов записей, "
+"выбранных в правилах размещения, или вручную введите его id из HTML-"
+"исходника. Сохранение по-прежнему выполняет исходный плагин."
+
+msgid ""
+"Classic meta boxes rendered in the edit screen can be moved. Block Editor-"
+"only panels are not supported."
+msgstr ""
+"Классические метабоксы, выводимые на экране редактирования, можно "
+"перемещать. Панели только для редактора блоков не поддерживаются."
+
+msgid "Display Width"
+msgstr "Ширина отображения"
+
+msgid "Side width (320px)"
+msgstr "Ширина боковой области (320px)"
+
+msgid "50%"
+msgstr "50%"
+
+msgid "75%"
+msgstr "75%"
+
+msgid "100%"
+msgstr "100%"
+
+msgid "On narrow screens, the meta box is always displayed at 100% width."
+msgstr "На узких экранах метабокс всегда отображается с шириной 100%."
+
+msgid "Detect Meta Boxes"
+msgstr "Обнаружить метабоксы"
+
+msgid "Detected Meta Boxes"
+msgstr "Обнаруженные метабоксы"
+
+msgid "Select at least one post type in Placement Rules first."
+msgstr "Сначала выберите хотя бы один тип записи в правилах размещения."
+
+msgid "Detecting meta boxes..."
+msgstr "Обнаружение метабоксов..."
+
+msgid "Meta box detection failed. Please try again."
+msgstr "Не удалось обнаружить метабоксы. Попробуйте еще раз."
+
+msgid "No classic meta boxes were detected."
+msgstr "Классические метабоксы не обнаружены."
+
+msgid "Select a detected meta box"
+msgstr "Выберите обнаруженный метабокс"
+
+#. translators: %s: post type labels.
+msgid "Available on: %s"
+msgstr "Доступно для: %s"
+
+msgid "Already selected in another Classic Meta Box Placement field."
+msgstr "Уже выбрано в другом поле размещения классического метабокса."
+
+msgid "Plain text"
+msgstr "Обычный текст"
+
+msgid "Copy Button"
+msgstr "Кнопка копирования"
+
+msgid "Show copy button"
+msgstr "Показать кнопку копирования"
+
+msgid "Copy"
+msgstr "Копировать"
+
+msgid "Copied"
+msgstr "Скопировано"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid ""
+"This plugin is a maintained and extended version of Custom Field Suite that "
+"adds more effective and flexible input fields to WordPress edit screens."
+msgstr ""
+"Этот плагин является поддерживаемой и расширенной версией Custom Field "
+"Suite, которая добавляет более эффективные и гибкие поля ввода на экраны "
+"редактирования WordPress."
+
+#, fuzzy
+msgid "Accordion Group"
+msgstr "Горизонтальная группа"
+
+msgid "Initial State"
+msgstr ""
+
+msgid "Open by default"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Tabs, loops, accordions, conditional groups, and horizontal groups cannot be "
+"placed inside a horizontal group."
+msgstr ""
+"Вкладки, циклы и горизонтальные группы нельзя помещать внутрь горизонтальной "
+"группы."
+
+#, fuzzy
+msgid "Tabs cannot be placed inside an accordion."
+msgstr ""
+"Вкладки, циклы и горизонтальные группы нельзя помещать внутрь горизонтальной "
+"группы."
+
+#, fuzzy
+msgid "Please enter a value"
+msgstr "Введите ещё 1 символ"
+
+msgid "Please enter a valid date (YYYY-MM-DD HH:MM)"
+msgstr ""
+
+msgid "Please enter a valid color HEX (#ff0000)"
+msgstr ""
+
+#, fuzzy
+msgid "Please enter a phone number"
+msgstr "Введите ещё 1 символ"
+
+#, fuzzy
+msgid "Please enter a valid phone number"
+msgstr "Введите ещё 1 символ"
+
+#, fuzzy
+msgid "Please enter an email address"
+msgstr "Введите ещё 1 символ"
+
+#, fuzzy
+msgid "Please enter a valid email address"
+msgstr "Введите %s или более символов"
+
+#, fuzzy
+msgid "Please enter a number"
+msgstr "Введите ещё 1 символ"
+
+#, fuzzy
+msgid "Please enter a valid number"
+msgstr "Введите ещё 1 символ"
+
+msgid "Please enter a URL"
+msgstr ""
+
+msgid "Please enter a valid URL"
+msgstr ""
+
+msgid "Please select a condition"
+msgstr "Выберите условие"
+
+#, fuzzy
+msgid "Please select a time"
+msgstr "Выберите условие"
+
+#, fuzzy
+msgid "Please select a valid time"
+msgstr "Выберите условие"
+
+#, fuzzy
+msgid "Please select a language and enter code"
+msgstr "Выберите язык..."
+
+#, fuzzy
+msgid "Please select %s item(s)"
+msgstr "Выберите условие"
+
+msgid "Please select between %1$s and %2$s items"
+msgstr ""
+
+msgid "TAB"
+msgstr "Вкладка"
+
+msgid "LOOP"
+msgstr "Повтор"
+
+msgid "GROUP"
+msgstr "Горизонтально"
+
+msgid "ACCORDION"
+msgstr "Раскрытие"
+
+msgid "CONDITION"
+msgstr "Условие"
+
+msgid "This field name is duplicated. Use a unique field name."
+msgstr ""
+
+msgid ""
+"Duplicate field names found: %s. Field names must be unique before saving."
+msgstr ""
+
+msgid "Move here"
+msgstr ""
+
+msgid "Move here: inside %s"
+msgstr ""
+
+msgid "Move here: inside the current Tab"
+msgstr ""
+
+msgid "Post Categories (Standard / Global)"
+msgstr "Рубрики записей (стандартные / глобальные)"
+
+#, php-format
+msgid "No categories found in %s"
+msgstr "В %s рубрики не найдены"
+
+msgid "Standard Category"
+msgstr "Стандартная рубрика"
+
+msgid "Category Source"
+msgstr "Источник рубрик"
+
+msgid ""
+"Choose the standard category or a registered Shared Taxonomy to show and "
+"save with this field."
+msgstr ""
+"Выберите стандартную рубрику или зарегистрированную Shared Taxonomy для "
+"отображения и сохранения этим полем."
+
+msgid "Photo Gallery"
+msgstr "Фотогалерея"
+
+msgid "Add Images"
+msgstr "Добавить изображения"
+
+msgid "Clear Gallery"
+msgstr "Очистить галерею"
+
+msgid "Remove image"
+msgstr "Удалить изображение"
+
+msgid "Attachment IDs"
+msgstr "ID вложений"
+
+msgid "Image URLs"
+msgstr "URL изображений"
+
+msgid "Image Data"
+msgstr "Данные изображения"
+
+msgid "Gallery HTML"
+msgstr "HTML галереи"
+
+msgid "Gallery Display"
+msgstr "Отображение галереи"
+
+msgid ""
+"Used when the return value is Gallery HTML. Columns sets the number of "
+"columns in the generated gallery HTML. Image file links include modal-"
+"friendly data attributes."
+msgstr ""
+"Используется, когда возвращаемое значение — Gallery HTML. Колонки задают "
+"количество колонок в сгенерированном HTML галереи. Ссылки на файлы "
+"изображений содержат data-атрибуты, удобные для модальных окон."
+
+msgid "CSS class"
+msgstr "CSS-класс"
+
+msgid "Link To"
+msgstr "Ссылка на"
+
+msgid "Image File"
+msgstr "Файл изображения"
+
+msgid "Attachment Page"
+msgstr "Страница вложения"
+
+msgid "Select Gallery Images"
+msgstr "Выбрать изображения галереи"
+
+msgid "After input"
+msgstr "После поля ввода"
+
+msgid ""
+"Shown after the input on edit screens. Use this for short units or "
+"separators such as kg, %, or ~. This text is not included in saved values or "
+"front-end output."
+msgstr ""
+"Показывается после поля ввода на экранах редактирования. Используйте для "
+"коротких единиц или разделителей, например kg, %, или ~. Этот текст не "
+"включается в сохранённые значения или вывод на фронтенде."
+
+#: ../includes/fields/gallery.php:88
+msgid "Image Size"
+msgstr "Размер изображения"
+
+#: ../includes/fields/gallery.php:183
+msgid "Thumbnail"
+msgstr "Миниатюра"
+
+#: ../includes/fields/gallery.php:184
+msgid "Medium"
+msgstr "Средний"
+
+#: ../includes/fields/gallery.php:185
+msgid "Medium Large"
+msgstr "Средне-большой"
+
+#: ../includes/fields/gallery.php:186
+msgid "Large"
+msgstr "Большой"
+
+#: ../includes/fields/gallery.php:187
+msgid "Full Size"
+msgstr "Полный размер"
+
+#: ../includes/fields/gallery.php:142
+msgid ""
+"Minimum sets the fewest images that can be selected. Maximum sets the most "
+"images that can be selected."
+msgstr ""
+"Минимум задаёт наименьшее количество изображений, которое можно выбрать. "
+"Максимум задаёт наибольшее количество изображений, которое можно выбрать."
+
+#: ../includes/fields/loop.php:93
+msgid ""
+"Minimum sets the fewest rows that can be added. Maximum sets the most rows "
+"that can be added."
+msgstr ""
+"Минимум задаёт наименьшее количество строк, которое можно добавить. Максимум "
+"задаёт наибольшее количество строк, которое можно добавить."
+
+#: ../includes/fields/relationship.php:125
+msgid ""
+"Minimum sets the fewest related items that can be selected. Maximum sets the "
+"most related items that can be selected."
+msgstr ""
+"Минимум задаёт наименьшее количество связанных элементов, которое можно "
+"выбрать. Максимум задаёт наибольшее количество связанных элементов, которое "
+"можно выбрать."
+
+#: ../includes/fields/user.php:74
+msgid ""
+"Minimum sets the fewest users that can be selected. Maximum sets the most "
+"users that can be selected."
+msgstr ""
+"Минимум задаёт наименьшее количество пользователей, которое можно выбрать. "
+"Максимум задаёт наибольшее количество пользователей, которое можно выбрать."
+
+#: ../includes/fields/true_false.php:37
+msgid "Checkbox Label"
+msgstr "Подпись флажка"
+
+#: ../includes/fields/true_false.php:39
+msgid "Displayed beside the checkbox on the edit screen."
+msgstr "Отображается рядом с флажком на экране редактирования."
+
+#: includes/fields/post_publish.php
+msgid "Save / Publish (Native)"
+msgstr "Сохранение / публикация (встроенное)"
+
+#: includes/fields/post_publish.php
+msgid "You do not have permission to change save / publish settings."
+msgstr "У вас нет прав на изменение настроек сохранения / публикации."
+
+#: includes/fields/post_publish.php
+msgid "Status"
+msgstr "Статус"
+
+#: includes/fields/post_publish.php
+#, fuzzy
+msgid "Current Status"
+msgstr "Статус"
+
+#: includes/fields/post_publish.php
+#, fuzzy
+msgid "Change Status"
+msgstr "Статус"
+
+#: includes/fields/post_publish.php
+#, fuzzy
+msgid "Do not change"
+msgstr "Разрешить изменение статуса"
+
+#: includes/fields/post_publish.php
+msgid "Change to Draft"
+msgstr ""
+
+#: includes/fields/post_publish.php
+#, fuzzy
+msgid "Change to Pending Review"
+msgstr "На утверждении"
+
+#: includes/fields/post_publish.php
+#, fuzzy
+msgid "Publish / Schedule"
+msgstr "Опубликовать или запланировать"
+
+#: includes/fields/post_publish.php
+msgid "Visibility"
+msgstr "Видимость"
+
+#: includes/fields/post_publish.php
+msgid "Public"
+msgstr "Публично"
+
+#: includes/fields/post_publish.php
+msgid "Password protected"
+msgstr "Защищено паролем"
+
+#: includes/fields/post_publish.php
+msgid "Private"
+msgstr "Личное"
+
+#: includes/fields/post_publish.php
+msgid "Autosaving"
+msgstr ""
+
+#: includes/fields/post_publish.php
+msgid "Password"
+msgstr "Пароль"
+
+#: includes/fields/post_publish.php
+msgid "Publish Date"
+msgstr "Дата публикации"
+
+#: includes/fields/post_publish.php
+msgid "Set to current date and time"
+msgstr "Установить текущие дату и время"
+
+#: includes/fields/post_publish.php
+#, fuzzy
+msgid "Save Draft"
+msgstr "Черновик"
+
+#: includes/fields/post_publish.php
+msgid "Update"
+msgstr ""
+
+#: includes/fields/post_publish.php
+msgid "Submit for Review"
+msgstr ""
+
+#: includes/fields/post_publish.php
+#, fuzzy
+msgid "Publish"
+msgstr "Опубликовано"
+
+#: includes/fields/post_publish.php
+#, fuzzy
+msgid "Schedule"
+msgstr "Запланировано"
+
+#: includes/fields/post_publish.php
+msgid "Save / Publish Settings"
+msgstr "Настройки сохранения / публикации"
+
+#: includes/fields/post_publish.php
+msgid ""
+"Choose which native WordPress save and publish controls are shown in this "
+"field."
+msgstr ""
+"Выберите, какие встроенные элементы WordPress для сохранения и публикации "
+"показывать в этом поле."
+
+#: includes/fields/post_publish.php
+msgid "Allow status changes"
+msgstr "Разрешить изменение статуса"
+
+#: includes/fields/post_publish.php
+msgid "Allow visibility changes"
+msgstr "Разрешить изменение видимости"
+
+#: includes/fields/post_publish.php
+msgid "Allow publish date changes"
+msgstr "Разрешить изменение даты публикации"
+
+#: includes/fields/post_publish.php
+msgid "Draft"
+msgstr "Черновик"
+
+#: includes/fields/post_publish.php
+msgid "Pending Review"
+msgstr "На утверждении"
+
+#: includes/fields/post_publish.php
+msgid "Scheduled"
+msgstr "Запланировано"
+
+#: ../templates/field_html.php
+msgid "Actions"
+msgstr "Действия"
+
+#: ../templates/field_html.php
+msgid "Duplicate"
+msgstr "Дублировать"
+
+#: templates/admin_head.php templates/field_html.php
+msgid "Automatically named when saved"
+msgstr "Имя будет задано автоматически при сохранении"
+
+#: includes/fields/post_publish.php
+msgid "Allow moving to trash"
+msgstr "Разрешить перемещение в корзину"
+
+#: includes/fields/post_publish.php
+msgid "Allowed Trash Roles"
+msgstr "Роли, которым разрешена корзина"
+
+#: includes/fields/post_publish.php
+msgid ""
+"Select the roles that can move posts to trash from this field. Leave blank "
+"to allow any user role that can delete the post."
+msgstr ""
+"Выберите роли, которые могут перемещать записи в корзину из этого поля. "
+"Оставьте пустым, чтобы разрешить любой роли пользователя, которая может "
+"удалить запись."
+
+#: includes/fields/post_publish.php
+msgid "Leave blank to allow any role that can delete this post"
+msgstr ""
+"Оставьте пустым, чтобы разрешить любой роли, которая может удалить эту запись"
+
+#: includes/fields/post_publish.php
+msgid "Move to Trash"
+msgstr "Переместить в корзину"
+
+#: includes/fields/group.php
+msgid "Not specified"
+msgstr "Не указано"
+
+#: includes/fields/wp_tag.php
+msgid "Post Tags (Native)"
+msgstr "Метки записи (нативное)"
+
+#: includes/fields/featured_image.php
+msgid "Featured Image (Native)"
+msgstr "Изображение записи (нативное)"
+
+#: includes/fields/phone.php
+msgid "Phone Number"
+msgstr "Номер телефона"
+
+#: includes/fields/post_content.php
+msgid "Post Content (Native)"
+msgstr "Содержимое записи (штатное)"
+
+#: includes/fields/post_content.php
+msgid "Content Editor"
+msgstr "Редактор содержимого"
+
+#: includes/fields/post_content.php
+msgid ""
+"Choose how editors edit the native WordPress content. This field saves to "
+"post_content and does not use the Gutenberg / block editor."
+msgstr ""
+"Выберите, как редакторы будут редактировать штатное содержимое WordPress. "
+"Это поле сохраняется в post_content и не использует Gutenberg / редактор "
+"блоков."
+
+#: includes/fields/post_content.php
+msgid "Visual editor"
+msgstr "Визуальный редактор"
+
+#: includes/fields/post_content.php
+msgid "You do not have permission to change the native content."
+msgstr "У вас нет прав для изменения штатного содержимого."
+
+#: includes/fields/wp_category.php
+msgid "Category Display"
+msgstr "Отображение категорий"
+
+#: includes/fields/wp_category.php
+msgid "Arrange parent categories horizontally"
+msgstr "Располагать родительские категории горизонтально"
+
+#: includes/fields/wp_category.php
+msgid "Arrange child and grandchild categories horizontally"
+msgstr "Располагать дочерние и вложенные категории горизонтально"
+
+#: includes/fields/wp_category.php
+msgid "Leave both unchecked to use the traditional category tree."
+msgstr ""
+"Оставьте оба параметра выключенными, чтобы использовать традиционное дерево "
+"категорий."
+
+#: includes/fields/wp_category.php
+msgid "Hide the category search box"
+msgstr "Скрыть поле поиска категорий"
+
+#: includes/fields/wp_category.php
+msgid "Hide the selected-only filter"
+msgstr "Скрыть фильтр только выбранных"
+
+#: includes/fields/wp_tag.php:35
+msgid "Choose from the most used tags"
+msgstr "Выбрать из часто используемых меток"
+
+#: includes/fields/wp_tag.php:45
+msgid "No frequently used tags are available yet."
+msgstr "Часто используемые метки пока недоступны."
+
+#: includes/fields/post_publish.php
+msgid "Preview Changes"
+msgstr "Предпросмотр изменений"
+
+#: includes/fields/post_publish.php
+msgid "Preview"
+msgstr "Предпросмотр"
+
+#: includes/fields/post_publish.php
+msgid "Publish or Schedule"
+msgstr "Опубликовать или запланировать"
+
+#: includes/fields/post_publish.php
+msgid "Change to Scheduled"
+msgstr "Изменить на запланировано"
+
+#: includes/fields/post_publish.php
+msgid "Change to Publish or Schedule"
+msgstr "Изменить на опубликовать или запланировать"
+
+#: templates/admin_head.php
+msgid ""
+"The number of input fields is large, and some field group settings may not "
+"be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number "
+"of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or "
+"your server settings."
+msgstr ""
+
+#: templates/admin_head.php
+#, php-format
+msgid "Current inputs: %1$s / max_input_vars: %2$s"
+msgstr ""
+
+#: templates/meta_box_extras.php
+msgid "Hide revisions"
+msgstr ""
+
+#: includes/init.php
+msgid ""
+"The field group form exceeded the server input limit, so field settings were "
+"not saved to avoid data loss. PHP max_input_vars is commonly 1000 by "
+"default. Placement Rules and Extras were saved only if they reached the "
+"server. Reduce the number of fields or increase max_input_vars in "
+"php.ini, .user.ini, .htaccess, or your server settings."
+msgstr ""
+
+#: includes/init.php
+#, fuzzy
+msgid "CFS save warning:"
+msgstr "Предупреждение о размещении CFS:"
+
+#: includes/fields/wp_category.php
+#, fuzzy
+msgid "+ Add category"
+msgstr "Стандартная рубрика"
+
+#: includes/fields/wp_category.php
+#, fuzzy
+msgid "Category name"
+msgstr "Источник рубрик"
+
+#: includes/fields/wp_category.php
+#, fuzzy
+msgid "Parent category"
+msgstr "Искать рубрики"
+
+#: includes/fields/wp_category.php
+#, fuzzy
+msgid "Add category"
+msgstr "Стандартная рубрика"
+
+#: includes/fields/wp_category.php
+#, fuzzy
+msgid "Category Adding"
+msgstr "Выбор рубрик"
+
+#: includes/fields/wp_category.php
+#, fuzzy
+msgid "Show + Add category"
+msgstr "Стандартная рубрика"
+
+#: includes/fields/wp_category.php
+msgid ""
+"Users must also have permission to create terms for the selected taxonomy."
+msgstr ""
+
+#: includes/fields/wp_category.php
+#, fuzzy
+msgid "Allowed Add Roles"
+msgstr "Роли, которым разрешена корзина"
+
+#: includes/fields/wp_category.php
+#, fuzzy
+msgid ""
+"Select the roles that can add categories from this field. Leave blank to "
+"allow any role that can create terms for this taxonomy."
+msgstr ""
+"Выберите роли, которые могут перемещать записи в корзину из этого поля. "
+"Оставьте пустым, чтобы разрешить любой роли пользователя, которая может "
+"удалить запись."
+
+#: includes/fields/wp_category.php
+#, fuzzy
+msgid "Leave blank to allow any role that can create categories"
+msgstr ""
+"Оставьте пустым, чтобы разрешить любой роли, которая может удалить эту запись"
+
+#: includes/fields/wp_category.php
+msgid "Adding category..."
+msgstr ""
+
+#: includes/fields/wp_category.php includes/init.php
+#, fuzzy
+msgid "Category added."
+msgstr "Источник рубрик"
+
+#: includes/fields/wp_category.php includes/init.php
+msgid "Enter a category name."
+msgstr ""
+
+#: includes/fields/wp_category.php includes/init.php
+#, fuzzy
+msgid "Failed to add category."
+msgstr "Стандартная рубрика"
+
+#: includes/init.php
+#, fuzzy
+msgid "You do not have permission to add categories."
+msgstr "У вас нет прав для изменения нативного заголовка."
+
+#~ msgid "Position"
+#~ msgstr "Расположение"
+
+#~ msgid "Hide the content editor"
+#~ msgstr "Спрятать редактор"

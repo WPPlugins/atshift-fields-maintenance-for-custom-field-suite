@@ -1,0 +1,1895 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: at-shift CFS\n"
+"Report-Msgid-Bugs-To: http://wordpress.org/tag/custom-field-suite\n"
+"POT-Creation-Date: 2015-10-20 22:30-0400\n"
+"PO-Revision-Date: 2015-10-20 22:30-0400\n"
+"Last-Translator: Matt Gibbs <hello@facetwp.com>\n"
+"Language-Team: \n"
+"Language: ja_JP\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Poedit-Basepath: .\n"
+"X-Generator: Poedit 1.8.5\n"
+"X-Poedit-KeywordsList: __;_e;esc_html__;esc_html_e;esc_attr__;esc_attr_e\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-SearchPath-0: ..\n"
+
+#: ../includes/fields/conditional.php:7
+msgid "Conditional Group"
+msgstr "条件分岐グループ"
+
+#: ../templates/admin_head.php:63
+msgid "Unnamed condition"
+msgstr "名称未設定条件"
+
+#: ../templates/admin_head.php:65
+#, php-format
+msgid "Condition \"%s\""
+msgstr "条件「%s」"
+
+#: ../includes/fields/conditional.php:107
+msgid "Display Type"
+msgstr "表示形式"
+
+#: ../includes/fields/conditional.php:120
+msgid "Dropdown"
+msgstr "ドロップダウン"
+
+#: ../includes/fields/conditional.php:147
+msgid "Used for radio buttons. The first choice is used when left blank."
+msgstr "ラジオボタンで使用します。空欄の場合は最初の選択肢が使用されます。"
+
+#: ../includes/fields/conditional.php:174
+msgid "Require a condition selection"
+msgstr "条件の選択を必須にする"
+
+#: ../templates/field_html.php:94
+msgid "Display for choice"
+msgstr "条件分岐の表示指定"
+
+#: ../templates/field_html.php:95
+msgid "Choose the parent Conditional Group value that displays this field."
+msgstr "このフィールドを表示する親の条件分岐の値を選択します。"
+
+#: ../templates/admin_head.php:50
+msgid ""
+"Tabs and conditional groups cannot be placed inside a Conditional Group."
+msgstr "条件分岐の中には、タブと条件分岐グループを配置できません。"
+
+#: ../includes/field.php:16 ../includes/fields/text.php:8
+msgid "Text"
+msgstr "単一行テキスト"
+
+#: ../includes/field.php:42 ../includes/fields/file.php:64
+#: ../includes/fields/select.php:117 ../includes/fields/text.php:30
+#: ../includes/fields/textarea.php:58 ../includes/fields/true_false.php:45
+#: ../includes/fields/wysiwyg.php:54
+msgid "Validation"
+msgstr "入力チェック"
+
+#: ../includes/field.php:51 ../includes/fields/file.php:73
+#: ../includes/fields/select.php:126 ../includes/fields/text.php:39
+#: ../includes/fields/textarea.php:67 ../includes/fields/true_false.php:54
+#: ../includes/fields/wysiwyg.php:63
+msgid "This is a required field"
+msgstr "入力必須フィールド"
+
+#: ../includes/form.php:266 ../includes/fields/group.php:147
+msgid "Required"
+msgstr "必須"
+
+#: ../includes/field_group.php:112
+msgid "Imported"
+msgstr "インポート完了しました"
+
+#: ../includes/field_group.php:115
+msgid "Skipped"
+msgstr "スキップしました"
+
+#: ../includes/field_group.php:120
+msgid "Nothing to import"
+msgstr "インポートできるデータがありません"
+
+#: ../includes/fields/color/color.php:8
+msgid "Color"
+msgstr "カラーピッカー"
+
+#: ../includes/fields/date/date.php:8
+msgid "Date"
+msgstr "日付フォーマット"
+
+#: ../includes/fields/file.php:8
+msgid "File Upload"
+msgstr "ファイルのアップロード"
+
+#: ../includes/fields/file.php:32
+msgid "Add File"
+msgstr "ファイルを追加"
+
+#: ../includes/fields/file.php:33
+msgid "Remove"
+msgstr "削除"
+
+#: ../includes/fields/file.php:43
+msgid "Return Value"
+msgstr "返り値"
+
+#: ../includes/fields/file.php:52
+msgid "File URL"
+msgstr "ファイルURL"
+
+#: ../includes/fields/file.php:53
+msgid "Attachment ID"
+msgstr "添付ファイルID"
+
+#: ../includes/fields/hyperlink.php:9
+msgid "Hyperlink"
+msgstr "ハイパーリンク"
+
+#: ../includes/fields/hyperlink.php:23
+msgid "URL"
+msgstr "URL"
+
+#: ../includes/fields/hyperlink.php:27
+msgid "Link Text"
+msgstr "リンクテキスト"
+
+#: ../includes/fields/hyperlink.php:31
+msgid "Link Target"
+msgstr "リンク先"
+
+#: ../includes/fields/hyperlink.php:48
+msgid "Output format"
+msgstr "出力フォーマット"
+
+#: ../includes/fields/hyperlink.php:57
+msgid "HTML"
+msgstr "ＨＴＭＬ"
+
+#: ../includes/fields/hyperlink.php:58
+msgid "PHP Array"
+msgstr "PHP の配列"
+
+#: ../includes/fields/loop.php:8
+msgid "Loop"
+msgstr "ループ（複製フィールド）"
+
+#: ../includes/fields/loop.php:36
+msgid "Row Display"
+msgstr "行表示"
+
+#: ../includes/fields/loop.php:45
+msgid "Show the values by default"
+msgstr "デフォルト値を表示"
+
+#: ../includes/fields/loop.php:52
+msgid "Row Label"
+msgstr "行ラベル"
+
+#: ../includes/fields/loop.php:54
+msgid ""
+"Leave blank to use the first child field value as the row heading. Enter a "
+"child field name wrapped in braces, such as {field_name}, to use that field "
+"value instead."
+msgstr ""
+"空欄の場合は、最初の内部フィールドの値を行見出しに使用します。別のフィールド"
+"値を使う場合は、{field_name} のように内部フィールド名を波括弧で囲んで入力して"
+"ください。"
+
+#: ../includes/fields/loop.php:59 ../includes/fields/loop.php:113
+#: ../includes/fields/loop.php:194
+msgid "Loop Row"
+msgstr "ループ行"
+
+#: ../includes/fields/loop.php:66
+msgid "Button Label"
+msgstr "ボタンラベル"
+
+#: ../includes/fields/loop.php:73 ../includes/fields/loop.php:138
+#: ../includes/fields/loop.php:195
+msgid "Add Row"
+msgstr "追加"
+
+#: ../includes/fields/loop.php:301
+msgid "Add an item below"
+msgstr "この下に項目を追加"
+
+#: ../includes/fields/loop.php:81 ../includes/fields/relationship.php:104
+#: ../includes/fields/user.php:56
+msgid "Limits"
+msgstr "指値"
+
+msgid ""
+"Minimum sets the fewest terms that can be selected. Maximum sets the most "
+"terms that can be selected."
+msgstr "最小値は選択できるターム数の下限、最大値は上限です。"
+
+#: ../includes/fields/relationship.php:8
+msgid "Relationship"
+msgstr "関連ポスト選択"
+
+#: ../includes/fields/relationship.php:60
+msgid "Search posts"
+msgstr "検索投稿…"
+
+#: ../includes/fields/relationship.php:88 ../includes/init.php:282
+#: ../templates/meta_box_rules.php:136
+msgid "Post Types"
+msgstr "投稿タイプ"
+
+#: ../includes/fields/relationship.php:89
+msgid "Limit posts to the following types"
+msgstr "表示される投稿タイプを限定"
+
+#: ../includes/fields/select.php:8
+msgid "Select"
+msgstr "セレクト（ドロップダウンリスト）"
+
+#: ../includes/fields/select.php:43
+msgid "Please select..."
+msgstr "選択してください..."
+
+#: ../includes/fields/code_view.php:210
+msgid "Please select a language..."
+msgstr "言語を選択してください..."
+
+#: ../includes/fields/select.php:86
+msgid "Choices"
+msgstr "選択肢"
+
+#: ../includes/fields/select.php:87
+msgid "Enter one choice per line"
+msgstr "選択肢を1行ずつ入力"
+
+#: ../includes/fields/select.php:101
+msgid "Multi-select?"
+msgstr "複数選択"
+
+#: ../includes/fields/select.php:110
+msgid "This is a multi-select field"
+msgstr "複数選択を可能にする"
+
+#: ../includes/fields/tab.php:12
+msgid "Tab Group"
+msgstr "タブグループ"
+
+#: ../includes/fields/tab.php:8
+msgid "Tab"
+msgstr "タブ"
+
+#: ../includes/fields/text.php:16 ../includes/fields/textarea.php:23
+msgid "Default Value"
+msgstr "デフォルト値"
+
+msgid "Placeholder"
+msgstr "プレースホルダー"
+
+msgid "The value specified from the beginning."
+msgstr "最初から指定しておく値"
+
+msgid "An input example or other helpful hint."
+msgstr "入力の例など"
+
+msgid "at-shift CFS"
+msgstr "at-shift CFS"
+
+msgctxt "date picker"
+msgid "Clear"
+msgstr "消去"
+
+#: ../includes/fields/textarea.php:8
+msgid "Textarea"
+msgstr "テキストエリア"
+
+#: ../includes/fields/textarea.php:37 ../includes/fields/wysiwyg.php:33
+msgid "Formatting"
+msgstr "フォーマット"
+
+#: ../includes/fields/textarea.php:46
+msgid "None"
+msgstr "改行変換なし"
+
+#: ../includes/fields/textarea.php:47
+msgid "Convert newlines to <br />"
+msgstr "改行を<br />に変換"
+
+#: ../includes/fields/true_false.php:8
+msgid "True / False"
+msgstr "真/偽（簡易チェックボックス）"
+
+#: ../includes/fields/true_false.php:30
+msgid "Message"
+msgstr "メッセージ"
+
+#: ../includes/fields/true_false.php:31
+msgid "The text beside the checkbox"
+msgstr "チェックボックスに表示するテキスト"
+
+#: ../includes/fields/user.php:8
+msgid "User"
+msgstr "ユーザー"
+
+#: ../includes/fields/user.php:31
+msgid "Search users"
+msgstr "ユーザーを検索する…"
+
+#: ../includes/fields/wysiwyg.php:8
+msgid "Wysiwyg Editor"
+msgstr "リッチエディタ"
+
+#: ../includes/fields/wysiwyg.php:42
+msgid "Default"
+msgstr "デフォルト"
+
+#: ../includes/fields/wysiwyg.php:43
+msgid "None (bypass filters)"
+msgstr "フィルターなし"
+
+#: ../includes/form.php:194
+msgid "Submit"
+msgstr "送信"
+
+#: ../includes/init.php:58
+msgid "Field Groups"
+msgstr "フィールドグループ"
+
+#: ../includes/init.php:59
+msgid "Field Group"
+msgstr "フィールドグループ"
+
+#: ../includes/init.php:60
+msgid "All Field Groups"
+msgstr "フィールドのすべてのグループ"
+
+#: ../includes/init.php:61
+msgid "Add New Field Group"
+msgstr "フィールドグループを追加"
+
+#: ../includes/init.php:62
+msgid "Edit Field Group"
+msgstr "フィールドグループの編集"
+
+#: ../includes/init.php:63
+msgid "New Field Group"
+msgstr "新しいフィールドグループ"
+
+#: ../includes/init.php:64
+msgid "View Field Group"
+msgstr "フィールドグループを見る"
+
+#: ../includes/init.php:65
+msgid "Search Field Groups"
+msgstr "フィールドグループを検索"
+
+#: ../includes/init.php:66
+msgid "No Field Groups found"
+msgstr "フィールドグループは見つかりませんでした"
+
+#: ../includes/init.php:67
+msgid "No Field Groups found in Trash"
+msgstr "ゴミ箱にフィールドグループは見つかりませんでした"
+
+#: ../includes/init.php:140 ../templates/page_tools.php:73
+msgid "Tools"
+msgstr "ツール"
+
+#: ../includes/init.php:153
+msgid "Fields"
+msgstr "フィールド"
+
+#: ../includes/init.php:154
+msgid "Placement Rules"
+msgstr "配置ルール"
+
+#: ../includes/init.php:155
+msgid "Extras"
+msgstr "エクストラ"
+
+#: ../includes/init.php:268
+msgid "Title"
+msgstr "タイトル"
+
+#: ../includes/init.php:269
+msgid "Placement"
+msgstr "配置"
+
+#: ../includes/init.php:283 ../templates/meta_box_rules.php:202
+msgid "User Roles"
+msgstr "ユーザー権限グループ"
+
+#: ../includes/init.php:284 ../templates/meta_box_rules.php:234
+msgid "Posts"
+msgstr "投稿"
+
+#: ../includes/init.php:285
+msgid "Term IDs"
+msgstr "分類ID"
+
+#: ../includes/init.php:286 ../templates/meta_box_rules.php:290
+msgid "Page Templates"
+msgstr "固定ページテンプレート"
+
+#: ../includes/init.php:287 ../templates/meta_box_rules.php:169
+msgid "Post Formats"
+msgstr "記事のフォーマット"
+
+#: ../includes/revision.php:26
+msgid "Post Meta"
+msgstr "ポストメタ"
+
+#: ../templates/admin_head.php:24
+msgid "New Field"
+msgstr "新規フィールド"
+
+#: ../templates/field_html.php:30
+msgid "Label"
+msgstr "ラベル"
+
+#: ../templates/field_html.php:32
+msgid "The field label that editors will see."
+msgstr "投稿編集画面で表示されるラベル"
+
+#: ../templates/field_html.php:39
+msgid "Name"
+msgstr "名前"
+
+#: ../templates/field_html.php:42
+msgid ""
+"The field name is passed into get() to retrieve values. Use only lowercase "
+"letters, numbers, and underscores."
+msgstr ""
+"get() メソッドでの引数に使用されるので、半角英数字・アンダースコアのみで記述"
+
+#: ../templates/field_html.php:49
+msgid "Field Type"
+msgstr "フィールドタイプ"
+
+#: ../templates/field_html.php:67
+msgid "Notes"
+msgstr "概要"
+
+#: ../templates/field_html.php:69
+msgid "Notes for editors during data entry"
+msgstr "データ入力時の説明や覚え書きなどを記述"
+
+#: ../templates/field_html.php:82
+msgid "Close"
+msgstr "閉じる"
+
+#: ../templates/field_html.php:83
+msgid "or"
+msgstr "または"
+
+#: ../templates/field_html.php:83
+msgid "delete"
+msgstr "削除"
+
+#: ../templates/meta_box_extras.php:33
+msgid "Order"
+msgstr "順序"
+
+#: ../templates/meta_box_extras.php:35
+msgid "The field group with the lowest order will appear first."
+msgstr "最も低い順序のフィールド グループが最初に表示されます。"
+
+#: ../templates/meta_box_extras.php:281
+msgid "Field Group Position"
+msgstr "フィールドグループの位置"
+
+#: ../templates/meta_box_extras.php:284
+msgid "Normal"
+msgstr "通常"
+
+#: ../templates/meta_box_extras.php:285
+msgid "Side"
+msgstr "サイド"
+
+#: ../templates/meta_box_extras.php:287
+msgid "Controls where this field group appears on the edit screen."
+msgstr "このフィールドグループを編集画面のどこに表示するかを制御します。"
+
+#: ../templates/meta_box_extras.php:293
+msgid "Native Editor Display Settings"
+msgstr "標準編集画面の表示設定"
+
+#: ../templates/meta_box_extras.php:298
+msgid ""
+"These settings hide native WordPress editor sections for matching posts, "
+"regardless of where this field group is displayed."
+msgstr ""
+"このフィールドグループの表示位置に関係なく、該当する投稿のWordPress標準編集セ"
+"クションを非表示にします。"
+
+#: ../templates/meta_box_extras.php:64
+msgid ""
+"Hide the content editor (also hides the Gutenberg / block editor for "
+"matching posts)"
+msgstr ""
+"コンテンツエディタを隠す（該当する投稿では Gutenberg / ブロックエディタも隠し"
+"ます）"
+
+#: ../templates/meta_box_extras.php:78
+msgid "Hide page attributes"
+msgstr "ページ属性を隠す"
+
+#: ../templates/meta_box_extras.php:92
+msgid "Force the post edit screen layout to 1 column"
+msgstr "投稿編集画面のレイアウトを1列に固定"
+
+#: ../templates/meta_box_extras.php:309
+msgid ""
+"Third-party side meta boxes are not hidden; in the 1-column layout, they "
+"appear below the main editor area."
+msgstr ""
+"サードパーティ製のサイドメタボックスは非表示にならず、1列レイアウトではメイン"
+"エディタエリアの下に表示されます。"
+
+#: ../templates/meta_box_extras.php:93
+msgid "All roles"
+msgstr "すべてのロール"
+
+#: ../templates/meta_box_extras.php:94
+msgid "All roles except Administrators / Web administrators"
+msgstr "管理者 / Web管理者以外のすべてのロール"
+
+#: ../templates/meta_box_extras.php:95
+msgid "Selected roles only"
+msgstr "選択したロールのみ"
+
+#: ../templates/meta_box_extras.php:96
+msgid "Select roles when using selected roles only"
+msgstr "「選択したロールのみ」を使う場合にロールを選択"
+
+#: ../templates/meta_box_extras.php:157
+msgid "Already controlled by a native field in this field group."
+msgstr "このフィールドグループの標準フィールドで制御されています。"
+
+#: ../templates/meta_box_extras.php:163
+#, php-format
+msgid "Already controlled by \"%s\"."
+msgstr "「%s」で制御されています。"
+
+#: ../templates/meta_box_extras.php:97
+msgid "Screen Layout"
+msgstr "画面レイアウト"
+
+#: ../templates/meta_box_extras.php:98
+msgid "Side Sections"
+msgstr "サイドセクション"
+
+#: ../templates/meta_box_extras.php:99
+msgid "Hide categories"
+msgstr "カテゴリーを隠す"
+
+#: ../templates/meta_box_extras.php
+msgid "Hide global categories"
+msgstr "グローバルカテゴリーを隠す"
+
+#: ../templates/meta_box_extras.php:100
+msgid "Hide tags"
+msgstr "タグを隠す"
+
+#: ../templates/meta_box_extras.php:101
+msgid "Hide featured image"
+msgstr "アイキャッチ画像を隠す"
+
+#: ../templates/meta_box_extras.php:313 ../templates/meta_box_extras.php:329
+msgid "Hiding behavior"
+msgstr "非表示の運用"
+
+#: ../templates/meta_box_extras.php:103
+msgid "Main Sections"
+msgstr "メインセクション"
+
+#: ../templates/meta_box_extras.php:105
+msgid "Hide format"
+msgstr "フォーマットを隠す"
+
+#: ../templates/meta_box_extras.php:106
+msgid "Hide comments"
+msgstr "コメントを隠す"
+
+#: ../templates/meta_box_extras.php:107
+msgid "Hide discussion"
+msgstr "ディスカッションを隠す"
+
+#: ../templates/meta_box_extras.php:108
+msgid "Hide excerpt"
+msgstr "抜粋を隠す"
+
+#: ../templates/meta_box_extras.php:109
+msgid "Hide trackbacks"
+msgstr "トラックバックを隠す"
+
+#: ../templates/meta_box_extras.php:110
+msgid "Hide permalink"
+msgstr "パーマリンクを隠す"
+
+#: ../templates/meta_box_extras.php:110
+msgid "Hide slug"
+msgstr "スラッグを隠す"
+
+#: ../templates/meta_box_extras.php:111
+msgid "Hide author"
+msgstr "投稿者を隠す"
+
+#: ../templates/meta_box_extras.php:112
+msgid "Hide custom fields"
+msgstr "カスタムフィールドを隠す"
+
+#: ../templates/meta_box_fields.php:60
+msgid "Add New Field"
+msgstr "新規フィールドを追加"
+
+#: ../templates/meta_box_rules.php:5
+msgid "equals"
+msgstr "等しい"
+
+#: ../templates/meta_box_rules.php:6
+msgid "is not"
+msgstr "等しくない"
+
+#: ../templates/meta_box_rules.php:57
+msgid "Standard"
+msgstr "標準"
+
+#: ../templates/meta_box_rules.php:70
+msgid "Administrator"
+msgstr "管理者"
+
+#: ../templates/meta_box_rules.php:70
+msgid "Editor"
+msgstr "編集者"
+
+#: ../templates/meta_box_rules.php:70
+msgid "Author"
+msgstr "投稿者"
+
+#: ../templates/meta_box_rules.php:70
+msgid "Contributor"
+msgstr "寄稿者"
+
+#: ../templates/meta_box_rules.php:70
+msgid "Subscriber"
+msgstr "購読者"
+
+#: ../templates/meta_box_rules.php:98 ../templates/meta_box_rules.php:103
+msgid "Leave blank to skip this rule"
+msgstr "このルールをスキップするには空白のままにしておいてください"
+
+#: ../templates/meta_box_rules.php:248
+msgid "The results could not be loaded."
+msgstr "結果を読み込めませんでした。"
+
+#: ../templates/meta_box_rules.php:253
+msgid "Please enter 1 more character"
+msgstr "あと1文字入力してください"
+
+#: ../templates/meta_box_rules.php:256
+msgid "Please enter %s or more characters"
+msgstr "%s文字以上入力してください"
+
+#: ../templates/meta_box_rules.php:259
+msgid "Loading more results..."
+msgstr "さらに読み込んでいます..."
+
+#: ../templates/meta_box_rules.php:262
+msgid "No results found"
+msgstr "一致する項目がありません"
+
+#: ../templates/meta_box_rules.php:265
+msgid "Searching..."
+msgstr "検索しています..."
+
+#: ../templates/meta_box_rules.php:282
+msgid "%s allowed"
+msgstr "%s件まで選択できます"
+
+#: ../templates/meta_box_rules.php:258
+msgid "Taxonomy Terms"
+msgstr "分類"
+
+#: ../templates/page_tools.php:76 ../templates/page_tools.php:97
+msgid "Export"
+msgstr "エクスポート"
+
+#: ../templates/page_tools.php:96
+msgid ""
+"Select the field groups you want to export, press the button, then save the "
+"displayed code. You can select multiple items."
+msgstr ""
+"書き出したいフィールドグループを選択してボタンを押して表示されるコードを保存"
+"してください。項目は複数選択もできます。"
+
+#: ../templates/page_tools.php:112
+msgid "Export Code"
+msgstr "エクスポートコード"
+
+#: ../templates/page_tools.php:77 ../templates/page_tools.php:115
+msgid "Import"
+msgstr "インポート"
+
+#: ../templates/page_tools.php:122
+msgid ""
+"Paste the exported field group code into the input field below, then press "
+"the button."
+msgstr ""
+"書き出していたフィールドグループのコードを以下の入力欄にペーストしてボタンを"
+"押してください。"
+
+#: ../templates/page_tools.php:125
+msgid "Import Code"
+msgstr "インポートコード"
+
+#: ../templates/page_tools.php:120
+msgid "Paste the import code here"
+msgstr "インポートコードをここに貼り付けてください"
+
+#: ../templates/page_tools.php:78
+msgid "Reset"
+msgstr "リセット"
+
+#: ../templates/page_tools.php:122
+msgid "Reset and deactivate."
+msgstr "リセット＆プラグイン無効化"
+
+#: ../templates/page_tools.php:123
+msgid "This will delete all at-shift CFS data and deactivate the plugin."
+msgstr "at-shift CFSのデータを完全に削除しプラグインを無効化・初期化します。"
+
+#: ../templates/page_tools.php:24
+msgid "This will delete all at-shift CFS data. Are you sure?"
+msgstr "at-shift CFSのデータを完全に削除します。よろしいですか？"
+
+#: ../templates/page_tools.php:124
+msgid "Delete everything"
+msgstr "全てを削除"
+
+#: ../includes/fields/checkbox.php:8
+msgid "Checkbox"
+msgstr "チェックボックス"
+
+#: ../includes/fields/file.php:44
+msgid "File Type"
+msgstr "ファイルタイプ"
+
+#: ../includes/fields/file.php:53
+msgid "Any"
+msgstr "すべて"
+
+#: ../includes/fields/file.php:54
+msgid "Image"
+msgstr "画像"
+
+#: ../includes/fields/file.php:55
+msgid "Audio"
+msgstr "音声"
+
+#: ../includes/fields/file.php:56
+msgid "Video"
+msgstr "動画"
+
+#: ../includes/fields/radio.php:8
+msgid "Radio Button"
+msgstr "ラジオボタン"
+
+#: ../includes/fields/select.php:133
+msgid "Select2"
+msgstr "Select2"
+
+msgid ""
+"Displays the select field with Select2. This makes long choice lists easier "
+"to search and select on edit screens."
+msgstr ""
+"選択フィールドを Select2 で表示します。選択肢が多い場合に、編集画面で検索や選"
+"択がしやすくなります。"
+
+#: ../includes/fields/select.php:142
+msgid "Render this field with Select2"
+msgstr "このフィールドを Select2 で表示"
+
+#: ../includes/fields/term.php:8
+msgid "Term"
+msgstr "ターム"
+
+#: ../includes/fields/term.php:69
+msgid "Search terms"
+msgstr "タームを検索"
+
+#: ../includes/fields/term.php:97
+msgid "Taxonomies"
+msgstr "タクソノミー"
+
+#: ../includes/fields/term.php:98
+msgid "Limit terms to the following taxonomies"
+msgstr "以下のタクソノミーにタームを限定"
+
+#: ../includes/fields/post_publish.php:59
+msgid ""
+"The post was not saved because validation errors were found. Check the error "
+"list at the top of the field group."
+msgstr ""
+"入力エラーがあるため保存できませんでした。ページ上部のエラー一覧を確認してください。"
+
+#: ../includes/fields/post_publish.php:60
+msgid "Go to error list"
+msgstr "エラー一覧へ移動"
+
+#: ../includes/fields/post_publish.php:61
+msgid "Validation errors have been resolved. You can save the post now."
+msgstr "入力エラーが解消されました。保存できます。"
+
+#: ../includes/form.php:247
+msgid ""
+"One (or more) of your fields had validation errors. More information is "
+"available below."
+msgstr ""
+"1つ以上のフィールドで入力エラーが発生しました。詳細は以下を確認してください。"
+
+#: ../includes/form.php:444
+msgid "Toggle row visibility"
+msgstr "行の表示を切り替え"
+
+#: ../includes/fields/loop.php:465
+msgid "Add this row?"
+msgstr "行を追加しますか？"
+
+#: ../includes/fields/loop.php:444
+msgid "Remove this row?"
+msgstr "この行を削除しますか？"
+
+#: ../includes/init.php:60
+msgid "Custom Field Suite"
+msgstr "Custom Field Suite"
+
+#: ../includes/init.php:154
+msgid "atshift Fields Tool"
+msgstr "atshift Fields ツール"
+
+#: ../includes/fields/phone.php:8
+msgid "Phone"
+msgstr "電話番号"
+
+#: ../includes/fields/email.php:8
+msgid "Email Address"
+msgstr "メールアドレス"
+
+#: ../includes/fields/number.php:8
+msgid "Number"
+msgstr "数字"
+
+#: ../includes/fields/number.php:40
+msgid "Number Settings"
+msgstr "数字設定"
+
+msgid ""
+"Minimum sets the lowest allowed value. Maximum sets the highest allowed "
+"value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
+msgstr ""
+"最小値は入力できる下限、最大値は上限です。間隔は 1、0.1、5 など、入力できる値"
+"の刻み幅を指定します。"
+
+msgid "Minimum"
+msgstr "最小値"
+
+msgid "Maximum"
+msgstr "最大値"
+
+msgid "Step"
+msgstr "間隔"
+
+#: ../includes/fields/time.php:8
+msgid "Time"
+msgstr "時間"
+
+#: ../includes/fields/time.php:54
+msgid "Minute Interval"
+msgstr "分の刻み幅"
+
+#: ../includes/fields/time.php:64
+msgid "1 minute"
+msgstr "1分"
+
+#: ../includes/fields/time.php:65
+msgid "5 minutes"
+msgstr "5分"
+
+#: ../includes/fields/time.php:66
+msgid "10 minutes"
+msgstr "10分"
+
+#: ../includes/fields/time.php:67
+msgid "15 minutes"
+msgstr "15分"
+
+#: ../includes/fields/time.php:68
+msgid "30 minutes"
+msgstr "30分"
+
+#: ../includes/fields/group.php:8
+msgid "Horizontal Group"
+msgstr "横並びグループ"
+
+#: ../includes/fields/group.php:68
+msgid "Columns"
+msgstr "カラム数"
+
+msgid "Columns (default: 3)"
+msgstr "カラム数（初期値: 3）"
+
+#: ../includes/fields/group.php:77
+msgid "Auto"
+msgstr "自動"
+
+#: ../includes/fields/group.php:78
+msgid "2 columns"
+msgstr "2カラム"
+
+#: ../includes/fields/group.php:79
+msgid "3 columns"
+msgstr "3カラム"
+
+#: ../includes/fields/group.php:80
+msgid "4 columns"
+msgstr "4カラム"
+
+#: ../includes/fields/group.php:92
+msgid "Alignment"
+msgstr "配置"
+
+#: ../includes/fields/group.php:101
+msgid "Evenly distributed"
+msgstr "均等配置"
+
+#: ../includes/fields/group.php:102
+msgid "Left aligned"
+msgstr "左寄せ"
+
+#: ../templates/field_html.php:84
+msgid "Add new field below"
+msgstr "この下に新規フィールドを追加"
+
+msgid "Add field inside"
+msgstr "この中に新規フィールドを追加"
+
+#: ../templates/admin_head.php:62
+msgid "Add this field?"
+msgstr "フィールドを追加しますか？"
+
+#: ../templates/admin_head.php:63
+msgid "Delete this field? This action cannot be undone."
+msgstr "このフィールドを削除しますか？この操作は元に戻せません。"
+
+msgid "CFS Field Groups"
+msgstr "CFSフィールドグループ"
+
+msgid "CFS Field Group: %s"
+msgstr "CFSフィールドグループ: %s"
+
+msgid "Displays a CFS field group."
+msgstr "CFSフィールドグループを表示します。"
+
+msgid "No fields in this group."
+msgstr "このグループにフィールドはありません。"
+
+msgid "Post Title (Native)"
+msgstr "投稿タイトル（標準）"
+
+msgid "You do not have permission to change the native title."
+msgstr "投稿タイトルを変更する権限がありません。"
+
+msgid "Allowed User Role Groups"
+msgstr "許可するユーザー権限グループ"
+
+msgid ""
+"Select the roles that can change the native title. Leave blank to allow any "
+"user role that can edit the post."
+msgstr ""
+"投稿タイトルを変更できるユーザー権限グループを選択します。空欄の場合は、この"
+"投稿を編集できるすべてのユーザー権限グループに許可します。"
+
+msgid "Leave blank to allow any role that can edit this post"
+msgstr "この投稿を編集できるすべてのユーザー権限グループに許可する場合は空欄"
+
+msgid "Post Categories"
+msgstr "投稿カテゴリー（標準）"
+
+msgid "Post Tags"
+msgstr "投稿タグ（標準）"
+
+msgid "Featured Image"
+msgstr "アイキャッチ画像（標準）"
+
+msgid "No categories found"
+msgstr "カテゴリーが見つかりません"
+
+msgid "Separate tags with commas"
+msgstr "タグはカンマ区切りで入力してください"
+
+msgid "Select Image"
+msgstr "画像を選択"
+
+msgid "Remove Image"
+msgstr "画像を削除"
+
+msgid "Search categories"
+msgstr "カテゴリーを検索"
+
+msgid "Show selected only"
+msgstr "選択済みだけ表示"
+
+msgid "Category Selection"
+msgstr "カテゴリー選択"
+
+msgid "Selecting a parent also selects all child categories"
+msgstr "親を選択したとき子カテゴリーもすべて選択する"
+
+msgid "Selecting a child also selects its parent categories"
+msgstr "子を選択したとき親カテゴリーも選択する"
+
+msgid "CFS placement warning:"
+msgstr "CFS配置の警告:"
+
+msgid ""
+"This field group has no placement rules. It will appear on all editable post "
+"screens, so set a Post Type or another placement rule unless that is "
+"intentional."
+msgstr ""
+"このフィールドグループには配置ルールがありません。編集可能なすべての投稿画面"
+"に表示されるため、意図していない場合は投稿タイプなどの配置ルールを設定してく"
+"ださい。"
+
+msgid ""
+"Saved, but this field group has no placement rules. It will appear on all "
+"editable post screens, so set a Post Type or another placement rule unless "
+"that is intentional."
+msgstr ""
+"保存しましたが、このフィールドグループには配置ルールがありません。編集可能な"
+"すべての投稿画面に表示されるため、意図していない場合は投稿タイプなどの配置"
+"ルールを設定してください。"
+
+msgid "No placement rules"
+msgstr "配置ルールなし"
+
+msgid "This field group will appear on all editable post screens."
+msgstr "このフィールドグループは編集可能なすべての投稿画面に表示されます。"
+
+msgid "A newer version %s is available on GitHub."
+msgstr "GitHub上に最新版 %s が出ています。"
+
+msgid "Add at least one field to this tab group."
+msgstr "タブグループには1つ以上のフィールドを登録してください。"
+
+msgid "Add two or more fields to this horizontal group."
+msgstr "横並びグループには複数のフィールドを登録してください。"
+
+msgid "Add at least one field to this loop group."
+msgstr "ループグループには1つ以上のフィールドを登録してください。"
+
+msgid "Add at least one field to this accordion group."
+msgstr "アコーディオングループには1つ以上のフィールドを登録してください。"
+
+msgid "Contains required fields"
+msgstr "内部に必須項目があります"
+
+msgid "Set conditions and add fields to each condition."
+msgstr "条件を設定してそれぞれの条件にフィールドを追加してください"
+
+msgid "Add fields to each condition."
+msgstr "各条件にフィールドを追加してください。"
+
+msgid "Create two or more conditions, then add fields to each condition."
+msgstr "2つ以上の条件を作成し、各条件にフィールドを追加してください。"
+
+msgid "Add fields to each empty condition."
+msgstr "空の条件にフィールドを追加してください。"
+
+msgid ""
+"Tabs, loops, and horizontal groups cannot be placed inside a horizontal "
+"group."
+msgstr "タブ、ループ、横並びグループは、横並びグループの中には配置できません。"
+
+msgid "Code View"
+msgstr "コード"
+
+msgid "Shortcode"
+msgstr "ショートコード"
+
+msgid ""
+"A meta box is a settings or input box added to the WordPress post edit "
+"screen by a third-party plugin. This field is only for repositioning and "
+"moving a third-party meta box into an atshift Fields field group."
+msgstr ""
+"メタボックスとは、WordPress の投稿編集画面にサードパーティ製プラグインによっ"
+"て追加表示される設定・入力用のボックスです。このフィールドはサードパーティに"
+"よるメタボックスを atshift Fields のフィールドグループ内へ再配置・移動させる"
+"ためだけのものです。"
+
+msgid "Classic Meta Box Placement"
+msgstr "メタボックス配置（Classic）"
+
+msgid "Meta box ID is not set."
+msgstr "メタボックスIDが設定されていません。"
+
+msgid "The selected meta box was not found on this edit screen."
+msgstr "選択されたメタボックスはこの編集画面に見つかりませんでした。"
+
+msgid "This meta box is not recommended to move."
+msgstr "このメタボックスは移動非推奨です。"
+
+msgid "This meta box is already placed in another slot."
+msgstr "このメタボックスは別のスロットにすでに配置されています。"
+
+msgid "Meta Box ID"
+msgstr "メタボックスID"
+
+msgid ""
+"Detect a classic third-party meta box from the post types selected in "
+"Placement Rules, or enter its HTML source id manually. The original plugin "
+"keeps handling saving."
+msgstr ""
+"配置ルールで選択した投稿タイプからクラシック形式のサードパーティ製メタボック"
+"スを検出するか、HTMLソースの id を直接入力します。保存処理は元のプラグイン側"
+"に任せます。"
+
+msgid ""
+"Classic meta boxes rendered in the edit screen can be moved. Block Editor-"
+"only panels are not supported."
+msgstr ""
+"編集画面に表示されるクラシックメタボックスを移動できます。ブロックエディター"
+"専用パネルは対象外です。"
+
+msgid "Display Width"
+msgstr "表示幅"
+
+msgid "Side width (320px)"
+msgstr "サイド相当 (320px)"
+
+msgid "50%"
+msgstr "50%"
+
+msgid "75%"
+msgstr "75%"
+
+msgid "100%"
+msgstr "100%"
+
+msgid "On narrow screens, the meta box is always displayed at 100% width."
+msgstr "狭い画面では、メタボックスは常に100%幅で表示されます。"
+
+msgid "Detect Meta Boxes"
+msgstr "メタボックスを検出"
+
+msgid "Detected Meta Boxes"
+msgstr "検出されたメタボックス"
+
+msgid "Select at least one post type in Placement Rules first."
+msgstr "先に配置ルールで投稿タイプを1つ以上選択してください。"
+
+msgid "Detecting meta boxes..."
+msgstr "メタボックスを検出しています..."
+
+msgid "Meta box detection failed. Please try again."
+msgstr "メタボックスを検出できませんでした。もう一度お試しください。"
+
+msgid "No classic meta boxes were detected."
+msgstr "クラシックメタボックスが検出されませんでした。"
+
+msgid "Select a detected meta box"
+msgstr "検出されたメタボックスを選択"
+
+#. translators: %s: post type labels.
+msgid "Available on: %s"
+msgstr "利用できる投稿タイプ: %s"
+
+msgid "Already selected in another Classic Meta Box Placement field."
+msgstr "別のメタボックス配置（Classic）フィールドですでに選択されています。"
+
+msgid "Plain text"
+msgstr "プレーンテキスト"
+
+msgid "Copy Button"
+msgstr "コピーボタン"
+
+msgid "Show copy button"
+msgstr "コピーボタンを表示"
+
+msgid "Copy"
+msgstr "コピー"
+
+msgid "Copied"
+msgstr "コピーしました"
+
+msgid "Language"
+msgstr "言語"
+
+msgid ""
+"This plugin is a maintained and extended version of Custom Field Suite that "
+"adds more effective and flexible input fields to WordPress edit screens."
+msgstr ""
+"このプラグインは、より効果的で柔軟な入力フィールドをWordPressの編集画面に追加"
+"できる Custom Field Suite のメンテナンス&拡張版です。"
+
+msgid "Accordion Group"
+msgstr "アコーディオン (開閉グループ)"
+
+msgid "Initial State"
+msgstr "初期状態"
+
+msgid "Open by default"
+msgstr "デフォルトで開く"
+
+msgid ""
+"Tabs, loops, accordions, conditional groups, and horizontal groups cannot be "
+"placed inside a horizontal group."
+msgstr ""
+"タブ、ループ、アコーディオン、条件分岐、横並びグループは、横並びグループの中"
+"には配置できません。"
+
+msgid "Tabs cannot be placed inside an accordion."
+msgstr "タブは、アコーディオンの中には配置できません。"
+
+msgid "Please enter a value"
+msgstr "入力してください"
+
+msgid "Please enter a valid date (YYYY-MM-DD HH:MM)"
+msgstr "正しい日付を入力してください (YYYY-MM-DD HH:MM)"
+
+msgid "Please enter a valid color HEX (#ff0000)"
+msgstr "正しいカラーコードを入力してください (#ff0000)"
+
+msgid "Please enter a phone number"
+msgstr "電話番号を入力してください"
+
+msgid "Please enter a valid phone number"
+msgstr "正しい電話番号を入力してください"
+
+msgid "Please enter an email address"
+msgstr "メールアドレスを入力してください"
+
+msgid "Please enter a valid email address"
+msgstr "正しいメールアドレスを入力してください"
+
+msgid "Please enter a number"
+msgstr "数値を入力してください"
+
+msgid "Please enter a valid number"
+msgstr "正しい数値を入力してください"
+
+msgid "Please enter a URL"
+msgstr "URLを入力してください"
+
+msgid "Please enter a valid URL"
+msgstr "正しいURLを入力してください"
+
+msgid "Please select a condition"
+msgstr "条件を選択してください"
+
+msgid "Please select a time"
+msgstr "時刻を選択してください"
+
+msgid "Please select a valid time"
+msgstr "正しい時刻を選択してください"
+
+msgid "Please select a language and enter code"
+msgstr "言語を選択してコードを入力してください"
+
+msgid "Please select %s item(s)"
+msgstr "%s件を選択してください"
+
+msgid "Please select between %1$s and %2$s items"
+msgstr "%1$s件から%2$s件の範囲で選択してください"
+
+msgid "TAB"
+msgstr "タブ"
+
+msgid "LOOP"
+msgstr "複製"
+
+msgid "GROUP"
+msgstr "横並び"
+
+msgid "ACCORDION"
+msgstr "開閉"
+
+msgid "CONDITION"
+msgstr "条件分岐"
+
+msgid "This field name is duplicated. Use a unique field name."
+msgstr "このフィールド名は重複しています。一意のフィールド名にしてください。"
+
+msgid ""
+"Duplicate field names found: %s. Field names must be unique before saving."
+msgstr ""
+"重複しているフィールド名があります: %s。保存前にフィールド名を一意にしてくだ"
+"さい。"
+
+msgid "Enter a tab label."
+msgstr "タブラベルを入力してください。"
+
+msgid "Some tab labels are empty. Saving will continue, but labels help identify tabs."
+msgstr "タブラベルが未入力です。保存は続行されますが、タブを識別しやすくするため入力してください。"
+
+msgid "Move here"
+msgstr "ここへ移動"
+
+msgid "Move here: inside %s"
+msgstr "ここへ移動: %sグループ内"
+
+msgid "Move here: inside the current Tab"
+msgstr "ここへ移動: タブ内"
+
+msgid "Post Categories (Standard / Global)"
+msgstr "投稿カテゴリー (標準 / グローバル)"
+
+#, php-format
+msgid "No categories found in %s"
+msgstr "%s にカテゴリーが見つかりません"
+
+msgid "Standard Category"
+msgstr "標準カテゴリー"
+
+msgid "Category Source"
+msgstr "カテゴリーの参照元"
+
+msgid ""
+"Choose the standard category or a registered Shared Taxonomy to show and "
+"save with this field."
+msgstr ""
+"標準カテゴリーまたは登録済みのグローバルカテゴリー（Shared Taxonomy）を選択"
+"し、このフィールドで表示・保存します。"
+
+msgid "Photo Gallery"
+msgstr "写真ギャラリー"
+
+msgid "Add Images"
+msgstr "画像を追加"
+
+msgid "Clear Gallery"
+msgstr "ギャラリーをクリア"
+
+msgid "Remove image"
+msgstr "画像を削除"
+
+msgid "Attachment IDs"
+msgstr "添付ファイルID"
+
+msgid "Image URLs"
+msgstr "画像URL"
+
+msgid "Image Data"
+msgstr "画像データ"
+
+msgid "Gallery HTML"
+msgstr "ギャラリーHTML"
+
+msgid "Gallery Display"
+msgstr "ギャラリー表示"
+
+msgid ""
+"Used when the return value is Gallery HTML. Columns sets the number of "
+"columns in the generated gallery HTML. Image file links include modal-"
+"friendly data attributes."
+msgstr ""
+"戻り値がギャラリーHTMLの場合に使用します。カラム数は生成されるギャラリーHTML"
+"の列数です。画像ファイルへのリンクにはモーダルで使いやすいデータ属性が含まれ"
+"ます。"
+
+msgid "CSS class"
+msgstr "CSSクラス"
+
+msgid "Link To"
+msgstr "リンク先"
+
+msgid "Image File"
+msgstr "画像ファイル"
+
+msgid "Attachment Page"
+msgstr "添付ファイルページ"
+
+msgid "Select Gallery Images"
+msgstr "ギャラリー画像を選択"
+
+msgid "After input"
+msgstr "入力欄の後に表示"
+
+msgid ""
+"Shown after the input on edit screens. Use this for short units or "
+"separators such as kg, %, or ~. This text is not included in saved values or "
+"front-end output."
+msgstr ""
+"編集画面の入力欄の後ろに表示する補助テキストです。kg、%、~ などの単位や区切り"
+"記号に使えます。保存値やフロント出力には含まれません。"
+
+#: ../includes/fields/gallery.php:88
+msgid "Image Size"
+msgstr "画像サイズ"
+
+#: ../includes/fields/gallery.php:183
+msgid "Thumbnail"
+msgstr "サムネイル"
+
+#: ../includes/fields/gallery.php:184
+msgid "Medium"
+msgstr "中サイズ"
+
+#: ../includes/fields/gallery.php:185
+msgid "Medium Large"
+msgstr "中サイズ（大）"
+
+#: ../includes/fields/gallery.php:186
+msgid "Large"
+msgstr "大サイズ"
+
+#: ../includes/fields/gallery.php:187
+msgid "Full Size"
+msgstr "フルサイズ"
+
+#: ../includes/fields/gallery.php:142
+msgid ""
+"Minimum sets the fewest images that can be selected. Maximum sets the most "
+"images that can be selected."
+msgstr "最小値は選択できる画像数の下限、最大値は上限です。"
+
+#: ../includes/fields/loop.php:93
+msgid ""
+"Minimum sets the fewest rows that can be added. Maximum sets the most rows "
+"that can be added."
+msgstr "最小値は追加できる行数の下限、最大値は上限です。"
+
+#: ../includes/fields/relationship.php:125
+msgid ""
+"Minimum sets the fewest related items that can be selected. Maximum sets the "
+"most related items that can be selected."
+msgstr "最小値は選択できる関連項目数の下限、最大値は上限です。"
+
+#: ../includes/fields/user.php:74
+msgid ""
+"Minimum sets the fewest users that can be selected. Maximum sets the most "
+"users that can be selected."
+msgstr "最小値は選択できるユーザー数の下限、最大値は上限です。"
+
+#: ../includes/fields/true_false.php:37
+msgid "Checkbox Label"
+msgstr "チェックボックスのラベル"
+
+#: ../includes/fields/true_false.php:39
+msgid "Displayed beside the checkbox on the edit screen."
+msgstr "編集画面でチェックボックスの横に表示されます。"
+
+#: includes/fields/post_publish.php
+msgid "Save / Publish (Native)"
+msgstr "保存・公開（標準）"
+
+#: includes/fields/post_publish.php
+msgid "You do not have permission to change save / publish settings."
+msgstr "保存・公開設定を変更する権限がありません。"
+
+#: includes/fields/post_publish.php
+msgid "Status"
+msgstr "ステータス"
+
+#: includes/fields/post_publish.php
+msgid "Current Status"
+msgstr "状況"
+
+#: includes/fields/post_publish.php
+msgid "Change Status"
+msgstr "ステータスを変更"
+
+#: includes/fields/post_publish.php
+msgid "Do not change"
+msgstr "変更しない"
+
+#: includes/fields/post_publish.php
+msgid "Change to Draft"
+msgstr "下書きに変更"
+
+#: includes/fields/post_publish.php
+msgid "Change to Pending Review"
+msgstr "レビュー待ちに変更"
+
+#: includes/fields/post_publish.php
+msgid "Publish / Schedule"
+msgstr "公開・予約投稿に変更"
+
+#: includes/fields/post_publish.php
+msgid "Visibility"
+msgstr "表示範囲"
+
+#: includes/fields/post_publish.php
+msgid "Public"
+msgstr "公開"
+
+#: includes/fields/post_publish.php
+msgid "Password protected"
+msgstr "パスワード保護"
+
+#: includes/fields/post_publish.php
+msgid "Private"
+msgstr "非公開"
+
+#: includes/fields/post_publish.php
+msgid "Autosaving"
+msgstr "自動保存中"
+
+#: includes/fields/post_publish.php
+msgid "Password"
+msgstr "パスワード"
+
+#: includes/fields/post_publish.php
+msgid "Publish Date"
+msgstr "公開日時"
+
+#: includes/fields/post_publish.php
+msgid "Set to current date and time"
+msgstr "現在の日時にする"
+
+#: includes/fields/post_publish.php
+msgid "Save Draft"
+msgstr "下書き保存"
+
+#: includes/fields/post_publish.php
+msgid "Update"
+msgstr "更新"
+
+#: includes/fields/post_publish.php
+msgid "Submit for Review"
+msgstr "レビュー待ちとして送信"
+
+#: includes/fields/post_publish.php
+msgid "Publish"
+msgstr "公開"
+
+#: includes/fields/post_publish.php
+msgid "Schedule"
+msgstr "予約投稿"
+
+#: includes/fields/post_publish.php
+msgid "Save / Publish Settings"
+msgstr "保存・公開設定"
+
+#: includes/fields/post_publish.php
+msgid ""
+"Choose which native WordPress save and publish controls are shown in this "
+"field."
+msgstr "このフィールドに表示するWordPress標準の保存・公開操作を選択します。"
+
+#: includes/fields/post_publish.php
+msgid "Allow status changes"
+msgstr "ステータス変更を許可"
+
+#: includes/fields/post_publish.php
+msgid "Allow visibility changes"
+msgstr "公開状態の変更を許可"
+
+#: includes/fields/post_publish.php
+msgid "Allow publish date changes"
+msgstr "公開日時の変更を許可"
+
+#: includes/fields/post_publish.php
+msgid "Draft"
+msgstr "下書き中"
+
+#: includes/fields/post_publish.php
+msgid "Pending Review"
+msgstr "レビュー待ち"
+
+#: includes/fields/post_publish.php
+msgid "Scheduled"
+msgstr "予約中"
+
+#: ../templates/field_html.php
+msgid "Actions"
+msgstr "操作"
+
+#: ../templates/field_html.php
+msgid "Duplicate"
+msgstr "複製"
+
+#: templates/admin_head.php templates/field_html.php
+msgid "Automatically named when saved"
+msgstr "保存時に自動命名されます"
+
+#: includes/fields/post_publish.php
+msgid "Allow moving to trash"
+msgstr "ごみ箱に移動を許可"
+
+#: includes/fields/post_publish.php
+msgid "Allowed Trash Roles"
+msgstr "ごみ箱に移動できる権限グループ"
+
+#: includes/fields/post_publish.php
+msgid ""
+"Select the roles that can move posts to trash from this field. Leave blank "
+"to allow any user role that can delete the post."
+msgstr ""
+"このフィールドから投稿をごみ箱に移動できるロールを選択します。空欄の場合は、"
+"投稿を削除できるすべてのロールに許可します。"
+
+#: includes/fields/post_publish.php
+msgid "Leave blank to allow any role that can delete this post"
+msgstr "空欄の場合は、この投稿を削除できるすべてのロールに許可"
+
+#: includes/fields/post_publish.php
+msgid "Move to Trash"
+msgstr "ごみ箱に移動"
+
+#: includes/fields/group.php
+msgid "Not specified"
+msgstr "指定なし"
+
+#: includes/fields/wp_tag.php
+msgid "Post Tags (Native)"
+msgstr "投稿タグ（標準）"
+
+#: includes/fields/featured_image.php
+msgid "Featured Image (Native)"
+msgstr "アイキャッチ画像（標準）"
+
+#: includes/fields/phone.php
+msgid "Phone Number"
+msgstr "電話番号"
+
+#: includes/fields/post_content.php
+msgid "Post Content (Native)"
+msgstr "本文（WordPress 標準）"
+
+#: includes/fields/post_content.php
+msgid "Content Editor"
+msgstr "本文エディタ"
+
+#: includes/fields/post_content.php
+msgid ""
+"Choose how editors edit the native WordPress content. This field saves to "
+"post_content and does not use the Gutenberg / block editor."
+msgstr ""
+"WordPress 標準の本文を編集する方法を選択します。このフィールドは "
+"post_content に保存され、Gutenberg / ブロックエディタは使用しません。"
+
+#: includes/fields/post_content.php
+msgid "Visual editor"
+msgstr "ビジュアルエディタ"
+
+#: includes/fields/post_content.php
+msgid "You do not have permission to change the native content."
+msgstr "WordPress 標準の本文を変更する権限がありません。"
+
+#: includes/fields/wp_category.php
+msgid "Category Display"
+msgstr "カテゴリー表示"
+
+#: includes/fields/wp_category.php
+msgid "Arrange parent categories horizontally"
+msgstr "親カテゴリーを横に並べる"
+
+#: includes/fields/wp_category.php
+msgid "Arrange child and grandchild categories horizontally"
+msgstr "子・孫カテゴリーを横に並べる"
+
+#: includes/fields/wp_category.php
+msgid "Leave both unchecked to use the traditional category tree."
+msgstr "どちらも未選択の場合は従来通りのカテゴリー階層で表示します。"
+
+#: includes/fields/wp_category.php
+msgid "Hide the category search box"
+msgstr "カテゴリー検索欄を非表示にする"
+
+#: includes/fields/wp_category.php
+msgid "Hide the selected-only filter"
+msgstr "選択済みだけ表示フィルターを非表示にする"
+
+#: includes/fields/wp_tag.php:35
+msgid "Choose from the most used tags"
+msgstr "よく使われているタグから選択"
+
+#: includes/fields/wp_tag.php:45
+msgid "No frequently used tags are available yet."
+msgstr "よく使われているタグはまだありません。"
+
+#: includes/fields/post_publish.php
+msgid "Preview Changes"
+msgstr "変更をプレビュー"
+
+#: includes/fields/post_publish.php
+msgid "Preview"
+msgstr "プレビュー"
+
+#: includes/fields/post_publish.php
+msgid "Publish or Schedule"
+msgstr "公開または予約投稿"
+
+#: includes/fields/post_publish.php
+msgid "Change to Scheduled"
+msgstr "予約投稿に変更"
+
+#: includes/fields/post_publish.php
+msgid "Change to Publish or Schedule"
+msgstr "公開または予約投稿に変更"
+
+#: templates/admin_head.php
+msgid ""
+"The number of input fields is large, and some field group settings may not "
+"be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number "
+"of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or "
+"your server settings."
+msgstr ""
+"入力フィールド数が多いため、フィールドグループ設定の一部を保存できない可能性"
+"があります。PHP の max_input_vars は、多くの環境で初期値が 1000 です。フィー"
+"ルド数を減らすか、php.ini / .user.ini / .htaccess / サーバー設定で "
+"max_input_vars を増やしてください。"
+
+#: templates/admin_head.php
+#, php-format
+msgid "Current inputs: %1$s / max_input_vars: %2$s"
+msgstr "現在の入力数: %1$s / max_input_vars: %2$s"
+
+#: templates/meta_box_extras.php
+msgid "Hide revisions"
+msgstr "リビジョンを隠す"
+
+#: includes/init.php
+msgid ""
+"The field group form exceeded the server input limit, so field settings were "
+"not saved to avoid data loss. PHP max_input_vars is commonly 1000 by "
+"default. Placement Rules and Extras were saved only if they reached the "
+"server. Reduce the number of fields or increase max_input_vars in "
+"php.ini, .user.ini, .htaccess, or your server settings."
+msgstr ""
+"フィールドグループのフォームがサーバーの入力数制限を超えたため、データ破損を"
+"避けるためにフィールド設定は保存しませんでした。PHP の max_input_vars は、多"
+"くの環境で初期値が 1000 です。配置ルールとエクストラは、サーバーに届いた場合"
+"のみ保存されています。フィールド数を減らすか、"
+"php.ini / .user.ini / .htaccess / サーバー設定で max_input_vars を増やしてく"
+"ださい。"
+
+#: includes/init.php
+msgid "CFS save warning:"
+msgstr "CFS 保存警告:"
+
+#: includes/fields/wp_category.php
+msgid "+ Add category"
+msgstr "+ カテゴリーを追加"
+
+#: includes/fields/wp_category.php
+msgid "Category name"
+msgstr "カテゴリー名"
+
+#: includes/fields/wp_category.php
+msgid "Parent category"
+msgstr "親カテゴリー"
+
+#: includes/fields/wp_category.php
+msgid "Add category"
+msgstr "カテゴリーを追加"
+
+#: includes/fields/wp_category.php
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: includes/fields/wp_category.php
+msgid "Category Adding"
+msgstr "カテゴリー追加"
+
+#: includes/fields/wp_category.php
+msgid "Show + Add category"
+msgstr "「+ カテゴリーを追加」を表示"
+
+#: includes/fields/wp_category.php
+msgid ""
+"Users must also have permission to create terms for the selected taxonomy."
+msgstr "ユーザーには、選択した taxonomy のタームを作成する権限も必要です。"
+
+#: includes/fields/wp_category.php
+msgid "Allowed Add Roles"
+msgstr "カテゴリー追加を許可する権限グループ"
+
+#: includes/fields/wp_category.php
+msgid ""
+"Select the roles that can add categories from this field. Leave blank to "
+"allow any role that can create terms for this taxonomy."
+msgstr ""
+"このフィールドからカテゴリーを追加できるロールを選択します。空欄の場合は、こ"
+"の taxonomy のタームを作成できるすべてのロールに許可します。"
+
+#: includes/fields/wp_category.php
+msgid "Leave blank to allow any role that can create categories"
+msgstr "空欄の場合は、カテゴリーを作成できるすべてのロールに許可"
+
+#: includes/fields/wp_category.php
+msgid "Adding category..."
+msgstr "カテゴリーを追加しています..."
+
+#: includes/fields/wp_category.php includes/init.php
+msgid "Category added."
+msgstr "カテゴリーを追加しました。"
+
+#: includes/fields/wp_category.php includes/init.php
+msgid "Enter a category name."
+msgstr "カテゴリー名を入力してください。"
+
+#: includes/fields/wp_category.php includes/init.php
+msgid "Failed to add category."
+msgstr "カテゴリーを追加できませんでした。"
+
+#: includes/init.php
+msgid "You do not have permission to add categories."
+msgstr "カテゴリーを追加する権限がありません。"
+
+#: includes/fields/embed_code.php
+msgid "Embed Code"
+msgstr "埋め込みコード"
+
+#: includes/fields/embed_code.php
+msgid "Paste iframe embed code here"
+msgstr "iframe 埋め込みコードを貼り付けてください"
+
+#: includes/fields/embed_code.php
+msgid "Allowed Providers"
+msgstr "許可する埋め込み元"
+
+#: includes/fields/embed_code.php
+msgid "Select the iframe embed providers allowed for this field. Script-based embeds are not supported."
+msgstr "このフィールドで許可する iframe 埋め込み元を選択します。script を使用する埋め込みには対応していません。"
+
+#: includes/fields/embed_code.php
+msgid "Default: all supported providers"
+msgstr "初期値: 対応しているすべての埋め込み元"
+
+#: includes/fields/embed_code.php
+msgid "Select the roles that can enter or change embed code. If left blank, only administrators can edit this field."
+msgstr "埋め込みコードを入力または変更できるユーザー権限グループを選択します。空欄の場合、管理者のみ編集できます。"
+
+#: includes/fields/shortcode.php
+msgid "Select the roles that can enter or change shortcodes. If left blank, only administrators can edit this field."
+msgstr "ショートコードを入力または変更できるユーザー権限グループを選択します。空欄の場合、管理者のみ編集できます。"
+
+#: includes/fields/embed_code.php includes/fields/shortcode.php
+msgid "Default: administrators only"
+msgstr "初期値: 管理者のみ"
+
+#: includes/fields/embed_code.php
+msgid "Google Maps"
+msgstr "Google Maps"
+
+#: includes/fields/embed_code.php
+msgid "YouTube"
+msgstr "YouTube"
+
+#: includes/fields/embed_code.php
+msgid "Vimeo"
+msgstr "Vimeo"
+
+#: includes/fields/embed_code.php
+msgid "OpenStreetMap"
+msgstr "OpenStreetMap"
+
+#: includes/fields/embed_code.php
+msgid "Google Calendar"
+msgstr "Google カレンダー"
+
+#: includes/fields/embed_code.php
+msgid "Google Forms"
+msgstr "Google フォーム"
+
+#: includes/fields/embed_code.php
+msgid "Spotify"
+msgstr "Spotify"
+
+#: includes/fields/embed_code.php
+msgid "SoundCloud"
+msgstr "SoundCloud"
+
+#: ../cfs.php:198
+msgid "Translate"
+msgstr "翻訳"
+
+#: ../cfs.php:204
+msgid "Output Reference"
+msgstr "出力リファレンス"
+
+#~ msgid "Uncategorized"
+#~ msgstr "未分類"
