@@ -3,7 +3,7 @@ Contributors: mgibbs189, atshift
 Tags: custom fields, postmeta, relationship, repeater, fields
 Requires at least: 5.0
 Tested up to: 7.1
-Stable tag: 3.0.6.2
+Stable tag: 3.0.6.3
 License: GPLv2
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -19,7 +19,7 @@ Tab Groups, Horizontal Groups, Accordion Groups, Conditional Groups, and Loops h
 
 Version 3 also brings native WordPress fields into field groups, including post title, content, save and publish controls, categories, tags, featured image, and post editing screen display controls. Code View, Shortcode fields, role-aware editing controls, and Classic Meta Box Placement add more options for safer, more flexible real-world editing workflows.
 
-For setup instructions, field value output examples, migration notes, and implementation examples, see the [atshift Fields documentation site](https://cfs.at-shift.net/en/).
+For setup instructions, field value output examples, migration notes, and implementation examples, see the [atshift Fields website](https://plugins.at-shift.net/en/fields/).
 
 = Things to know =
 
@@ -139,11 +139,15 @@ Post Title, Post Content, Save / Publish, Post Categories, Post Tags, and Featur
 
 For Post Categories, child category selection can also select parent categories, and removing a parent selection removes its child selections. If all categories are removed, WordPress' default category is restored.
 
+User fields are available on WordPress administration screens only. They are omitted from front-end forms, ignored if submitted directly, and existing values are preserved so public forms cannot enumerate or alter WordPress accounts.
+
 = Security maintenance notes =
 
 This package includes local security and compatibility hardening on top of the upstream 2.6.7 codebase.
 
 The maintenance work addresses known vulnerability classes around Loop field code execution, Term field SQL injection, CFS form title / content stored XSS, and existing post updates through CFS forms without normal edit capability checks.
+
+Front-end User fields are blocked at rendering, validation, and saving boundaries. Save / Publish also keeps scheduled posts from becoming public when an editor without the post type's publish capability submits a past publication date.
 
 The changes were verified locally against the built-in CFS field types, added field types, and an upgrade path from the original 2.6.7 codebase. This package has also been adjusted for the WordPress.org plugin directory and published through the official WordPress.org SVN release flow. WordPress.org publication is not a substitute for an independent third-party security audit.
 
@@ -155,10 +159,11 @@ When redistributing this package, keep the GPLv2 license notice, preserve the or
 
 = Documentation and support =
 
-* [Documentation site](https://cfs.at-shift.net/en/)
-* [Field group setup guide](https://cfs.at-shift.net/en/guide/)
-* [Field value output reference](https://cfs.at-shift.net/en/output/)
-* [Implementation examples](https://cfs.at-shift.net/en/examples/)
+* [Official website](https://plugins.at-shift.net/en/fields/)
+* [Field group setup guide](https://plugins.at-shift.net/en/fields/guide/)
+* [Field value output reference](https://plugins.at-shift.net/en/fields/output/)
+* [Compatibility API reference](https://plugins.at-shift.net/en/fields/api/)
+* [Implementation examples](https://plugins.at-shift.net/en/fields/examples/)
 * [Development repository](https://github.com/at-shift/at-shift-cfs)
 * [Original Custom Field Suite source](https://github.com/mgibbs189/custom-field-suite)
 
@@ -171,7 +176,7 @@ When redistributing this package, keep the GPLv2 license notice, preserve the or
 5. Create a Field Group, add fields, and set Placement Rules for the edit screens where it should appear.
 6. Use `CFS()->get()` in your theme templates to display saved field values.
 
-For detailed guides and examples, see the [documentation site](https://cfs.at-shift.net/en/).
+For detailed guides and examples, see the [atshift Fields website](https://plugins.at-shift.net/en/fields/).
 
 == Screenshots ==
 
@@ -197,9 +202,14 @@ Yes. It preserves the main APIs used by existing themes, including `CFS()->get()
 
 = Where can I find documentation? =
 
-See the [atshift Fields documentation site](https://cfs.at-shift.net/en/) for setup guides, output examples, API notes, and implementation examples.
+See the [atshift Fields website](https://plugins.at-shift.net/en/fields/) for setup guides, output examples, API notes, and implementation examples.
 
 == Changelog ==
+
+= 3.0.6.3 =
+
+* Made User fields unavailable in front-end forms and protected existing values from forged public submissions.
+* Prevented users without publishing capability from making scheduled posts public by changing the publication date.
 
 = 3.0.6.2 =
 
